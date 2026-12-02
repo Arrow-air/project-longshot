@@ -99,6 +99,12 @@ Expected project outputs:
 - Updated PCB layout with the corresponding connector placement and high-current routing
 - Fabrication outputs when the layout is ready for review/manufacture
 
+## 3D models
+
+All component 3D models live in `kicad/libs/3dmodels/` and are referenced as
+`${KIPRJMOD}/libs/3dmodels/...`, so the 3D viewer and STEP export work on any machine
+without extra global libraries. The models were extracted from `manufacturing/SL_PCB.step`.
+
 ## Open items
 
 - Confirm exact TA3200 balancing connector part number and footprint.

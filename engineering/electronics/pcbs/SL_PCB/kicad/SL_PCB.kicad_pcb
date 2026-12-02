@@ -7189,7 +7189,7 @@
 			(uuid "b8510d37-142e-4d14-984c-a35a1ff169ec")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Farino/Downloads/LIB_AMT0450003DB0000G/AMT0450003DB0000G/3D/AMT0450003DB0000G.stp"
+		(model "${KIPRJMOD}/libs/3dmodels/AMT0450003DB0000G.step"
 			(offset
 				(xyz 4.249999936 6.249999906 2.029999941)
 			)
@@ -7558,7 +7558,7 @@
 			(uuid "6cddce86-1f65-4d6c-a34f-79bad00db9e6")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7927,7 +7927,7 @@
 			(uuid "69ba5d37-7734-4095-b309-e119e0887f00")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8296,7 +8296,7 @@
 			(uuid "765d934e-35bf-406e-a861-ced94a926519")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8959,7 +8959,7 @@
 			(uuid "5f96dcde-0dba-44e4-8d85-a8d15987f1d5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10262,7 +10262,7 @@
 			(uuid "54ce720e-9d6e-4a52-847e-acb4bd63af63")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-TH_430451612.step"
+		(model "${KIPRJMOD}/libs/3dmodels/CONN-TH_430451612.step"
 			(offset
 				(xyz 0 0.388 -3.2)
 			)
@@ -10631,7 +10631,7 @@
 			(uuid "09c1db19-41ff-4989-8de0-ac74dd6c8361")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11294,7 +11294,7 @@
 			(uuid "a1963454-14b9-46ac-be81-9f78046770e0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11663,7 +11663,7 @@
 			(uuid "518441bd-35df-4af2-8233-083f4e498120")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12032,7 +12032,7 @@
 			(uuid "3208560f-a6a4-42df-952c-543ac1540a21")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12401,7 +12401,7 @@
 			(uuid "7fc089ac-cef4-48ea-8082-2dc635b26d3d")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13063,7 +13063,7 @@
 			(uuid "edef5078-4b82-467f-b867-7473b298c3e8")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13432,7 +13432,7 @@
 			(uuid "6dca622e-18b3-4984-9683-9f6aa2ff7b57")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14884,7 +14884,7 @@
 			(uuid "4e9e0fdc-c759-484d-8d81-5729546225dc")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-SMD_SM7B-GHS-TB-LF-SN.step"
+		(model "${KIPRJMOD}/libs/3dmodels/CONN-SMD_SM7B-GHS-TB-LF-SN.step"
 			(offset
 				(xyz 0 -0.247 0)
 			)
@@ -15454,7 +15454,7 @@
 			(uuid "8ed2cd50-5414-4a44-a4f5-b93f680e1f11")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-SMD_SM7B-GHS-TB-LF-SN.step"
+		(model "${KIPRJMOD}/libs/3dmodels/CONN-SMD_SM7B-GHS-TB-LF-SN.step"
 			(offset
 				(xyz 0 -0.247 0)
 			)
@@ -15823,7 +15823,7 @@
 			(uuid "112ea54c-9d77-48c6-b7e5-8f251a79f423")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16393,7 +16393,7 @@
 			(uuid "ba08f817-de12-4d79-acfe-1cba4c9a9234")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-SMD_SM7B-GHS-TB-LF-SN.step"
+		(model "${KIPRJMOD}/libs/3dmodels/CONN-SMD_SM7B-GHS-TB-LF-SN.step"
 			(offset
 				(xyz 0 -0.247 0)
 			)
@@ -16963,7 +16963,7 @@
 			(uuid "7c87beb6-e759-44fd-8154-4be42ec5f466")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/CONN-SMD_SM7B-GHS-TB-LF-SN.step"
+		(model "${KIPRJMOD}/libs/3dmodels/CONN-SMD_SM7B-GHS-TB-LF-SN.step"
 			(offset
 				(xyz 0 -0.247 0)
 			)
@@ -17332,7 +17332,7 @@
 			(uuid "dfd90787-22ac-43d6-9c88-8072385371f0")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17982,7 +17982,7 @@
 			(uuid "bd215fa5-6587-46b8-99a1-3451e982e448")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18351,7 +18351,7 @@
 			(uuid "f8956d97-ad89-4d79-aad4-a8bc537ac4cd")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/EASYEDA_MODELS/FUSE-SMD_L10.0-W5.0-H3.8.step"
+		(model "${KIPRJMOD}/libs/3dmodels/FUSE-SMD_L10.0-W5.0-H3.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18698,7 +18698,7 @@
 			(uuid "5320e3f5-d389-47d4-86a3-4c8d8ccc0f66")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Farino/Downloads/LIB_AMT0450003DB0000G/AMT0450003DB0000G/3D/AMT0450003DB0000G.stp"
+		(model "${KIPRJMOD}/libs/3dmodels/AMT0450003DB0000G.step"
 			(offset
 				(xyz 4.249999936 6.249999906 2.029999941)
 			)
