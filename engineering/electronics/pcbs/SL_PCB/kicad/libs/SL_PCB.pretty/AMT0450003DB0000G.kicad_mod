@@ -238,7 +238,7 @@
 		(uuid "bc58b3ef-4449-4b0d-b0da-b1667a45b838")
 	)
 	(embedded_fonts no)
-	(model "C:/Users/Farino/Downloads/LIB_AMT0450003DB0000G/AMT0450003DB0000G/3D/AMT0450003DB0000G.stp"
+	(model "${KIPRJMOD}/libs/3dmodels/AMT0450003DB0000G.step"
 		(offset
 			(xyz 4.249999936 6.249999906 2.029999941)
 		)
