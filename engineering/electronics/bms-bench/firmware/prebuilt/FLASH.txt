@@ -1,0 +1,22 @@
+Prebuilt "Longshot BMS" firmware, bench testing only.
+  n16r8/  ESP32-S3-WROOM-1-N16R8 (16 MB flash)  HW_NAME "Longshot BMS"
+  n8r8/   ESP32-S3-WROOM-1-N8R8  (8 MB flash)   HW_NAME "Longshot BMS N8R8"
+Use the folder that matches your module; a 16 MB image does not boot on 8 MB.
+
+Built from VESC Express c085911 + longshot-bms.patch with ESP-IDF v5.5.4.
+2026-12-03: fixes LTC6813 start-up failing whenever NTCs are fitted on GPIO1/GPIO2.
+
+UPDATE an already flashed board (keeps the Lisp script and settings):
+  Browser (https://espressif.github.io/esptool-js/): do NOT erase; add only
+    0x20000  vesc_express.bin
+  and press Program.
+  Command line, from inside the matching folder:
+    python -m esptool --chip esp32s3 -b 460800 write-flash 0x20000 vesc_express.bin
+
+FIRST FLASH of a blank board (erases everything, then upload the Lisp script again):
+  0x0      bootloader/bootloader.bin
+  0x8000   partition_table/partition-table.bin
+  0xf000   ota_data_initial.bin
+  0x20000  vesc_express.bin
+  or: python -m esptool --chip esp32s3 erase-flash
+      python -m esptool --chip esp32s3 -b 460800 write-flash "@flash_args"
