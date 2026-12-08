@@ -1,0 +1,7 @@
+{
+  "ignorePatterns": [
+    {
+      "pattern": "^https://(www\\.analog\\.com|wcm-cce\\.cldnet\\.analog\\.com)/"
+    }
+  ]
+}
