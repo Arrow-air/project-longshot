@@ -1,0 +1,13 @@
+Ref,Qty,Description,Manufacturer,Manufacturer part number,Supplier,Supplier part number,Approx. unit price at order,Notes
+U1,1,"LTC6813-1 18-cell monitor demo board, with isoSPI patch cable",Analog Devices,DC2350B,DigiKey,505-DC2350B-ND,EUR 198.79,"Used unmodified. Cells on J1 pins 1-15, pins 16-19 bridged to 15. isoSPI on J4."
+U2,1,LTC6820 dual isoSPI master adapter,Analog Devices,DC2792B,DigiKey,,EUR 101.26,"3.3 V from the ESP32 into J6 pin 5 (5V). SPI on J4 pins 3-6, J4 pin 2 (AUX CS) to 3.3 V. isoSPI from J2 (MAIN)."
+U3,1,"ESP32-S3-DevKitC-1 with ESP32-S3-WROOM-1-N16R8 module, headers fitted",Espressif (module),ESP32-S3-DevKitC-1 N16R8,Amazon.de,B0FYFF8CB2,,"Image firmware/prebuilt/n16r8. An N8R8 board (DigiKey 1965-ESP32-S3-DEVKITC-1-N8R8-ND) works with firmware/prebuilt/n8r8."
+U4,1,"CAN Pal transceiver TJA1051T/3, 3.3 V logic",Adafruit,5708,DigiKey,1528-5708-ND,USD 3.95,"Solder the header. Switchable 120R termination. Vcc from 3.3 V, TX to GPIO16, RX to GPIO17, SLNT open."
+W1,1,"Jumper wires female/female, 40 x 150 mm",Adafruit,266,DigiKey,1528-1379-ND,,"ESP32 to DC2792B, CAN Pal, NTCs on DC2350B J3."
+W2,1,Small breadboard,any,,any,,,"3.3 V and GND rails: 3.3 V goes to DC2792B J6 pin 5, DC2792B J4 pin 2 and the CAN Pal."
+W3,10,Jumper wires male/female,any,,any,,,"From the breadboard rails to the board headers."
+RT1-RT4,4,"NTC 10k, B 3977, for DC2350B J3 (GPIO1/2/6/7)",Vishay BC Components,NTCLE100E3103JB0,DigiKey,BC2301-ND,USD 0.60,Matches HW_NTC_R25 / HW_NTC_BETA in hw_longshot_bms.h.
+R1-R14,14,"100R 2W, resistor ladder for first power-up",Yageo,RSF200JB-73-100R,DigiKey,100W-2-ND,,"14 in series across a 50 V / 100 mA supply into DC2350B J1."
+J1,2,"Micro-Fit 3.0 receptacle housing, dual row, 16 pos",Molex,0430251600,DigiKey,,,"Mates the SL_PCB balance header 43045-1612. 1 + 1 spare."
+J1-T,20,"Micro-Fit 3.0 female crimp terminal, tin, 20-24 AWG",Molex,0430300007,DigiKey,WM1837-ND,,"Tin, to match the tin-plated 43045-1612 header. 15 sense lines + spares."
+TOOL,1,Micro-Fit 3.0 hand crimp tool (optional),Molex,2133094900,DigiKey,,USD 356,"Only if no Micro-Fit crimper is at hand; a generic 3.0 mm ratchet crimper also works for a bench harness."

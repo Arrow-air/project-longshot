@@ -9,6 +9,8 @@
         "^engineering/electronics/pcbs/.*/kicad/EASYEDA_MODELS/.*\\.(stp|step)$",
         "^engineering/electronics/pcbs/.*/kicad/production/.*$",
         "^engineering/electronics/pcbs/.*/kicad/(fabrication-toolkit-options\\.json|jlc-kicad-lib-loader\\.ini)$",
-        "^engineering/electronics/pcbs/.*/manufacturing/.*\\.(stp|step)$"
+        "^engineering/electronics/pcbs/.*/manufacturing/.*\\.(stp|step)$",
+        "^engineering/electronics/bms-bench/firmware/(source|prebuilt)/.*$",
+        "^engineering/electronics/bms-bench/firmware/.*\\.patch$"
     ]
 }
