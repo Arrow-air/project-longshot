@@ -1,0 +1,21 @@
+LONGSHOT 14S9P    /    REV 36    /    FP154-D4    /    15 DEC 2026
+Geometric review of saved KiCad copper. Plan view from the front.
+Coordinates from the lower left of the board envelope, +Y up, mm.
+
+170 straight sections on 45 degree increments. 99 tangent bends, each 45 degrees.
+59 arcs at nominal R1.00. Remaining radii 0.37 to 0.72 mm.
+11 branch nodes. See Branches.csv. Minimum incident angle 90 degrees.
+No acute branches, unrounded two-way elbows or inline width changes.
+78 track departures at pad centers, all straight and axial.
+Minimum straight length beyond pad envelope 0.175 mm.
+No open track tips outside pads or vias. No duplicate or intersecting
+same-net centerlines away from shared endpoints on either layer.
+Intersections use chords of 0.75 degrees on arcs. Endpoint directions
+use the fitted tangent. Adjacent copper merges at intentional junctions.
+36 vias, all 0.60 OD / 0.30 drill. Minimum center spacing 1.3936 mm.
+Minimum via land to SMD bounding rectangle gap 0.270 mm.
+Front glass rectangle clear of track routes, via lands and SMD pads.
+F.Cu 115.26 mm, B.Cu 622.18 mm. Totals include branches but
+exclude filled planes, pad length outside routes and via barrels.
+This review supplements KiCad DRC. It does not measure electrical noise,
+switching performance, signal quality or adhesive flatness on a sample.

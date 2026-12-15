@@ -1,0 +1,10 @@
+PASS 444 components and 163 pin assignments
+PASS 24 component values and manufacturer part numbers
+PASS board hash, four power nets, extracted gate geometry, 361 contact drills and 26 aligned PACK- vias
+PASS 60 additional pin assignments and 12 supply / latch values
+PASS all 1358 pin assignments compared to Rev 28 reference
+PASS stored DRC and ERC report counts. Run KiCad again for changed designs.
+PASS 101 DC cases, reference loss at 80 and 150 A
+PASS measurement map and all 16 static reset cases
+PASS BOM, CPL, Gerber archive, 6 copper thicknesses and 20 F201 drills
+PASS TVS geometries, assignments and supply codes

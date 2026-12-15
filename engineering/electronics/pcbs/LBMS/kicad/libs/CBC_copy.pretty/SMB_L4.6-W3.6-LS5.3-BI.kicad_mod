@@ -1,0 +1,382 @@
+(footprint "SMB_L4.6-W3.6-LS5.3-BI"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.175 -3.5 0)
+		(layer "F.SilkS")
+		(uuid "7ce16906-dd94-476e-8c95-ccd5238c2abe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SMB_L4.6-W3.6-LS5.3-BI"
+		(at 0 2.840433 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "492253dc-1bcd-44bd-b469-b2bdf719c9fc")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ5.0CA/84487.html"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4a42afe5-572b-4869-9fb4-1d48e5b456f1")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):5V Clamping Voltage:9.2V Peak Pulse Current (Ipp):65.3A Peak Pulse Power Dissipation (Ppp):600W Voltage - Breakdown:6.4V Reverse Leakage Current (Ir):65.3uA Operating Temperature:-65°C~+150°C Operating"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "96f2f76f-1c21-46a8-bdc4-5cc880668c21")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC_3DModel_Q" "3b5b94086fe141c58d620ee4d1fc9222"
+		(at 0 0 270)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "9e8ccefc-39d2-4644-ba40-78e1831d729b")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC_3D_Size" "5.4 3.6"
+		(at 0 0 270)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "bde4f262-5dc7-42e9-a544-624a16b2ace3")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer Part" "SMBJ5.0CA"
+		(at 0 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e59db247-be24-4997-a199-cf1b5a5ea983")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "Littelfuse(美国力特)"
+		(at 0 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "82bdcc7c-901f-4a63-b93c-dc7de0d47223")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier Part" "C83323"
+		(at 0 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15fd86c9-b189-4d3c-b313-ed9764faed35")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier" "LCSC"
+		(at 0 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc12cf4f-289f-4d79-82b2-7a4a4143da95")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part Name" "双向TVS 5V截止 峰值浪涌电流：65.3A"
+		(at 0 0 90)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "122fd5ff-0227-4004-92df-f52aede34f4e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start 2.663 -1.905)
+		(end -2.591 -1.887)
+		(stroke
+			(width 0.1525)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "46901bf6-42b5-4d05-b658-66656a09371a")
+	)
+	(fp_line
+		(start 2.667 1.905)
+		(end -2.5995 1.8905)
+		(stroke
+			(width 0.1525)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f062fbbc-0c00-4c6d-8a3a-2c70ff4f07f0")
+	)
+	(fp_poly
+		(pts
+			(xy -0.762 0.762) (xy -0.762 -0.762) (xy 0 0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "416d0bca-1890-49d1-ad69-5a5c2c7bfac3")
+	)
+	(fp_poly
+		(pts
+			(xy 0.762 0.762) (xy 0 0) (xy 0.762 -0.762)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "d854f2b8-4ef2-4441-9ed3-17acd74f6065")
+	)
+	(fp_poly
+		(pts
+			(xy -2.667 -1.905) (xy -2.667 -1.2155) (xy -2.21 -1.2155) (xy -2.21 -1.905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "bac5a82d-a8be-46f4-82a8-bb09a3899c89")
+	)
+	(fp_poly
+		(pts
+			(xy -2.667 1.905) (xy -2.667 1.2155) (xy -2.21 1.2155) (xy -2.21 1.905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "e4d4f17c-c4b7-48be-8db3-32b843f083fa")
+	)
+	(fp_poly
+		(pts
+			(xy 2.286 -1.905) (xy 2.286 -1.2155) (xy 2.743 -1.2155) (xy 2.743 -1.905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "f33b4a61-8a5a-4114-afcd-5c02471553c9")
+	)
+	(fp_poly
+		(pts
+			(xy 2.286 1.905) (xy 2.286 1.2155) (xy 2.743 1.2155) (xy 2.743 1.905)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "72a9351c-936c-45a7-9c62-c17ef39af313")
+	)
+	(fp_poly
+		(pts
+			(xy -0.762 0.762) (xy -0.762 -0.762) (xy 0 0)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "6a51f0ee-0904-46c1-9902-494848af7d1d")
+	)
+	(fp_poly
+		(pts
+			(xy 0.762 0.762) (xy 0 0) (xy 0.762 -0.762)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "908da674-a1a0-4a91-9300-8f35c98e8e21")
+	)
+	(fp_rect
+		(start -3.66475 -2.0855)
+		(end 3.66475 2.115433)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "17d327d8-19a2-41f2-a6c8-cb7b82b73354")
+	)
+	(fp_line
+		(start -2.2485 -1.81)
+		(end 2.3515 -1.81)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2e3f83e8-e429-4fbc-876f-7ceafa5c40b5")
+	)
+	(fp_line
+		(start -2.2485 1.81)
+		(end -2.2485 -1.81)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "da10dc7d-6be6-4dae-b95f-dd18bf0b063b")
+	)
+	(fp_line
+		(start 2.3515 -1.81)
+		(end 2.3515 1.81)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "667d5d14-d30f-4b97-830b-eea62ac6ec62")
+	)
+	(fp_line
+		(start 2.3515 1.81)
+		(end -2.2485 1.81)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "af170e9d-26e5-4a59-ac61-c819b6e8665b")
+	)
+	(fp_poly
+		(pts
+			(xy -2.644567 1.787039) (xy -2.677039 1.754567) (xy -2.722961 1.754567) (xy -2.755433 1.787039) (xy -2.755433 1.832961)
+			(xy -2.722961 1.865433) (xy -2.677039 1.865433) (xy -2.644567 1.832961)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "c0cba7fd-de11-4d18-8f9d-06e6ace26926")
+	)
+	(fp_poly
+		(pts
+			(xy -2.7 -1.025) (xy -2.7 1.025) (xy -1.5675 1.025) (xy -1.5675 -1.025)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "4acdc6bf-6d86-4d60-9911-57ba4bb53892")
+	)
+	(fp_poly
+		(pts
+			(xy 2.7 -1.025) (xy 2.7 1.025) (xy 1.5675 1.025) (xy 1.5675 -1.025)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "73a5aebd-2132-4c45-a173-7c0cc9dc97d2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 270)
+		(layer "F.Fab")
+		(uuid "ce78728a-7f48-4449-92e0-221c05d6721e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.391 0 90)
+		(size 2.0475 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "3d180cdd-e78c-4998-8c84-a22ee59f1bae")
+	)
+	(pad "2" smd rect
+		(at 2.391 0 90)
+		(size 2.0475 2.4)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "d239b628-04b5-418f-9016-763d424087e8")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/3dmodels/SMB_L4.6-W3.6-LS5.3-BI.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

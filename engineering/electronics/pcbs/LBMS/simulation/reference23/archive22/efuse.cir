@@ -1,0 +1,66 @@
+* LBMS_PCB rev 22 sensitivity estimate: electronic fuse, short circuit at the ET60S output
+* Node 0 = PACK- (cell minus). All main FETs lumped (m=7). Values from the schematic; IC behaviour from datasheet numbers.
+.param LEXT=0.2u REXT=1m RPK=20m LPK=0.3u ILOAD=80
+* ---- pack: 14S9P 21700, 58.8 V full, assumed 20 mOhm, 0.3 uH (cells, welds, busbars)
+Vemf pp 0 58.8
+Rpk pp p1 {RPK}
+Lpk p1 bp {LPK}
+* ---- board plus path: copper + shunts (6 x 0.3 mOhm) + copper
+Rcu1 bp bp2 0.08m
+Rsh bp2 bs 0.05m
+Rcu2 bs outp 0.05m
+* ---- load before the fault, then a short between plus and BATT-
+Rld outp ld {58.8/ILOAD}
+Lld ld bm 2u
+S1 outp sx ctl 0 SWF
+Lext sx sy {LEXT}
+Rext sy bm {REXT}
+Vctl ctl 0 PULSE(0 1 200u 100n 100n 1 2)
+.model SWF SW(Ron=0.1m Roff=1e6 Vt=0.5 Vh=0.1)
+* ---- output clamp: D516 FSV10150V (anode BATT-, cathode BATT+_S), D517 SMBJ78CA bidirectional
+D516 bm bs DSCH
+D521 bm bs DSCH
+* pack-side TVS D520 SMDJ64A (3 kW, breakdown about 75 V; 0.25 Ohm assumed for microsecond pulses)
+Dtv 0 bp DTV
+.model DTV D(Is=1n N=1.5 Rs=0.25 BV=75 IBV=1m Cjo=2n)
+.model DSCH D(Is=20u N=1.3 Rs=8m Cjo=600p BV=165 IBV=100u)
+Dt1 bs tm DTVS
+Dt2 bm tm DTVS
+.model DTVS D(Is=1n N=1.5 Rs=0.45 BV=91 IBV=1m Cjo=300p)
+* ---- main FETs: 7 x SP015N03BGHTO (150 V, 3.3 mOhm typ at 10V and 20A, 3.8 mOhm max, Qg 122 nC typ, Ciss 8.538 nF typ, approximate VDMOS model unchanged), drain BATT-, source PACK-
+Rcu3 bm bmd 0.03m
+M1 bmd g ks SPFET m=7
+Rcu4 ks 0 0.05m
+.model SPFET VDMOS(Vto=3.2 Kp=230 Lambda=0.01 Rd=1.6m Rs=0.6m Rg=1.5 Cgdmax=3.5n Cgdmin=50p A=0.6 Cgs=9.5n Cjo=5n Is=50p Rb=2m BV=165 IBV=1m)
+* gate network: 100 Ohm and 10 k per FET (7 in parallel), SMBJ13CA clamp left out
+Rg drv g {100/7}
+Rgpd g 0 {10k/7}
+* ---- current measurement: INA240A2 (50 V/V, 400 kHz), mid-rail 1.65 V, output limited to the rails
+Bina ina0 0 V = 1.65 + 50*V(bp2,bs)
+Rina ina0 ina1 1k
+Cina ina1 0 398p
+Bis isense 0 V = min(max(V(ina1), 0.02), 3.28)
+* ---- R214 / C204 filter and window comparator TLV3202 (40 ns), thresholds 1.015 V / 2.285 V (12k / 15k / 12k)
+R214 isense isf 1k
+C204 isf 0 10n
+Bcmp cmp 0 V = (V(isf) > 2.285 || V(isf) < 1.015) ? 3.3 : 0
+Rcd cmp cmpd 100
+Ccd cmpd 0 400p
+* ---- latch U501 (74LVC2G02): set at the start, reset by LATCH_RST
+Bq q 0 V = (V(cmpd) > 1.65) ? 0 : ((V(qd) > 1.65) ? 3.3 : 0)
+Rq q qd 100
+Cqd qd 0 50p
+.nodeset V(qd)=3.3 V(q)=3.3 V(g)=12 V(drv)=12 V(l1)=3.3 V(l2)=3.3 V(isf)=1.9 V(cmpd)=0
+* ---- Q503 (LMUN5235, storage time about 0.8 us) and gate driver U507 ICPL-314P (t_PHL about 0.35 us, 0.6 A)
+Rl1 qd l1 1k
+Cl1 l1 0 0.67n
+Bl led 0 V = (V(l1) > 1.0) ? 3.3 : 0
+Rl2 led l2 1k
+Cl2 l2 0 0.5n
+Bdrv 0 drv I = max(min((((V(l2) > 1.65) ? 12 : 0) - V(drv))/4, 0.6), -0.6)
+Cdrv drv 0 100p
+Rdrv drv 0 1e6
+.options method=gear reltol=2e-3 abstol=1e-6 vntol=1e-4 itl4=200
+.save all @m1[id] @d516[id]
+.tran 20n 300u 0 20n
+.end

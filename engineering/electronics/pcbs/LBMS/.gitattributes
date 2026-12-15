@@ -1,0 +1,7 @@
+# Preserve the bytes of revision-controlled exports and the SHA-256 manifest.
+* -text
+*.png binary
+*.pdf binary
+*.zip binary
+*.npz binary
+*.npy binary

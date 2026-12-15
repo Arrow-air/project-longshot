@@ -1,0 +1,293 @@
+* LBMS_PCB rev 25 sensitivity study: electronic fuse, short circuit at the ET60S output
+* Node 0 = PACK- (cell minus). Seven independent devices. Model assumptions in README.md.
+.param LEXT=0.2u REXT=1m RPK=20m LPK=0.3u ILOAD=80
+* ---- pack: 14S9P 21700, 58.8 V full, see parameters, sweep values are assumptions (cells, welds, busbars)
+Vemf pp 0 58.8
+Rpk pp p1 {RPK}
+Lpk p1 bp {LPK}
+* ---- board plus path: copper + shunts (6 x 0.3 mOhm) + copper
+Rcu1 bp bp2 0.0207m
+Rsh bp2 bs 0.05m
+Rcu2 bs outp 0.087m
+* ---- load before the fault, then a short between plus and BATT-
+Rld outp ld {58.8/ILOAD-RPK-0.8m}
+Lld ld bm 2u
+S1 outp sx ctl 0 SWF
+Lext sx sy {LEXT}
+Rext sy bm {REXT}
+Vctl ctl 0 PULSE(0 1 2u 100n 100n 1 2)
+.model SWF SW(Ron=0.1m Roff=1e6 Vt=0.5 Vh=0.1)
+* ---- output clamp: D516 FSV10150V (anode BATT-, cathode BATT+_S), D517 SMBJ78CA bidirectional
+V516 bm b516 0
+D516 b516 bs DSCH
+V521 bm b521 0
+D521 b521 bs DSCH
+* D520 positive surge equivalent only. Ltv includes mounting and local bus loop.
+Ltv bp tv 5n
+Dtv 0 tv DTV
+* D522 local bidirectional TVS across external drain and source planes, positive pulse only
+L2 bm t2 5n
+D2 0 t2 DTV2
+.model DTV2 D(Is=1n N=1.5 Rs=0.005 BV=76 IBV=10m Cjo=1.3n)
+.model DTV D(Is=1n N=1.5 Rs=0.005 BV=76 IBV=10m Cjo=1.3n)
+.model DSCH D(Is=20u N=1.3 Rs=8m Cjo=600p BV=165 IBV=100u)
+Dt1 bs tm DTVS
+Dt2 bm tm DTVS
+.model DTVS D(Is=1n N=1.5 Rs=0.45 BV=91 IBV=1m Cjo=300p)
+* driver reference and mounting inductances, not extracted
+Lbus bm b1 3n
+Lsrc s1a 0 1n
+Vbank b1 dd 0
+Rdx0 dP01 dd 0.2m
+Rdx1 dP02 dd 0.2m
+Rdc1_0 dP02 dP01 0.00723650673m
+Rdx2 dP03 dd 0.2m
+Rdc2_0 dP03 dP01 0.223409339m
+Rdc2_1 dP03 dP02 0.00742436903m
+Rdx3 dP04 dd 0.2m
+Rdc3_0 dP04 dP01 0.804888925m
+Rdc3_1 dP04 dP02 0.274694109m
+Rdc3_2 dP04 dP03 0.00741511749m
+Rdx4 dP05 dd 0.2m
+Rdc4_0 dP05 dP01 1.58503317m
+Rdc4_1 dP05 dP02 0.83753595m
+Rdc4_2 dP05 dP03 0.225637775m
+Rdc4_3 dP05 dP04 0.0072481056m
+Rdc5_0 dQ501 dP01 13.6955519m
+Rdc5_1 dQ501 dP02 9.77380813m
+Rdc5_2 dQ501 dP03 4.09181478m
+Rdc5_3 dQ501 dP04 1.23811548m
+Rdc5_4 dQ501 dP05 0.300279469m
+Rdc6_0 dQ504 dP01 3.68273064m
+Rdc6_1 dQ504 dP02 1.63908807m
+Rdc6_2 dQ504 dP03 0.476735611m
+Rdc6_3 dQ504 dP04 0.288286345m
+Rdc6_4 dQ504 dP05 0.346797861m
+Rdc6_5 dQ504 dQ501 0.0476220027m
+Rdc7_0 dQ505 dP01 0.358130617m
+Rdc7_1 dQ505 dP02 0.296696101m
+Rdc7_2 dQ505 dP03 0.447631072m
+Rdc7_3 dQ505 dP04 1.45579187m
+Rdc7_4 dQ505 dP05 3.61603613m
+Rdc7_5 dQ505 dQ501 16.7811923m
+Rdc7_6 dQ505 dQ504 0.0559258921m
+Rdc8_0 dQ507 dP01 0.11048981m
+Rdc8_1 dQ507 dP02 0.837625524m
+Rdc8_2 dQ507 dP03 2.42216305m
+Rdc8_3 dQ507 dP04 5.22420268m
+Rdc8_4 dQ507 dP05 7.60679281m
+Rdc8_5 dQ507 dQ501 41.9636075m
+Rdc8_6 dQ507 dQ504 11.6014732m
+Rdc8_7 dQ507 dQ505 0.0476719711m
+Rdc9_0 dQ508 dP01 3.18277165m
+Rdc9_1 dQ508 dP02 1.4929744m
+Rdc9_2 dQ508 dP03 0.446354384m
+Rdc9_3 dQ508 dP04 0.253606316m
+Rdc9_4 dQ508 dP05 0.209509197m
+Rdc9_5 dQ508 dQ501 7.22056304m
+Rdc9_6 dQ508 dQ504 5.29705616m
+Rdc9_7 dQ508 dQ505 14.2511822m
+Rdc9_8 dQ508 dQ507 20.1835392m
+Rdc10_0 dQ509 dP01 0.358093848m
+Rdc10_1 dQ509 dP02 0.296661448m
+Rdc10_2 dQ509 dP03 0.447450667m
+Rdc10_3 dQ509 dP04 1.44998176m
+Rdc10_4 dQ509 dP05 3.47671287m
+Rdc10_5 dQ509 dQ501 53.6281055m
+Rdc10_6 dQ509 dQ504 16.7358348m
+Rdc10_7 dQ509 dQ505 7.93162186m
+Rdc10_8 dQ509 dQ507 5.36296983m
+Rdc10_9 dQ509 dQ508 0.0558150345m
+Rdc11_0 dQ510 dP01 0.110488892m
+Rdc11_1 dQ510 dP02 0.837553358m
+Rdc11_2 dQ510 dP03 2.42079473m
+Rdc11_3 dQ510 dP04 5.20512802m
+Rdc11_4 dQ510 dP05 7.44876062m
+Rdc11_5 dQ510 dQ501 73.6484025m
+Rdc11_6 dQ510 dQ504 23.9622956m
+Rdc11_7 dQ510 dQ505 5.36398268m
+Rdc11_8 dQ510 dQ507 0.410442524m
+Rdc11_9 dQ510 dQ508 9.97533114m
+Rdc11_10 dQ510 dQ509 0.0476717226m
+Rsx0 sB205.5 s1a 0.03m
+Rsx1 sB232.5 s1a 0.03m
+Rsc1_0 sB232.5 sB205.5 0.0749280838m
+Rsx2 sB259.5 s1a 0.03m
+Rsc2_0 sB259.5 sB205.5 1.89897902m
+Rsc2_1 sB259.5 sB232.5 0.0713357478m
+Rsx3 sB286.5 s1a 0.03m
+Rsc3_0 sB286.5 sB205.5 15.6589249m
+Rsc3_1 sB286.5 sB232.5 1.46061712m
+Rsc3_2 sB286.5 sB259.5 0.0569497174m
+Rsc4_0 sQ501 sB205.5 0.35247131m
+Rsc4_1 sQ501 sB232.5 1.79031705m
+Rsc4_2 sQ501 sB259.5 32.5446763m
+Rsc4_3 sQ501 sB286.5 591.935607m
+Rsc5_0 sQ504 sB205.5 0.273576689m
+Rsc5_1 sQ504 sB232.5 0.527397477m
+Rsc5_2 sQ504 sB259.5 8.29752717m
+Rsc5_3 sQ504 sB286.5 167.322443m
+Rsc5_4 sQ504 sQ501 0.576391276m
+Rsc6_0 sQ505 sB205.5 0.610922483m
+Rsc6_1 sQ505 sB232.5 0.264179386m
+Rsc6_2 sQ505 sB259.5 2.11729911m
+Rsc6_3 sQ505 sB286.5 45.9714621m
+Rsc6_4 sQ505 sQ501 4.50924969m
+Rsc6_5 sQ505 sQ504 0.60664725m
+Rsc7_0 sQ507 sB205.5 2.0211634m
+Rsc7_1 sQ507 sB232.5 0.201913694m
+Rsc7_2 sQ507 sB259.5 0.415925522m
+Rsc7_3 sQ507 sB286.5 9.22354513m
+Rsc7_4 sQ507 sQ501 21.7216382m
+Rsc7_5 sQ507 sQ504 4.75225317m
+Rsc7_6 sQ507 sQ505 0.606080284m
+Rsc8_0 sQ508 sB205.5 0.208489817m
+Rsc8_1 sQ508 sB232.5 0.572143445m
+Rsc8_2 sQ508 sB259.5 8.98315574m
+Rsc8_3 sQ508 sB286.5 177.637883m
+Rsc8_4 sQ508 sQ501 1.08334756m
+Rsc8_5 sQ508 sQ504 0.48436148m
+Rsc8_6 sQ508 sQ505 1.48606272m
+Rsc8_7 sQ508 sQ507 5.77485543m
+Rsc9_0 sQ509 sB205.5 0.668011692m
+Rsc9_1 sQ509 sB232.5 0.359917702m
+Rsc9_2 sQ509 sB259.5 2.98118433m
+Rsc9_3 sQ509 sB286.5 64.6157463m
+Rsc9_4 sQ509 sQ501 6.18813672m
+Rsc9_5 sQ509 sQ504 1.61451306m
+Rsc9_6 sQ509 sQ505 0.652298872m
+Rsc9_7 sQ509 sQ507 1.59087161m
+Rsc9_8 sQ509 sQ508 0.755027987m
+Rsc10_0 sQ510 sB205.5 1.86149029m
+Rsc10_1 sQ510 sB232.5 0.243532821m
+Rsc10_2 sQ510 sB259.5 0.681428296m
+Rsc10_3 sQ510 sB286.5 15.1272168m
+Rsc10_4 sQ510 sQ501 21.2913535m
+Rsc10_5 sQ510 sQ504 5.22515745m
+Rsc10_6 sQ510 sQ505 1.20681635m
+Rsc10_7 sQ510 sQ507 0.414592609m
+Rsc10_8 sQ510 sQ508 4.52445682m
+Rsc10_9 sQ510 sQ509 0.661987897m
+* shared gate trunk, LED load
+Rtr drv drx 0.06242296645
+Ltr drx fan 34.855463500000006n
+R541 drv led503 1800
+D503led led503 0 dgled
+.model dgled D(Is=1e-18 N=2 Rs=4)
+.model dgg D(Is=1p Rs=0.14 BV=15.2 IBV=1m Cjo=0)
+* Q501 with independent local source, gate resistor, TVS and 10k
+Ld501 dQ501 dx501 1.5n
+Vs501 dx501 d501 0
+M501 d501 g501 s501 mod501
+.model mod501 VDMOS(Vto=3.0 Kp=190 Lambda=0.005 Rd=1.85m Rs=0.7m Rg=1.5 Cgdmax=3.5n Cgdmin=24.0p A=0.6 Cgs=9.45n Cjo=5.9n Vj=0.8 M=0.5 Is=50p Rb=2m BV=165 IBV=1m)
+Ls501 s501 sQ501 1.5n
+Rg501 fan gr501 470.01598777731
+Lg501 gr501 g501 11.027185299999998n
+Rp501 g501 sQ501 10k
+Dga501 g501 gc501 dgg
+Dgb501 sQ501 gc501 dgg
+Cg501 g501 sQ501 1n
+* Q504 with independent local source, gate resistor, TVS and 10k
+Ld504 dQ504 dx504 1.5n
+Vs504 dx504 d504 0
+M504 d504 g504 s504 mod504
+.model mod504 VDMOS(Vto=3.0 Kp=190 Lambda=0.005 Rd=1.85m Rs=0.7m Rg=1.5 Cgdmax=3.5n Cgdmin=24.0p A=0.6 Cgs=9.45n Cjo=5.9n Vj=0.8 M=0.5 Is=50p Rb=2m BV=165 IBV=1m)
+Ls504 s504 sQ504 1.5n
+Rg504 fan gr504 470.03357190472
+Lg504 gr504 g504 21.545733599999995n
+Rp504 g504 sQ504 10k
+Dga504 g504 gc504 dgg
+Dgb504 sQ504 gc504 dgg
+Cg504 g504 sQ504 1n
+* Q505 with independent local source, gate resistor, TVS and 10k
+Ld505 dQ505 dx505 1.5n
+Vs505 dx505 d505 0
+M505 d505 g505 s505 mod505
+.model mod505 VDMOS(Vto=3.0 Kp=190 Lambda=0.005 Rd=1.85m Rs=0.7m Rg=1.5 Cgdmax=3.5n Cgdmin=24.0p A=0.6 Cgs=9.45n Cjo=5.9n Vj=0.8 M=0.5 Is=50p Rb=2m BV=165 IBV=1m)
+Ls505 s505 sQ505 1.5n
+Rg505 fan gr505 470.04106370046
+Lg505 gr505 g505 25.728969799999994n
+Rp505 g505 sQ505 10k
+Dga505 g505 gc505 dgg
+Dgb505 sQ505 gc505 dgg
+Cg505 g505 sQ505 1n
+* Q507 with independent local source, gate resistor, TVS and 10k
+Ld507 dQ507 dx507 1.5n
+Vs507 dx507 d507 0
+M507 d507 g507 s507 mod507
+.model mod507 VDMOS(Vto=3.0 Kp=190 Lambda=0.005 Rd=1.85m Rs=0.7m Rg=1.5 Cgdmax=3.5n Cgdmin=24.0p A=0.6 Cgs=9.45n Cjo=5.9n Vj=0.8 M=0.5 Is=50p Rb=2m BV=165 IBV=1m)
+Ls507 s507 sQ507 1.5n
+Rg507 fan gr507 470.051318932415
+Lg507 gr507 g507 30.755241449999993n
+Rp507 g507 sQ507 10k
+Dga507 g507 gc507 dgg
+Dgb507 sQ507 gc507 dgg
+Cg507 g507 sQ507 1n
+* Q508 with independent local source, gate resistor, TVS and 10k
+Ld508 dQ508 dx508 1.5n
+Vs508 dx508 d508 0
+M508 d508 g508 s508 mod508
+.model mod508 VDMOS(Vto=3.0 Kp=190 Lambda=0.005 Rd=1.85m Rs=0.7m Rg=1.5 Cgdmax=3.5n Cgdmin=24.0p A=0.6 Cgs=9.45n Cjo=5.9n Vj=0.8 M=0.5 Is=50p Rb=2m BV=165 IBV=1m)
+Ls508 s508 sQ508 1.5n
+Rg508 fan gr508 470.017533871725
+Lg508 gr508 g508 10.490486749999988n
+Rp508 g508 sQ508 10k
+Dga508 g508 gc508 dgg
+Dgb508 sQ508 gc508 dgg
+Cg508 g508 sQ508 1n
+* Q509 with independent local source, gate resistor, TVS and 10k
+Ld509 dQ509 dx509 1.5n
+Vs509 dx509 d509 0
+M509 d509 g509 s509 mod509
+.model mod509 VDMOS(Vto=3.0 Kp=190 Lambda=0.005 Rd=1.85m Rs=0.7m Rg=1.5 Cgdmax=3.5n Cgdmin=24.0p A=0.6 Cgs=9.45n Cjo=5.9n Vj=0.8 M=0.5 Is=50p Rb=2m BV=165 IBV=1m)
+Ls509 s509 sQ509 1.5n
+Rg509 fan gr509 470.033453223055
+Lg509 gr509 g509 20.079464649999984n
+Rp509 g509 sQ509 10k
+Dga509 g509 gc509 dgg
+Dgb509 sQ509 gc509 dgg
+Cg509 g509 sQ509 1n
+* Q510 with independent local source, gate resistor, TVS and 10k
+Ld510 dQ510 dx510 1.5n
+Vs510 dx510 d510 0
+M510 d510 g510 s510 mod510
+.model mod510 VDMOS(Vto=3.0 Kp=190 Lambda=0.005 Rd=1.85m Rs=0.7m Rg=1.5 Cgdmax=3.5n Cgdmin=24.0p A=0.6 Cgs=9.45n Cjo=5.9n Vj=0.8 M=0.5 Is=50p Rb=2m BV=165 IBV=1m)
+Ls510 s510 sQ510 1.5n
+Rg510 fan gr510 470.044880145015
+Lg510 gr510 g510 27.159979449999994n
+Rp510 g510 sQ510 10k
+Dga510 g510 gc510 dgg
+Dgb510 sQ510 gc510 dgg
+Cg510 g510 sQ510 1n
+* ---- current measurement: INA241A3 (50 V/V, 1.1 MHz), mid-rail 1.65 V, output limited to the rails
+* 6x10 ohm in parallel on each side, assumed 0.6 ohm per conducting sense switch
+Rpos bp2 sp 2.266667
+Rneg bs sn 2.266667
+C201 sp sn 100n
+Bina ina0 0 V = 1.65 + 50*V(sp,sn)
+Rina ina0 ina1 1k
+Cina ina1 0 145p
+Bis isense 0 V = min(max(V(ina1), 0.02), 3.28)
+* ---- R214 / C204 filter and window comparator TLV3202 (40 ns), thresholds 1.015 V / 2.285 V (12k / 15k / 12k)
+R214 isense isf 1k
+C204 isf 0 2.2n
+Bcmp cmp 0 V = (V(isf) > 2.285 || V(isf) < 1.015) ? 3.3 : 0
+Rcd cmp cmpd 100
+Ccd cmpd 0 400p
+* ---- latch U501 (74LVC2G02): set at the start, reset by LATCH_RST
+Bq q 0 V = (V(cmpd) > 1.65) ? 0 : ((V(qd) > 1.65) ? 3.3 : 0)
+Rq q qd 100
+Cqd qd 0 50p
+.nodeset V(qd)=3.3 V(q)=3.3 V(g)=12 V(drv)=12 V(l1)=3.3 V(l2)=3.3 V(isf)=1.9 V(cmpd)=0
+* Q503 + U507 assumed delay and limited drive
+Rl1 qd l1 1k
+Cl1 l1 0 0.67n
+Bl led 0 V = (V(l1) > 1.0) ? 3.3 : 0
+Rl2 led l2 1k
+Cl2 l2 0 0.115n
+Bdrv 0 drv I = max(min((((V(l2) > 1.65) ? 11.6 : 0) - V(drv))/4, 0.6), -0.6)
+Cdrv drv 0 100p
+Rdrv drv 0 1e6
+.options method=gear reltol=0.001 abstol=1e-6 vntol=1e-4 itl4=250
+.tran 6n 42u 0 6n
+.end

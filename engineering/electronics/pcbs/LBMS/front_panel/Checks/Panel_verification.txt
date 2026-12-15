@@ -1,0 +1,23 @@
+Found 0 violations
+Saved ERC Report to /tmp/tmp_b36h2pi/erc.rpt
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /tmp/tmp_b36h2pi/drc.rpt
+PASS 113 electrical and anchor pads
+PASS Harness A and both schematic pin assignments
+PASS J703 contact table
+PASS U701 enable, clear, serial signals and four-wire display mode
+PASS Q7 through R703 to D705
+PASS Q6 through R704 to D706
+PASS Q5 through R705 to D707
+PASS Q4 through R706 to D708
+PASS VGH and VGL measurement nodes
+PASS all ten panel service GPIOs match U401
+PASS J703 coordinates and 26 aperture sizes in gbl
+PASS J703 coordinates and 26 aperture sizes in gbp
+PASS 31 positions across both sides
+PASS all 31 placements including C506794, C2986030 and C38117
+PASS nine plots and two drills match the archive
+PASS PTH hole count and diameter
+PASS NPTH hole count and diameter

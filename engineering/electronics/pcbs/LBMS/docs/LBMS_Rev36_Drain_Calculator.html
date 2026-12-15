@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Longshot 14S9P · Battery drain calculator</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f7;color:#102f48;font:15px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{max-width:1070px;margin:auto;padding:30px 28px}header{display:flex;align-items:center;justify-content:space-between;border-top:5px solid #00756f;padding:14px 0 2px;color:#00756f;font-weight:700;font-size:12px;letter-spacing:1px}button{background:white;border:1px solid #a4b8c2;padding:8px 14px;border-radius:6px;color:#10334d;font-weight:600;cursor:pointer}h1{font-size:clamp(26px,4vw,36px);margin:7px 0 2px;letter-spacing:-.7px}p{margin:5px 0 17px;color:#435f73}h2{font-size:20px;margin:20px 0 6px}section{border:1px solid #d5e0e5;background:white;border-radius:10px;overflow:hidden;margin:12px 0}form,.summary{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:17px}label,small{font-size:13px;font-weight:600}input{width:100%;font:inherit;padding:7px;border:1px solid #aec5ce;border-radius:5px;background:#f8fbfc;color:#005d5a;margin-top:5px}input:invalid{background:#ffdfce}input:focus{outline:2px solid #009184}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:right;padding:10px 14px}th{font-size:12px;letter-spacing:.1px;background:#102f48;color:white}td{border-bottom:1px solid #e8eef1;font-size:14px}tr:last-child td{border-bottom:0}td:first-child,th:first-child{text-align:left;font-weight:600}td input{width:95px;margin:0;text-align:right;font-size:13px;padding:5px 6px}td input::placeholder{color:#607989}td input:valid:not(:placeholder-shown){background:#dbf4eb}tr:nth-child(2){background:#edf9f7}.scroll{overflow-x:auto}.summary{grid-template-columns:repeat(3,1fr);background:#10334d;color:white}small{display:block;color:#a6e2d9}.summary strong{font-size:23px}details{padding:14px 0;border-top:1px solid #c5d4db}summary{cursor:pointer;font-weight:700}details p{font-size:14px;margin:10px 0}aside{font-size:14px;background:#fff2e4;color:#814013;border-left:3px solid #dc7739;padding:12px 14px}#msg{color:#a23800;padding-left:17px;font-size:13px}footer{font-size:12px;color:#476378;padding:12px 0} @media(max-width:680px){main{padding:14px}form{grid-template-columns:1fr 1fr}.summary{grid-template-columns:1fr;gap:8px}td,th{padding:9px}.summary strong{font-size:19px}}@media print{body{background:white;font-size:12px}main{padding:0}td,th{padding:4px}thead th,.summary,small{color:#102f48;background:white}button{display:none}section{break-inside:avoid}}
+</style>
+<main><header>LONGSHOT &nbsp; / &nbsp; 14S9P &nbsp; · &nbsp; REV. 36<button id="reset">Reset estimates</button></header>
+<h1>Battery drain by operating state</h1>
+<p>Compare the charge used by the BMS over a parking interval. Adjust the assumptions or replace any estimate with a measured pack current.</p>
+<section><form id="settings">
+<label>Pack capacity (Ah)<input id="capacity" type="number" min="0.01" max="100000" step="any" value="58.5" required></label>
+<label>Parking interval (days)<input id="days" type="number" min="0.01" max="3650" step="any" value="30" required></label>
+<label>Storage leakage (µA)<input id="leak" type="number" min="0" max="100000" step="any" value="50" required></label>
+<label>Wake time (s per minute)<input id="wake" type="number" min="0" max="60" step="any" value="1" required></label>
+</form><div id="msg" role="alert"></div></section>
+<div class="scroll"><section style="min-width:760px;margin:0"><table><thead><tr><th>Operating state</th><th>Model (mA)</th><th>Override (mA)</th><th>mAh / day</th><th>Interval use</th><th>Capacity used</th></tr></thead><tbody id="rows"></tbody></table></section></div>
+<p style="font-size:13px;margin:8px 0">Green cells contain your measured values. Enter total pack-side current in mA. Clear an override to restore its model. Changes last until the page closes.</p>
+<h2>Deep sleep with periodic CAN monitoring</h2>
+<p id="cycle"></p><section class="summary" aria-live="polite"><div><small>Average pack current</small><strong id="avg"></strong></div><div><small>Charge over interval</small><strong id="used"></strong></div><div><small>Share of capacity</small><strong id="portion"></strong></div></section>
+<aside>STORAGE includes 6.1 µA for U101 plus the leakage entered above. The default 50 µA is an example. Local OFF leaves SW301 in ON. Use awake IDLE until the firmware has demonstrated sleep entry. Cell self-discharge and balancing are excluded.</aside>
+<details open><summary>Model and measurement basis</summary>
+<p>Rev. 36 estimates at 50.4 V and 75% incremental conversion efficiency. No external load, charger or USB. The model excludes SD writes, display updates, radio and wake transients. The CAN scenario assumes a mostly recessive bus and 1% monitor conversion duty. RUN adds the gate supply and drive to this scenario. See the Control and circuit reference, pages 14–15.</p>
+<p>Charge used in mAh = average current in mA × 24 × days. The percentage uses nominal pack capacity. This is a fixed-state comparison. Values over 100% indicate demand beyond available capacity. Actual storage life also depends on starting charge, temperature, cell imbalance and self-discharge.</p>
+<p>Use an independent low-current measurement at the cells, including the cell monitor supply. J35 and TP201 miss internal current paths. An override replaces the entire state estimate, including any modeled leakage. Use a measured average for the complete wake cycle if startup energy is significant.</p></details>
+<footer>LONGSHOT &nbsp; / &nbsp; Battery management system &nbsp; · &nbsp; Bench prototype &nbsp; · &nbsp; Offline engineering calculator</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const names=['STORAGE','Deep sleep','Light sleep','IDLE · MCU awake','Monitoring + CAN','RUN · no external load'];
+$('rows').innerHTML=names.map((n,i)=>'<tr><td>'+n+'</td><td></td><td><input type="number" min="0" max="100000" step="any" placeholder="Auto" id="i'+i+'" aria-label="'+n+' override in mA"></td><td></td><td></td><td></td></tr>').join('');
+const fmt=x=>Number(x.toPrecision(4)).toLocaleString('en-US',{maximumSignificantDigits:4});
+const charge=x=>x>=1000?fmt(x/1000)+' Ah':fmt(x)+' mAh';
+const v=50.4, eta=.75, bias=(v-12)/4700+v/4900+(v-12)/1000+.070+.0105;
+const gate=(v-12)/1000+2*v/150+v/330+.34,scan=.049*.99+(15.95+.74)*.01;
+function current(cpu,afe,can=0,run=0){return bias+afe+(2.85+cpu+can+14*run)*5/(v*eta)+run*(gate+30*12/(v*eta))}
+function update(){
+const invalid=[...document.querySelectorAll('input')].some(i=>!i.validity.valid);
+$('msg').textContent=invalid?'Check the highlighted values. Use positive capacity and days, nonnegative currents and 0–60 seconds of wake time.':'';
+const cap=+$('capacity').value,h=24*+$('days').value,w=+$('wake').value;
+const model=[.0061+Number($('leak').value)/1000,current(.02,.0061),current(.24,.0061),current(25,.049),current(25,scan,30),current(25,scan,30,1)];
+let actual=model.map((x,i)=>{
+ const r=$('rows').rows[i].cells,el=$('i'+i),a=el.value===''?x:+el.value;
+ [fmt(x),fmt(a*24),charge(a*h),fmt(a*h/(10*cap))+'%'].forEach((z,j)=>r[[1,3,4,5][j]].textContent=invalid?'—':z);
+ return a;
+});
+const avg=actual[1]*(60-w)/60+actual[4]*w/60;
+$('cycle').textContent=invalid?'':fmt(60-w)+' s in deep sleep and '+fmt(w)+' s monitoring with CAN each minute. This calculation excludes wake transients.';
+$('avg').textContent=invalid?'—':fmt(avg)+' mA';
+$('used').textContent=invalid?'—':charge(avg*h);
+$('portion').textContent=invalid?'—':fmt(avg*h/(10*cap))+'%';
+}
+$('settings').onsubmit=e=>e.preventDefault();
+document.addEventListener('input',update);
+$('reset').onclick=()=>{$('settings').reset();document.querySelectorAll('td input').forEach(x=>x.value='');update()};update();
+</script></html>

@@ -1,0 +1,12 @@
+Test;Signals;Criterion or question;Measurement;Status
+Slow and fast supply ramps;U514.3 U514.2 U515.4 U501.3;Distinct reset with no unintended SET after supply stabilization;;Open
+Supply dip;3V3_SAFE POR_SAFE LATCH_RST;Check thresholds and pulse width under the specified data sheet conditions;;Open
+Signal edges;U501.6 U510.2;Evaluate rise and fall at 3.3 V using a low-capacitance probe;;Open
+Simulate each overcurrent output;D203.2 D204.2 TRIP_RAW U515.4 TRIP_OK;Verify threshold margins at low and high temperatures and check turn-off timing;;Open
+Manual OFF;D205.2 TRIP_RAW LATCH_RST U501.3;OFF remains effective after the reset delay;;Open
+SET and RESET overlap;MAIN_SET LATCH_RST Q Qbar;SET must be inactive at release. Check ordering and glitches;;Open
+ESP32 restart with supplies valid;GPIO45 U501.3 U507.5 Q501.1;No OFF pulse or gate drop during an isolated controller reset;;Open
+Diagnostic calibration;Q501.1 relative to source and V- plus U101.41;Determine offset and gain by differential measurement across the operating range;;Open
+Lost data;LTC data timestamp err_streak;Invalid or stale data cannot generate a valid status or switching command;;Open
+Gate supply interrupted with Q set;Q U507.5 G501 GATE_FB;Log disagreement for sufficiently long interruptions on an energy-limited equivalent only;;Open
+Load and cooling;MOSFETs terminals shunts contacts;Record temperatures and voltage drop before and during representative pulses;;Open

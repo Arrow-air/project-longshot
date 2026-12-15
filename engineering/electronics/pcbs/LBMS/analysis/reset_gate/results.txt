@@ -1,0 +1,7 @@
+16 logic cases, including simultaneous set/reset. Release order is not modeled.
+Falling threshold range V 2.8714 2.9886000000000004
+Rising threshold range V 2.8972426 3.033429
+RC nominal ms 1.88 99 percent ms 8.657719949657611
+11 V scenario [11, 2.2, 10.731619681908548, 11.271620321931588, 93.61702127659574]
+Ideal driver V, branch gate before/after 11 10.506208213944605 10.466222645099906
+Ideal driver V, branch gate before/after 12 11.461318051575931 11.417697431018079

@@ -1,0 +1,16 @@
+Schematic, project, rules, assembly, pad geometries and inner tracks are unchanged.
+Moved 1 of 1,405 vias. GND from 145.700 / 198.700 to 145.530 / 199.245 mm.
+Confirmed connection on F.Cu, In1.Cu, In4.Cu and B.Cu.
+The track end at 212.50 / 206.55 lies inside F.Cu GND.
+Rechecked 20 previous copper spurs. No hits on either outer layer.
+U201.2 U201.3 gap clear
+U201.3 U201.4 gap clear
+U201.6 U201.7 gap clear
+U101.59 U101.60 gap clear
+U604.9 U604.10 gap clear
+U501.2 U501.3 gap clear
+U512.7 U512.8 gap clear
+U513.7 U513.8 gap clear
+U401.41 remains a split ground pad with a common pin number.
+Outline, paste and mask Gerber geometries match revision 30 after metadata removal.
+The only geometric change to the drill file and four inner layers is the moved via.

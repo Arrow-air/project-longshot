@@ -1,0 +1,16 @@
+LONGSHOT 14S9P   /   REV 36   /   FP154-D4   /   15 DEC 2026
+KiCad 10.0.8    |    PCB data, netlist and plotted files
+PASS   113 electrical and anchor pads match the PCB, schematic and D3 netlist.
+PASS   Harness A, J801 to J704 1:1, including BTN_RAW to R701.2 and R702.2.
+PASS   15 items, 31 placements (5 top, 26 bottom). 31 with LCSC codes.
+       J703 C506794 and D705-D708 C2986030 are included in both BOM/CPL pairs.
+       XY from lower left, viewed from the front, mm. Rotation modulo 360.
+PASS   Profile 48.000 x 52.5785 mm, rounded corners and left FPC relief.
+PASS   36 plated 0.30 mm drill hits, 23 GND. Four unplated 2.25 mm mounts.
+       Nominal mount X = 2.500 / 45.500, Y = 22.0785 / 50.0785 mm.
+       Drill files use 0.001 mm resolution. Maximum rounding 0.0005 per axis.
+PASS   F.Cu   12 pads, 36 via flashes, 13 arcs, 2243.10 mm² GND fill.
+       Pad, mask and paste centers match. Max endpoint delta 0.000010 mm.
+PASS   B.Cu   101 pads, 36 via flashes, 86 arcs, 1793.46 mm² GND fill.
+       Pad, mask and paste centers match. Max endpoint delta 0.000041 mm.
+PASS   All nine Gerber files share the same origin. Plots checked against board.

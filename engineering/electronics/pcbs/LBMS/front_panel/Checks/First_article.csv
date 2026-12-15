@@ -1,0 +1,12 @@
+ID,Stage,Procedure,Expected result,State,Serial or lot,Measured result,Reviewer and date
+01,Assembly preview,Match C506794 to both tab lands and all 24 tails. Confirm pin 1 at the top and entry from the right in physical rear view.,Both anchors and row aligned. Check C2986030 cathodes against the schematic.,Open,,,
+02,Tail sample,"Measure panel lot, thickness, tip width, pitch, first-to-last span, exposed copper and stiffener.",Hirose recommendations in Fit_review.txt. Hold out-of-range parts for review.,Open,,,
+03,Dry fit,"Insert with contacts outward and PI toward PCB. Close both ends evenly. Check witness marks, bend and display centering.","No twisting, interference, crease, contact offset or tension. Confirm seating depth and bend with vendor.",Open,,,
+04,Continuity,Check J704 to J801 pin for pin and flex contacts against J703_FPC.csv before powering.,All intended paths present. No adjacent shorts.,Open,,,
+05,Rail start,"Capture J801.1, SCK, MOSI, LED_LATCH and chip selects during cold boot, restart and wake.",No driven high before power. Supply stable before clocks. Both CS high. Eight zero bits then one latch edge. Record flash and rail rise time.,Open,,,
+06,LED bar,"Measure R703 through R706 drops for individual masks 1, 2, 4 and 8 and all on. Repeat with cover installed in daylight.","Record current in mA as resistor voltage in V divided by resistance in kΩ. Verify visibility, order and uniformity.",Open,,,
+07,Bias supply,"Probe VGH at C713.1 and VGL at C711.1 relative to GND with high-impedance probes during full refresh. Log both ramps, extrema, ripple and BUSY.",Check polarity and levels against the programmed waveform and panel limits. Verify reliable refresh at supply extremes.,Open,,,
+08,Shared SPI,Run display and SD traffic between LED updates. Exercise all masks.,No unintended LED latch edge or change in visible pattern. Verify image and card data.,Open,,,
+09,Interlocks,Request sleep while BUSY high or with each rail user active.,Rail stays enabled. No interrupted writes or communication.,Open,,,
+10,Shutdown,"Finish refresh and sleep command, unmount SD, quiesce CAN and release SPI. Capture driven lines and rail decay.",LED clear followed by outputs low before GPIO38 falls. No supply sustained by GPIO. Record residual voltage and current.,Open,,,
+11,Wake and button,Test repeated sleep cycles and a restart with the intended wake source. Capture SW701 timing and display startup.,"Correct D705–D708 order, no unintended main requests. Verify button travel and response through the cover.",Open,,,

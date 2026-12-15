@@ -1,0 +1,31 @@
+Longshot 14S9P | Rev. 34 | 14 Dec 2026
+LBMS_PCB main board, KiCad 10.0.8
+Board SHA-256
+c7e31df43f56984814469b7b25db4ad928e8d8ebf1c9a7e6aca795a789edc910
+
+Compared with Rev. 33
+Schematic, BOM and CPL were byte-identical. Detailed placement and separate sourcing
+tables had the same records before English translation. Rear revision legend updated.
+F.Mask, B.Mask, F.Paste, B.Paste, F.SilkS and Edge.Cuts Gerber geometry matches
+after export metadata normalization.
+
+Holes and zones
+1,180 vias total. 1,152 at 0.30 / 0.60 mm and 28 at 0.50 / 0.90 mm (drill / diameter).
+See drill.rpt for other plated holes.
+15 GND vias removed and 28 placed. New centers lie in ground copper on F.Cu, In1.Cu,
+In4.Cu and B.Cu. Minimum center to pad edge is about 1.72 mm. The Gerber ZIP
+Excellon drill coordinates match 14 pairs in Balancing_Vias.csv.
+Filled PACK− on In2 below Y = 167.2 mm covers 1,240 mm², previously 2,564 mm².
+The main rail is outside this window. The right edge remains free of GND on In2.
+
+Front copper
+VS_C9 and VS_C11 have a 0.40 mm edge gap in the common bend.
+All four endpoints are unchanged. See Track_lengths.csv.
+
+Checks
+DRC_refill.rpt and DRC.rpt report zero violations, open pads and footprint errors.
+ERC.rpt reports no findings. The reports list ignored tests. Rules and exceptions
+match Rev. 33. See history/Rev33 and the inherited Routing_review.csv for comparison.
+Rev. 34 checks were local. Some earlier visual inspections were not repeated.
+See analysis/README.md for model limits and manufacturing/README_assembly.md before ordering.
+Bench prototypes only.

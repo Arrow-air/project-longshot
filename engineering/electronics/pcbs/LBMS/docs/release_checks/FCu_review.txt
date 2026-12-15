@@ -1,0 +1,56 @@
+Longshot 14S9P BMS  /  Rev. 36  /  F.Cu update                   15 Dec 2026
+KiCad 10.0.8   |   Main PCB   |   Baseline FP154-D4
+
+Board identity
+Previous SHA-256    bb6406c1eb5e7cef059c2262c5ecdd07f293da5b8fd6668dcb91f2a0b305f3c1
+Updated SHA-256     28d83d1f01b453d7e11201fdc67c97e3eca4779c8f8fbe95e514493894bde853
+Gerber ZIP SHA-256  9e22111556ce9d981407f1ccd048c290b379c064879972534ec644412ac71063
+
+Local GND changes
+Two persistent F.Cu rule areas exclude copper pours only. Tracks, vias,
+pads and footprints remain allowed. KiCad coordinates are in millimetres.
+The bounds below describe the two filled regions removed after refill.
+
+Rule area           X range            Y range            GND fill removed
+Cu trim 21 GND      195.626–249.500    131.158–140.128       79.02 mm²
+Cu trim 22 GND      195.451–218.574    161.483–179.063       35.58 mm²
+
+The first trim clears the space between the BATT− drains and PACK− pins.
+The RT102 GND pad, trace and via at (196.05, 138.50) remain connected.
+The second clears the strip above Q506 and along the adjacent sense route.
+Areas refer to the difference between zone polygons, measured before
+combining them with the overlapping copper of pads, traces and vias.
+
+Comparison with the previous main PCB
+PASS  60 of 61 zone/layer fill records match exactly. Only F.Cu GND changed.
+PASS  450 footprints, 3,146 straight segments, 1,563 arcs and 1,191 vias
+      match the original KiCad objects. No original zone outline changed.
+PASS  Saved fills, fresh refill, schematic parity and ERC. See DRC.rpt,
+      DRC_refill.rpt and ERC.rpt in docs for the checks and exclusions.
+PASS  The release verification script passed. See Verification.txt.
+
+Manufacturing comparison
+The board revision also changed on the back silkscreen and in file headers.
+Gerber X2 apertures, flashes, strokes and regions were compared by net,
+including the aperture selected for each flash and stroke. This accounts
+for differences in plotting order. Only GND regions in F.Cu differ.
+Re-extraction reproduced the power and charge model geometry.
+Simulation results are carried forward. The model excludes GND planes.
+
+PASS LBMS_PCB-B_Cu.gbl 3943 flashes and strokes unchanged. All regions unchanged.
+PASS LBMS_PCB-B_Mask.gbs identical after removing timestamps
+PASS LBMS_PCB-B_Paste.gbp identical after removing timestamps
+PASS LBMS_PCB-B_Silkscreen.gbo updated revision marking
+PASS LBMS_PCB-Edge_Cuts.gm1 identical after removing timestamps
+PASS LBMS_PCB-F_Cu.gtl 4085 flashes and strokes unchanged. GND regions changed.
+PASS LBMS_PCB-F_Mask.gts identical after removing timestamps
+PASS LBMS_PCB-F_Paste.gtp identical after removing timestamps
+PASS LBMS_PCB-F_Silkscreen.gto identical after removing timestamps
+PASS LBMS_PCB-In1_Cu.g1 1700 flashes and strokes unchanged. All regions unchanged.
+PASS LBMS_PCB-In2_Cu.g2 2182 flashes and strokes unchanged. All regions unchanged.
+PASS LBMS_PCB-In3_Cu.g3 2428 flashes and strokes unchanged. All regions unchanged.
+PASS LBMS_PCB-In4_Cu.g4 1676 flashes and strokes unchanged. All regions unchanged.
+PASS LBMS_PCB-job.gbrjob identical after removing timestamps
+PASS LBMS_PCB.drl identical after removing timestamps
+PASS analysis/rev36/geometry.json same extracted geometry after removing board hash
+PASS analysis/charge/rev36.json same extracted geometry after removing board hash

@@ -1,0 +1,118 @@
+LONGSHOT 14S9P    /    REV 36    /    FP154-D4                 15 DEC 2026
+Integrated front PCB. Fit review. All dimensions in millimetres.
+
+The Waveshare 12561 V2 display retains the single left-hand return,
+glass seat, relief, four mounting points and control locations from D3.
+The new J703 land pattern follows Hirose FH12 series catalog pp. 6 and
+10, top contact. Follow the handling instructions on p. 17. The source
+STEP for the connector is the C506794 EasyEDA package model, identifier
+096cce21a43347a7aad156032cfe43d5. Its body represents a filled envelope.
+The D4 model adds a slot for a nominal seated tail and identifies the
+actuator region separately. The open model reserves 3.60 height.
+The STEP geometry cannot establish spring pressure or the actual stop.
+
+DATUM
+The view through the lid has +X right, +Z up and +Y into the battery.
+STEP files use the assembled battery coordinates. For the DXFs and guide,
+local X = battery X + 32.1625 and local Z = battery Z - 12.0000.
+KiCad sheet X = battery X + 136.0 and sheet Y = 138.0 - battery Z.
+
+FEATURE                       BATTERY X              BATTERY Z
+PCB bounds                    -32.1625 to +15.8375   12 to 64.5785
+Four mounting centre lines    -29.6625 and +13.3375  34.0785 and 62.0785
+Display glass                 -27.420 to +9.900      32.10 to 63.90
+Window and active centres      -6.00                 48.00
+Proposed film                 -25.92 to +9.40        32.60 to 63.40
+Left relief floor             -30.0955               39.8285 to 56.3285
+J703 body datum               -23.3500                47.958539
+Signal lands                  -20.0500                53.708539 to 42.208539
+Anchor lands                  -23.3000                55.608539 and 40.308539
+Seated tip, assumption        -22.4000                47.958539 centre
+D705 to D708                  -30, -22, -14, -6      25.00
+SW701                           8.00                 25.00
+J801                            5.50                 15.50
+Lower pads                    -25.25 and +9.50       17.00
+
+DEPTH AND SCREWS
+Display seat Y -167.60, board face -164.03, rear -162.43.
+Modelled front glass surface Y -165.23. The 0.006 rendering plane is
+illustrative. Screen values in the views are examples.
+Four NPTH holes diameter 2.25. Nominal pitch 43.00 by 28.00.
+Sleeves OD 3.40, ID 2.25, height 3.57. Proposed M2 x 8 fit gauges model
+a 3.70 diameter head and 1.56 core in a 1.60 pilot. No threads.
+Two lower feet diameter 3.80 with installed height 2.499.
+The printable fit blank is flat, glass side up. Spacer file is one piece.
+
+FLEX LENGTH AND FIT
+Assumed tail centre height above rear face                0.5000
+Front straight                                             2.0875
+180 degree bend, centre radius 1.6250                      5.1051
+Rear straight                                              7.1075
+Developed length                                          14.3000
+Straight before 6.00 nominal stiffener                     1.1075
+Flex thickness and stiffener                         0.10 + 0.20
+Inside bend radius                                         1.5750
+Nearest board corner, rear                                 0.3056
+
+Panel geometry from Waveshare 1.54 inch e-Paper V2, p. 5.
+Feature                  Panel V2                  Hirose FH12
+Circuits and pitch       24 at 0.50                24 at 0.50
+First to last centre     11.50 ±0.05               11.50 ±0.05
+Tip thickness             0.30 ±0.03                0.30 ±0.05
+Width                    12.50 ±0.10               12.50 ±0.07
+Exposed fingers           3.50 ±0.10                3.50 minimum
+Stiffener                 6.00 nominal              4.50 minimum
+
+The common width interval is 12.43 to 12.57. The common exposed length
+interval is 3.50 to 3.60. Check actual copper exposure and tip edge setback
+separately. Fit, inspect the contact marks and test before applying film.
+Confirm the panel maker's allowable bend and actual socket height.
+
+LOCAL SENSITIVITY
+Computed by changing the model height alone. The 14.30 developed length,
+tip, PCB edge and glass remain fixed. These are geometric scenarios.
+Height      Bend R      Front gap      Rear gap     Straight before PI
+0.30        1.525       0.9037         0.1764       1.2645
+0.40        1.575       0.8615         0.2443       1.1860
+0.50        1.625       0.8191         0.3056       1.1075
+0.60        1.675       0.7765         0.3601       1.0289
+0.70        1.725       0.7338         0.4078       0.9504
+
+STATIC CHECKS
+Glass to mounting sleeve                              0.5425
+Glass to board, film allowance                        0.1500
+Plunger to switch at rest                             0.0600
+Support feet to cover                                 0.0000   contact
+Board substrate to main PCB bounds                    4.3849
+Inductor envelope to main PCB bounds                  1.9299
+J801 to main PCB bounds                               1.9158
+J703 envelope to main PCB bounds                       3.0299
+Flex to main PCB bounds                               4.4799
+J703 envelope to cover                                7.1000
+Flex to cover                                         4.3000
+Conservative access gauge to main PCB bounds          0.7299
+
+The model checks selected installed pairs for overlaps above 0.00001
+cubic millimetres. None found. Main-board separation uses individual
+solid bounding boxes. The larger access gauge reaches 4.30 above the
+board. Check finger access with the cover open. The model excludes
+tolerance stack-up, adhesive behavior, cable motion and actuation force.
+Harness A path lengths between exits are 48.90 to 49.07. Add crimp and
+assembly allowance. The sleeve, adhesive and actuator require sample fit.
+
+LAND PATTERN
+The signal lands are 1.30 by 0.30, with 1.25 by 0.25 paste openings.
+Anchor lands are 2.20 by 1.80 at 15.30 span. Panel numbers 1 to 24 run
+top to bottom in physical rear view. See J703_lands.csv for coordinates.
+The supplier model's nominal tab bottom extends about 0.15 toward the
+centre past the inner edge of each anchor land. Retain the catalog pattern.
+Check the tab fillets, rotation and lead wetting on the first assembled PCB.
+
+STEP REIMPORT
+Six-coordinate bounding boxes, matching threshold 0.010.
+Display_Board     93 / 93          max difference below 0.000001
+Front            121 / 121         max difference 0.002421 or less
+Pack            2265 / 2265        max difference 0.002421 or less
+The standalone KiCad PCB STEP uses KiCad coordinates. The mechanical
+assemblies use the battery frame, nominal 1.60 substrate and separate
+panel, adhesive and tail solids. No physical measurements were made.

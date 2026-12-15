@@ -1,0 +1,11 @@
+J801,J704,Circuit,Path between exits (mm),Minimum modeled center bend radius (mm)
+1,1,+3V3_P,48.97,4.39
+2,2,GND,49.03,4.57
+3,3,SPI_SCK,48.90,4.49
+4,4,SPI_MOSI,49.05,5.06
+5,5,EPD_CS,49.07,5.18
+6,6,EPD_DC,48.96,5.15
+7,7,EPD_RST,49.03,4.98
+8,8,EPD_BUSY,48.96,4.46
+9,9,LED_LATCH,48.97,4.38
+10,10,BTN_RAW,48.94,4.41

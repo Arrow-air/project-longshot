@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "LBMS_FP")(type "KiCad")(uri "${KIPRJMOD}/libs/LBMS_FP.kicad_sym")(options "")(descr "Project symbols"))
+  (lib (name "LBMS_LCSC")(type "KiCad")(uri "${KIPRJMOD}/libs/LBMS_LCSC.kicad_sym")(options "")(descr "EasyEDA/LCSC symbols, project copy (editable)"))
+)
