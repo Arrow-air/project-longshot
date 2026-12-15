@@ -12,7 +12,7 @@
         "^engineering/electronics/pcbs/.*/manufacturing/.*\\.(stp|step)$",
         "^engineering/electronics/bms-bench/firmware/(source|prebuilt)/.*$",
         "^engineering/electronics/bms-bench/firmware/.*\\.patch$",
-        "^engineering/electronics/pcbs/LBMS/.*\\.(c|csv|gbrjob|h|html|json|kicad_dru|kicad_mod|kicad_pcb|kicad_pro|kicad_sch|kicad_sym|py|sh|step|stl|txt|wrl)$",
-        "^engineering/electronics/pcbs/LBMS/kicad_front_panel/(fp|sym)-lib-table$"
+        "^engineering/electronics/pcbs/LBMS_PCB/.*\\.(c|csv|gbrjob|h|html|json|kicad_dru|kicad_mod|kicad_pcb|kicad_pro|kicad_sch|kicad_sym|py|sh|step|stl|txt|wrl)$",
+        "^engineering/electronics/pcbs/LBMS_PCB/kicad_front_panel/(fp|sym)-lib-table$"
     ]
 }
