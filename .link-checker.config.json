@@ -2,6 +2,12 @@
   "ignorePatterns": [
     {
       "pattern": "^https://(www\\.analog\\.com|wcm-cce\\.cldnet\\.analog\\.com)/"
+    },
+    {
+      "pattern": "^https://www\\.akkuparts24\\.de/"
+    },
+    {
+      "pattern": "^https://www\\.hirose\\.com/"
     }
   ]
 }
