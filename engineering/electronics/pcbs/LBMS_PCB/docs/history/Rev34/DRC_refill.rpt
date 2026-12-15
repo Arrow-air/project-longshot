@@ -1,0 +1,15 @@
+** Drc report for LBMS_PCB.kicad_pcb **
+** Created on 2026-12-14T14:08:57 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+
+** End of Report **

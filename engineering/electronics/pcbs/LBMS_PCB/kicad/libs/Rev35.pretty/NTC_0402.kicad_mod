@@ -1,0 +1,8 @@
+(footprint "NTC_0402"(version 20250108)(generator "pcbnew")(layer "F.Cu") (property "Reference" "REF**" (at 0 -1.3)(layer "F.Fab")(effects(font(size 0.7 0.7)(thickness 0.1))))(property "Value" "NTC_0402" (at 0 1.3)(layer "F.Fab")(effects(font(size 0.7 0.7)(thickness 0.1))))
+(attr smd)
+ (fp_rect (start -0.5 -0.25)(end 0.5 0.25)(stroke(width 0.08)(type default))(fill no)(layer "F.Fab")(uuid "fa7ae66e-bde4-5198-8e9b-df785ba2d43d"))
+ (fp_rect (start -0.85 -0.38)(end 0.85 0.38)(stroke(width 0.05)(type default))(fill no)(layer "F.CrtYd")(uuid "4d21fab1-a58d-56a3-b3d4-41482c8a36c5"))
+ (pad "1" smd rect (at -0.475 0)(size 0.45 0.5)(layers "F.Cu" "F.Paste" "F.Mask")(uuid "23eb7951-4707-5325-8538-72addb5bb30a"))
+ (pad "2" smd rect (at 0.475 0)(size 0.45 0.5)(layers "F.Cu" "F.Paste" "F.Mask")(uuid "0dc9d2dd-a8f0-58ad-adee-4aba94ea6de7"))
+ (model "${KIPRJMOD}/libs/3dmodels/C0402_L1.0-W0.5-H0.5.step" (offset(xyz 0 0 0))(scale(xyz 1 1 1))(rotate(xyz 0 0 0)))
+)

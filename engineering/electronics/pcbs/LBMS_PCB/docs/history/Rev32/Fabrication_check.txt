@@ -1,0 +1,23 @@
+Longshot 14S9P BMS · Revision 32 · 14 Dec 2026
+KiCad 10.0.8. Bench prototype. See README_assembly.md for open items.
+
+419 positions, 116 BOM groups, 419 CPL rows. D520 and D522 use C6630092.
+Checked 15 Gerber package entries including drills and Gerber job.
+1,382 vias at 0.30/0.60 mm and 22 at 0.50/0.90 mm (drill/diameter).
+No overlap of via holes with checked SMD pads on F.Cu or B.Cu.
+No same-net centerline crossing or overlap outside shared ends.
+Intersection test with 16 samples per arc. Excludes contact through fills or trace width.
+Node count uses shared endpoints, excluding tangent arcs and same-width straight continuations.
+The F.Cu point X 212.50 Y 206.55 lies in ground copper.
+No unconnected spurs at 0.43 mm² area, 1.8 mm depth and 0.35 mm opening radius.
+No same-net tracks or zones in the straight gap between eight IC pad pairs.
+Pad corridors exclude a 1 µm margin on each side. Last column is overlap.
+Ref  Pin_A  Pin_B  Net  Layer  Corridor_mm²  Copper_mm²
+U201 2 3 GND F 0.2772 0.0
+U201 3 4 GND F 0.2772 0.0
+U201 6 7 3V3_SAFE F 0.2772 0.0
+U501 2 3 MOSFET_CONTROL_SIGNAL F 0.1971 0.0
+U512 7 8 3V3_SAFE F 0.1971 0.0
+U513 7 8 3V3_SAFE F 0.1971 0.0
+U101 59 60 GND B 0.3486 0.0
+U604 9 10 GND B 1.5877 0.0

@@ -1,0 +1,369 @@
+(footprint "RES-TH_BD7.5-L20.0-P24.00-D1.0"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -12.6 4.625 180)
+		(layer "F.SilkS")
+		(uuid "96f54028-86d3-4d45-96c0-6744922d1cc1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "RES-TH_BD7.5-L20.0-P24.00-D1.0"
+		(at 0 4.780433 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "82de1cf6-c94b-40e8-9bad-ea3bfa3c1574")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20231211/6BA8F4BDCED1D6D030CF742C3A1CAA3B.pdf"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e1b4b099-5621-4bb1-87da-41aa6d753fda")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Type:Wirewound Resistors Resistance: Tolerance:±5% Tolerance:±5% Power(Watts):5W Temperature Coefficient:-80ppm/°C~-10ppm/°C Temperature Coefficient:-80ppm/°C~-10ppm/°C Operating Temperature Range:-40°C~+275°C Operating Temperature Range:-40°C~+275°C"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "24212a6d-a181-4dc6-a62e-94ac6f43e4fa")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC_3DModel_Q" "1920caef1721491fbd916fdfd0f718e8"
+		(at 0 0 180)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "bc078ba1-1ff4-413e-8cc8-88abee199ff6")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC_3D_Size" "25 7.5055"
+		(at 0 0 180)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "2f0ea035-614c-413b-8ffc-3fe61f725e9f")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer Part" "AC05000003309JAC00"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "bbefe9dc-bf89-4194-8137-af54d49e9a21")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "VISHAY(威世)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "59e1bd2b-e147-4065-a762-df7eb7378dba")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier Part" "C511506"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0a7ce50c-185e-486b-9a32-4b17653d4d39")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier" "LCSC"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "25d2b6fd-be6a-4781-8de1-3382e84a421e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part Name" "绕线电阻 33Ω ±5% 5W"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4b35c2f9-38ed-4eaf-b318-f4961b9eb68e")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -10.819 0)
+		(end -10.033 0)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "35bcaa3b-3707-4267-a6fd-419d0e9a68c8")
+	)
+	(fp_line
+		(start -10.033 -3.75)
+		(end -10.033 3.75)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2a68f74c-2e33-4703-b4ba-b67f3e54747c")
+	)
+	(fp_line
+		(start -10.033 -3.75)
+		(end 10.033 -3.75)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "edfd8c36-6e1d-490c-a83b-32dbb7317ee6")
+	)
+	(fp_line
+		(start -10.033 3.75)
+		(end 10.033 3.75)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a73b06a7-c5d6-4843-8bf3-19280fdfc973")
+	)
+	(fp_line
+		(start 10.033 -3.75)
+		(end 10.033 3.75)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ffd15163-073f-4ec1-ba0d-97b96d4b6e7c")
+	)
+	(fp_line
+		(start 10.819 0)
+		(end 10.033 0)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c22f12c9-8444-41c1-b4e4-e63d7a50dcf1")
+	)
+	(fp_rect
+		(start -13.2 -4.0255)
+		(end 13.2 4.055433)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "966bd6ab-35d1-4352-965a-80ddc75d418e")
+	)
+	(fp_line
+		(start -10 -3.75)
+		(end 10 -3.75)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "790bace8-60c9-4837-834e-839fd4b14a58")
+	)
+	(fp_line
+		(start -10 3.75)
+		(end -10 -3.75)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "0a108b18-bf04-47ea-9e31-a43df3804b48")
+	)
+	(fp_line
+		(start 10 -3.75)
+		(end 10 3.75)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "55652d5e-80b5-4569-afbf-9541f0a974b2")
+	)
+	(fp_line
+		(start 10 3.75)
+		(end -10 3.75)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "15e384a1-0dd0-4361-8b14-85fbe4266eef")
+	)
+	(fp_poly
+		(pts
+			(xy -12.344567 3.727039) (xy -12.377039 3.694567) (xy -12.422961 3.694567) (xy -12.455433 3.727039)
+			(xy -12.455433 3.772961) (xy -12.422961 3.805433) (xy -12.377039 3.805433) (xy -12.344567 3.772961)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "70506357-825a-4b62-8763-5c7d163f9280")
+	)
+	(fp_poly
+		(pts
+			(xy -12.4 0.4) (xy -12.4 -0.4) (xy -9.9 -0.4) (xy -9.9 0.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "8891b63d-111e-4c0a-ab3c-e3fbdfb5df93")
+	)
+	(fp_poly
+		(pts
+			(xy 12.4 -0.4) (xy 12.4 0.4) (xy 9.9 0.4) (xy 9.9 -0.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "2ff3ece8-dfc2-4bbd-9e74-067b79d45656")
+	)
+	(fp_poly
+		(pts
+			(xy -11.603422 -0.05221) (xy -11.630448 -0.153073) (xy -11.682659 -0.243505) (xy -11.756495 -0.317341)
+			(xy -11.846927 -0.369552) (xy -11.94779 -0.396578) (xy -12.05221 -0.396578) (xy -12.153073 -0.369552)
+			(xy -12.243505 -0.317341) (xy -12.317341 -0.243505) (xy -12.369552 -0.153073) (xy -12.396578 -0.05221)
+			(xy -12.396578 0.05221) (xy -12.369552 0.153073) (xy -12.317341 0.243505) (xy -12.243505 0.317341)
+			(xy -12.153073 0.369552) (xy -12.05221 0.396578) (xy -11.94779 0.396578) (xy -11.846927 0.369552)
+			(xy -11.756495 0.317341) (xy -11.682659 0.243505) (xy -11.630448 0.153073) (xy -11.603422 0.05221)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "948e5332-41c7-4b8e-9d2f-04594a19f946")
+	)
+	(fp_poly
+		(pts
+			(xy 12.396578 -0.05221) (xy 12.369552 -0.153073) (xy 12.317341 -0.243505) (xy 12.243505 -0.317341)
+			(xy 12.153073 -0.369552) (xy 12.05221 -0.396578) (xy 11.94779 -0.396578) (xy 11.846927 -0.369552)
+			(xy 11.756495 -0.317341) (xy 11.682659 -0.243505) (xy 11.630448 -0.153073) (xy 11.603422 -0.05221)
+			(xy 11.603422 0.05221) (xy 11.630448 0.153073) (xy 11.682659 0.243505) (xy 11.756495 0.317341) (xy 11.846927 0.369552)
+			(xy 11.94779 0.396578) (xy 12.05221 0.396578) (xy 12.153073 0.369552) (xy 12.243505 0.317341) (xy 12.317341 0.243505)
+			(xy 12.369552 0.153073) (xy 12.396578 0.05221)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "a466b15d-55cf-40d4-a130-a3d417c20900")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "986f75f9-7e31-40d1-8d9c-06e3a56bd2da")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -12 0)
+		(size 1.9 1.9)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.5)
+		(thermal_bridge_angle 90)
+		(uuid "188c2d70-1584-4203-838f-f485fafb9d22")
+	)
+	(pad "2" thru_hole circle
+		(at 12 0 15)
+		(size 1.9 1.9)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.5)
+		(thermal_bridge_width 1)
+		(thermal_bridge_angle 90)
+		(uuid "235ad946-2779-469a-b132-332413928f21")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/3dmodels/RES-TH_BD7.5-L20.0-P24.00-D1.0.step"
+		(offset
+			(xyz 0 0 -5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

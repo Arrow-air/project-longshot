@@ -1,0 +1,27 @@
+Rev. 33    |    Geometry and drills    |    14 Dec 2026
+
+KiCad 10.0.8, six copper layers. Revisions 32 and 33 compared.
+All component pad centers match except D522.
+Drill / diameter in mm. 1,139 vias at 0.30 / 0.60 and 28 at 0.50 / 0.90.
+F minimum via drill to PAD1 / PAD2 copper outline in mm 0.275 180.35 149.2
+F U201 2 3 GND copper in pad corridor in mm² 0.0
+F U201 3 4 GND copper in pad corridor in mm² 0.0
+F U201 6 7 3V3_SAFE copper in pad corridor in mm² 0.0
+F U501 2 3 MOSFET_CONTROL_SIGNAL copper in pad corridor in mm² 0.0
+F U512 7 8 3V3_SAFE copper in pad corridor in mm² 0.0
+F U513 7 8 3V3_SAFE copper in pad corridor in mm² 0.0
+B minimum via drill to PAD1 / PAD2 copper outline in mm 0.275 180.35 149.2
+B U101 59 60 GND copper in pad corridor in mm² 0.0
+B U604 9 10 GND copper in pad corridor in mm² 0.0
+No via holes overlap checked SMD pads outside the rails.
+No crossing or overlap of same-net track centerlines beyond intended nodes on F, B, In2 or In3.
+Sampled 16 points per arc. Zones and widths evaluated separately.
+Two free centerline ends meet pours. F.Cu GND 212.50 / 206.55 and In2.Cu BATT− 198.60 / 134.20.
+No free outer 90° turns. 11 free 135° turns. Tees and pad or via exits evaluated separately.
+No unconnected spur on either outer layer at 0.35 mm opening radius, 0.43 mm² minimum area
+and 1.8 mm minimum depth. Smaller features can remain. Manufacturing, thermal and EMC tests are pending.
+
+F.Mask extra via holes in or at the mask opening
+PAD1   79 → 0    Minimum gap to drill edge 0.625 mm
+PAD2   76 → 0    Minimum gap to drill edge 0.275 mm
+Nominal CAD geometry before manufacturing tolerances.

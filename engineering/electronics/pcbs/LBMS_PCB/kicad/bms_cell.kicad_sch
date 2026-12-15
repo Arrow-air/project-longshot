@@ -1,0 +1,2912 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "7596b7a3-08f6-553d-a521-2274b63ee612")
+	(paper "A4")
+	(title_block
+		(title "LBMS_PCB - one cell: passive balancing + input filter")
+		(date "2026-12-15")
+		(rev "rev 36")
+		(company "Arrow Air / Project Longshot")
+	)
+	(lib_symbols
+		(symbol "LBMS_LCSC:0603WAF1000T5E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "100Ω"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "LCSC:R0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Type:Thick Film Resistors Resistance: Tolerance:±1% Tolerance:±1% Power(Watts): Overload Voltage (Max): Temperature Coefficient:±200ppm/°C Temperature Coefficient:±200ppm/°C Operating Temperature Range:-55°C~+155°C Operating Temperature Range:-55°C~+155°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "0603WAF1000T5E"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(厚声)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C22775"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "100Ω ±1% 100mW 厚膜电阻"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0603WAF1000T5E_1_0"
+				(rectangle
+					(start -2.54 -1.016)
+					(end 2.54 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LBMS_LCSC:0603WAF3301T5E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "3.3kΩ"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "LCSC:R0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/0603WAF3301T5E/23705.html"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Type:Thick Film Resistor Resistance:3.3kΩ Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature:-55°C~+155°C Operating Temperature:-55°C~+155°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "0603WAF3301T5E"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(厚声)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C22978"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "3.3kΩ ±1% 100mW 厚膜电阻"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0603WAF3301T5E_1_0"
+				(rectangle
+					(start -2.54 -1.016)
+					(end 2.54 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LBMS_LCSC:0603WAF4700T5E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "470Ω"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "LCSC:R0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/0603WAF4700T5E/23906.html"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Type:Thick Film Resistor Resistance:470Ω Tolerance:±1% Tolerance:±1% Power(Watts):100mW Voltage-Supply(Max):75V Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature:-55°C~+155°C Operating Temperature:-55°C~+155°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "0603WAF4700T5E"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(厚声)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C23179"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "厚膜电阻 470Ω ±1%"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0603WAF4700T5E_1_0"
+				(rectangle
+					(start -2.54 -1.016)
+					(end 2.54 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LBMS_LCSC:19-217/GHC-YR1S2/3T"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "LED"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "LCSC:LED0603-RD"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Lamp Holder Type:- Illumination Color:Emerald Green Voltage - Forward(Vf):3.3V Voltage - Forward(Vf):3.3V Power(Watts):110mW Test Current:20mA Wavelength - Dominant:520nm~535nm Wavelength - Dominant:520nm~535nm Peak Wavelength:518nm Peak Wavelength:518nm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "19-217/GHC-YR1S2/3T"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "EVERLIGHT(亿光)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C72043"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "翠绿 停产"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "19-217/GHC-YR1S2/3T_1_0"
+				(polyline
+					(pts
+						(xy -2.286 3.81)
+						(xy -1.27 3.302)
+						(xy -1.778 2.794)
+						(xy -2.286 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 4.826)
+						(xy -0.254 4.318)
+						(xy -0.762 3.81)
+						(xy -1.27 4.826)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.524)
+						(xy -1.27 -1.524)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.032)
+						(xy -2.286 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 3.048)
+						(xy -1.27 4.826)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.524)
+						(xy -1.27 0)
+						(xy 1.27 1.524)
+						(xy 1.27 -1.524)
+					)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "C"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "A"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LBMS_LCSC:25121WF330JT4E"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "33Ω"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "LCSC:R2512"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/25121WF330JT4E/54744.html"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Type:Thick Film Resistor Resistance:33Ω Tolerance:±1% Tolerance:±1% Power(Watts):1W Voltage-Supply(Max):200V Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature:-55°C~+155°C Operating Temperature:-55°C~+155°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "25121WF330JT4E"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(厚声)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C53728"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "33Ω ±1% 1W 厚膜电阻"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "25121WF330JT4E_1_0"
+				(rectangle
+					(start -2.54 -1.016)
+					(end 2.54 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LBMS_LCSC:BSS308PEH6327"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "LCSC:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/BSS308PEH6327/159604.html"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Number:1 P-Channel Drain to Source Voltage:30V Current - Continuous Drain(Id):2A RDS(on):130mΩ@4.5V Pd - Power Dissipation:500mW Gate Threshold Voltage (Vgs(th)):1V Gate Charge(Qg):5nC@10V Input Capacitance(Ciss):500pF Reverse Transfer Capacitance (Crss@V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "BSS308PEH6327"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Infineon(英飞凌)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C148271"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "1个P沟道 耐压:30V 电流:2A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "BSS308PEH6327_1_0"
+				(polyline
+					(pts
+						(xy -8.128 0)
+						(xy -10.16 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -6.096 -2.794)
+						(xy -5.842 -2.54)
+						(xy -5.842 -2.54)
+						(xy -4.318 -2.54)
+						(xy -4.318 -2.54)
+						(xy -4.064 -2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54)
+						(xy -6.096 -3.556)
+						(xy -6.096 -3.556)
+						(xy -4.064 -3.556)
+						(xy -4.064 -3.556)
+						(xy -5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 -2.54)
+						(xy -4.064 -1.524)
+						(xy -4.064 -1.524)
+						(xy -6.096 -1.524)
+						(xy -6.096 -1.524)
+						(xy -5.08 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.048 4.826)
+						(xy -3.048 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.048 0)
+						(xy -8.128 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 5.842)
+						(xy -2.032 4.318)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 3.556)
+						(xy -2.032 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 2.54)
+						(xy 0 2.54)
+						(xy 0 2.54)
+						(xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 1.016)
+						(xy -2.032 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 0)
+						(xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 5.842)
+						(xy 2.54 5.842)
+						(xy 2.54 5.842)
+						(xy 2.54 -0.762)
+						(xy 2.54 -0.762)
+						(xy 0 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 5.08)
+						(xy -2.032 5.08)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 5.08)
+						(xy 0 7.62)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy -0.762 3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy -0.762 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -4.572)
+						(xy -5.08 -4.572)
+						(xy -5.08 -4.572)
+						(xy -5.08 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.334)
+						(xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.032)
+						(xy 3.302 3.048)
+						(xy 3.302 3.048)
+						(xy 1.778 3.048)
+						(xy 1.778 3.048)
+						(xy 2.54 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 2.032)
+						(xy 1.778 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -15.24 0 0)
+					(length 5.08)
+					(name "G"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 12.7 270)
+					(length 5.08)
+					(name "D"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 5.08)
+					(name "S"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LBMS_LCSC:CL10B103KC8NNNC"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "10nF"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "LCSC:C0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/CL10B103KC8NNNC/85880.html"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Capacitance:10nF Tolerance:±10% Tolerance:±10% Voltage Rating:100V Temperature Coefficient:X7R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "CL10B103KC8NNNC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "SAMSUNG(三星)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C84709"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "10nF ±10% 100V"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CL10B103KC8NNNC_1_0"
+				(polyline
+					(pts
+						(xy -1.27 0)
+						(xy -0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.032)
+						(xy -0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032)
+						(xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 0)
+						(xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:BSS308PEH6327")
+		(at 143.51 72.39 180)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6fa06242-9764-5a20-9d6b-edd51be7f2e1")
+		(property "Reference" "Q111"
+			(at 134.482 72.612 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BSS308PE"
+			(at 134.482 74.454 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+			(at 143.51 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 143.51 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "BSS308PEH6327"
+			(at 143.51 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Infineon"
+			(at 143.51 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C148271"
+			(at 143.51 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0be5c9ce-6c65-5fe1-aa29-dc025d2f88dd")
+		)
+		(pin "3"
+			(uuid "a1995e05-acef-5b30-8c5c-93e4666a789c")
+		)
+		(pin "2"
+			(uuid "926b5530-092c-5413-b766-5f9da7eda19d")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c4209b8c-d2ab-5bc1-aa42-12352939d82a"
+					(reference "Q111")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/48624d09-be36-5853-96bb-f0d253c80cb6"
+					(reference "Q112")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/f3261c65-4074-51da-b8a9-3f1ca1babd3b"
+					(reference "Q113")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a94d1f2b-6fa3-576f-ad46-237cb3bfc8f0"
+					(reference "Q114")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/87b8cd9d-776a-5a09-a366-4f6ef2a101b8"
+					(reference "Q115")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a15f409d-d1b7-5253-91fe-4a3c1dbaae90"
+					(reference "Q116")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/339ee43c-7b3b-5b3e-bfb6-fcf09f3bc68b"
+					(reference "Q117")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/0d48d03c-d70b-53c2-a9b2-d31c81183570"
+					(reference "Q118")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/1c9743b7-8fc9-5708-98df-4c4037299736"
+					(reference "Q119")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/04417e4d-d29c-5fa4-8f20-803e0f373a94"
+					(reference "Q120")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c55c01b4-a4d6-5e3a-8170-dd57391ac245"
+					(reference "Q121")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/03d47656-4d06-5f3f-acf0-442366ba6480"
+					(reference "Q122")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/353d5bdb-9c67-5a87-ae09-649e7b93615d"
+					(reference "Q123")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/b01d7a58-9265-5219-9317-bbcce55ecf77"
+					(reference "Q124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:25121WF330JT4E")
+		(at 143.51 96.52 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "67a1fae9-cec5-5ed3-a0a4-7f26937c085b")
+		(property "Reference" "R151"
+			(at 148.442 95.599 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33 1W"
+			(at 148.442 97.441 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:R2512"
+			(at 143.51 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 143.51 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "25121WF330JT4E"
+			(at 143.51 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 143.51 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C53728"
+			(at 143.51 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4ac1f94d-b718-523f-8bdd-ac68f6af7650")
+		)
+		(pin "2"
+			(uuid "9e1ea020-ec8c-5f30-a654-063baab0d4ed")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c4209b8c-d2ab-5bc1-aa42-12352939d82a"
+					(reference "R151")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/48624d09-be36-5853-96bb-f0d253c80cb6"
+					(reference "R152")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/f3261c65-4074-51da-b8a9-3f1ca1babd3b"
+					(reference "R153")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a94d1f2b-6fa3-576f-ad46-237cb3bfc8f0"
+					(reference "R154")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/87b8cd9d-776a-5a09-a366-4f6ef2a101b8"
+					(reference "R155")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a15f409d-d1b7-5253-91fe-4a3c1dbaae90"
+					(reference "R156")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/339ee43c-7b3b-5b3e-bfb6-fcf09f3bc68b"
+					(reference "R157")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/0d48d03c-d70b-53c2-a9b2-d31c81183570"
+					(reference "R158")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/1c9743b7-8fc9-5708-98df-4c4037299736"
+					(reference "R159")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/04417e4d-d29c-5fa4-8f20-803e0f373a94"
+					(reference "R160")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c55c01b4-a4d6-5e3a-8170-dd57391ac245"
+					(reference "R161")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/03d47656-4d06-5f3f-acf0-442366ba6480"
+					(reference "R162")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/353d5bdb-9c67-5a87-ae09-649e7b93615d"
+					(reference "R163")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/b01d7a58-9265-5219-9317-bbcce55ecf77"
+					(reference "R164")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:0603WAF4700T5E")
+		(at 132.08 85.09 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "10e27fb0-3d4d-5725-8a16-c35e26dc6763")
+		(property "Reference" "R177"
+			(at 132.08 82.448 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "470"
+			(at 132.08 87.732 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:R0603"
+			(at 132.08 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 132.08 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF4700T5E"
+			(at 132.08 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 132.08 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23179"
+			(at 132.08 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1549e0b2-9c7f-535e-b9c8-2809f57af72b")
+		)
+		(pin "2"
+			(uuid "4f2bdad5-964e-5c8d-a901-b5100bbddd04")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c4209b8c-d2ab-5bc1-aa42-12352939d82a"
+					(reference "R177")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/48624d09-be36-5853-96bb-f0d253c80cb6"
+					(reference "R178")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/f3261c65-4074-51da-b8a9-3f1ca1babd3b"
+					(reference "R179")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a94d1f2b-6fa3-576f-ad46-237cb3bfc8f0"
+					(reference "R180")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/87b8cd9d-776a-5a09-a366-4f6ef2a101b8"
+					(reference "R181")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a15f409d-d1b7-5253-91fe-4a3c1dbaae90"
+					(reference "R182")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/339ee43c-7b3b-5b3e-bfb6-fcf09f3bc68b"
+					(reference "R183")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/0d48d03c-d70b-53c2-a9b2-d31c81183570"
+					(reference "R184")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/1c9743b7-8fc9-5708-98df-4c4037299736"
+					(reference "R185")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/04417e4d-d29c-5fa4-8f20-803e0f373a94"
+					(reference "R186")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c55c01b4-a4d6-5e3a-8170-dd57391ac245"
+					(reference "R187")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/03d47656-4d06-5f3f-acf0-442366ba6480"
+					(reference "R188")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/353d5bdb-9c67-5a87-ae09-649e7b93615d"
+					(reference "R189")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/b01d7a58-9265-5219-9317-bbcce55ecf77"
+					(reference "R190")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:19-217/GHC-YR1S2/3T")
+		(at 120.65 96.52 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3e52603b-fdf8-5c7e-940e-ae174b5a7353")
+		(property "Reference" "D111"
+			(at 126.09 96.107 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "green"
+			(at 126.09 97.949 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:LED0603-RD"
+			(at 120.65 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 120.65 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "19-217/GHC-YR1S2/3T"
+			(at 120.65 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "EVERLIGHT"
+			(at 120.65 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C72043"
+			(at 120.65 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a096be97-aee0-585d-9c83-b9b9fb14f47e")
+		)
+		(pin "2"
+			(uuid "04a1ff4a-2855-5bcd-ba8a-d09167406bee")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c4209b8c-d2ab-5bc1-aa42-12352939d82a"
+					(reference "D111")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/48624d09-be36-5853-96bb-f0d253c80cb6"
+					(reference "D112")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/f3261c65-4074-51da-b8a9-3f1ca1babd3b"
+					(reference "D113")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a94d1f2b-6fa3-576f-ad46-237cb3bfc8f0"
+					(reference "D114")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/87b8cd9d-776a-5a09-a366-4f6ef2a101b8"
+					(reference "D115")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a15f409d-d1b7-5253-91fe-4a3c1dbaae90"
+					(reference "D116")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/339ee43c-7b3b-5b3e-bfb6-fcf09f3bc68b"
+					(reference "D117")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/0d48d03c-d70b-53c2-a9b2-d31c81183570"
+					(reference "D118")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/1c9743b7-8fc9-5708-98df-4c4037299736"
+					(reference "D119")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/04417e4d-d29c-5fa4-8f20-803e0f373a94"
+					(reference "D120")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c55c01b4-a4d6-5e3a-8170-dd57391ac245"
+					(reference "D121")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/03d47656-4d06-5f3f-acf0-442366ba6480"
+					(reference "D122")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/353d5bdb-9c67-5a87-ae09-649e7b93615d"
+					(reference "D123")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/b01d7a58-9265-5219-9317-bbcce55ecf77"
+					(reference "D124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:0603WAF3301T5E")
+		(at 168.91 72.39 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cf6fe9e3-3303-5b50-8b4b-0ef90869adcd")
+		(property "Reference" "R131"
+			(at 168.91 69.749 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3k3"
+			(at 168.91 75.031 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:R0603"
+			(at 168.91 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 168.91 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF3301T5E"
+			(at 168.91 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 168.91 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22978"
+			(at 168.91 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d8a25107-225e-5eda-81f3-190b22a7ff37")
+		)
+		(pin "2"
+			(uuid "df7390ea-088a-5bff-9879-da68d67d9188")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c4209b8c-d2ab-5bc1-aa42-12352939d82a"
+					(reference "R131")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/48624d09-be36-5853-96bb-f0d253c80cb6"
+					(reference "R132")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/f3261c65-4074-51da-b8a9-3f1ca1babd3b"
+					(reference "R133")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a94d1f2b-6fa3-576f-ad46-237cb3bfc8f0"
+					(reference "R134")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/87b8cd9d-776a-5a09-a366-4f6ef2a101b8"
+					(reference "R135")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a15f409d-d1b7-5253-91fe-4a3c1dbaae90"
+					(reference "R136")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/339ee43c-7b3b-5b3e-bfb6-fcf09f3bc68b"
+					(reference "R137")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/0d48d03c-d70b-53c2-a9b2-d31c81183570"
+					(reference "R138")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/1c9743b7-8fc9-5708-98df-4c4037299736"
+					(reference "R139")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/04417e4d-d29c-5fa4-8f20-803e0f373a94"
+					(reference "R140")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c55c01b4-a4d6-5e3a-8170-dd57391ac245"
+					(reference "R141")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/03d47656-4d06-5f3f-acf0-442366ba6480"
+					(reference "R142")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/353d5bdb-9c67-5a87-ae09-649e7b93615d"
+					(reference "R143")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/b01d7a58-9265-5219-9317-bbcce55ecf77"
+					(reference "R144")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:0603WAF1000T5E")
+		(at 168.91 62.23 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9a64eacb-8585-5b71-bf2c-e80d13375a82")
+		(property "Reference" "R111"
+			(at 168.91 59.589 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 168.91 64.871 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:R0603"
+			(at 168.91 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 168.91 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1000T5E"
+			(at 168.91 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 168.91 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C22775"
+			(at 168.91 62.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "aaf4e587-5763-560b-b7a7-4eee90981edb")
+		)
+		(pin "2"
+			(uuid "c887d04f-af88-53ff-a4b3-5dfe572a24da")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c4209b8c-d2ab-5bc1-aa42-12352939d82a"
+					(reference "R111")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/48624d09-be36-5853-96bb-f0d253c80cb6"
+					(reference "R112")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/f3261c65-4074-51da-b8a9-3f1ca1babd3b"
+					(reference "R113")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a94d1f2b-6fa3-576f-ad46-237cb3bfc8f0"
+					(reference "R114")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/87b8cd9d-776a-5a09-a366-4f6ef2a101b8"
+					(reference "R115")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a15f409d-d1b7-5253-91fe-4a3c1dbaae90"
+					(reference "R116")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/339ee43c-7b3b-5b3e-bfb6-fcf09f3bc68b"
+					(reference "R117")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/0d48d03c-d70b-53c2-a9b2-d31c81183570"
+					(reference "R118")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/1c9743b7-8fc9-5708-98df-4c4037299736"
+					(reference "R119")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/04417e4d-d29c-5fa4-8f20-803e0f373a94"
+					(reference "R120")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c55c01b4-a4d6-5e3a-8170-dd57391ac245"
+					(reference "R121")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/03d47656-4d06-5f3f-acf0-442366ba6480"
+					(reference "R122")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/353d5bdb-9c67-5a87-ae09-649e7b93615d"
+					(reference "R123")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/b01d7a58-9265-5219-9317-bbcce55ecf77"
+					(reference "R124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:CL10B103KC8NNNC")
+		(at 187.96 82.55 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4ebddee6-893b-55c8-b540-33c113a113b2")
+		(property "Reference" "C111"
+			(at 195.591 81.629 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10n 100V"
+			(at 195.591 83.471 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:C0603"
+			(at 187.96 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 187.96 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10B103KC8NNNC"
+			(at 187.96 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG"
+			(at 187.96 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C84709"
+			(at 187.96 82.55 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "086c3722-4c5c-5304-bda9-e20a92f81a4f")
+		)
+		(pin "2"
+			(uuid "1f61c766-6cc5-59d1-a9a6-a0bfaedd4130")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c4209b8c-d2ab-5bc1-aa42-12352939d82a"
+					(reference "C111")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/48624d09-be36-5853-96bb-f0d253c80cb6"
+					(reference "C112")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/f3261c65-4074-51da-b8a9-3f1ca1babd3b"
+					(reference "C113")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a94d1f2b-6fa3-576f-ad46-237cb3bfc8f0"
+					(reference "C114")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/87b8cd9d-776a-5a09-a366-4f6ef2a101b8"
+					(reference "C115")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a15f409d-d1b7-5253-91fe-4a3c1dbaae90"
+					(reference "C116")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/339ee43c-7b3b-5b3e-bfb6-fcf09f3bc68b"
+					(reference "C117")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/0d48d03c-d70b-53c2-a9b2-d31c81183570"
+					(reference "C118")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/1c9743b7-8fc9-5708-98df-4c4037299736"
+					(reference "C119")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/04417e4d-d29c-5fa4-8f20-803e0f373a94"
+					(reference "C120")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c55c01b4-a4d6-5e3a-8170-dd57391ac245"
+					(reference "C121")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/03d47656-4d06-5f3f-acf0-442366ba6480"
+					(reference "C122")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/353d5bdb-9c67-5a87-ae09-649e7b93615d"
+					(reference "C123")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/b01d7a58-9265-5219-9317-bbcce55ecf77"
+					(reference "C124")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 187.96 90.17 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "512e1c3b-9eba-5688-8ff4-c5310fb64109")
+		(property "Reference" "#PWR3001"
+			(at 187.96 93.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 187.96 93.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 187.96 90.17 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "58ce84c4-3433-57b4-a177-bfce51bc3deb")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c4209b8c-d2ab-5bc1-aa42-12352939d82a"
+					(reference "#PWR30011")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/48624d09-be36-5853-96bb-f0d253c80cb6"
+					(reference "#PWR30012")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/f3261c65-4074-51da-b8a9-3f1ca1babd3b"
+					(reference "#PWR30013")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a94d1f2b-6fa3-576f-ad46-237cb3bfc8f0"
+					(reference "#PWR30014")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/87b8cd9d-776a-5a09-a366-4f6ef2a101b8"
+					(reference "#PWR30015")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/a15f409d-d1b7-5253-91fe-4a3c1dbaae90"
+					(reference "#PWR30016")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/339ee43c-7b3b-5b3e-bfb6-fcf09f3bc68b"
+					(reference "#PWR30017")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/0d48d03c-d70b-53c2-a9b2-d31c81183570"
+					(reference "#PWR30018")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/1c9743b7-8fc9-5708-98df-4c4037299736"
+					(reference "#PWR30019")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/04417e4d-d29c-5fa4-8f20-803e0f373a94"
+					(reference "#PWR300110")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/c55c01b4-a4d6-5e3a-8170-dd57391ac245"
+					(reference "#PWR300111")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/03d47656-4d06-5f3f-acf0-442366ba6480"
+					(reference "#PWR300112")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/353d5bdb-9c67-5a87-ae09-649e7b93615d"
+					(reference "#PWR300113")
+					(unit 1)
+				)
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448/b01d7a58-9265-5219-9317-bbcce55ecf77"
+					(reference "#PWR300114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(hierarchical_label "CELL+"
+		(shape passive)
+		(at 87.63 62.23 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "bf49faca-d9df-5777-a3a6-6af00128d93d")
+	)
+	(hierarchical_label "CELL-"
+		(shape passive)
+		(at 87.63 107.95 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d940c0d0-1f7a-5beb-8582-4cd1c8a6fbe1")
+	)
+	(hierarchical_label "C"
+		(shape passive)
+		(at 209.55 62.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6664b76a-2c15-5812-9b04-70cfd0be069a")
+	)
+	(hierarchical_label "S"
+		(shape passive)
+		(at 209.55 72.39 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "1c2f1e43-57ad-51cb-b9ea-8cdb0a53eddd")
+	)
+	(embedded_fonts no)
+	(wire
+		(pts
+			(xy 87.63 62.23)
+			(xy 143.51 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3f63132c-bc6b-52a4-bf95-44103639a512")
+	)
+	(wire
+		(pts
+			(xy 143.51 62.23)
+			(xy 163.83 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69ec3cd8-1c75-5694-ba96-e3bb2a0557dd")
+	)
+	(junction
+		(at 143.51 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0263456f-ffb0-5387-83f9-e3e3a2425dd3")
+	)
+	(wire
+		(pts
+			(xy 158.75 72.39)
+			(xy 163.83 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82cbd232-3583-5860-8d44-61a12ba9cb8f")
+	)
+	(wire
+		(pts
+			(xy 173.99 72.39)
+			(xy 209.55 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35beb5ba-442e-559c-9e5c-c06fb061e475")
+	)
+	(wire
+		(pts
+			(xy 173.99 62.23)
+			(xy 187.96 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a8df994-d149-52c3-9e03-76a5be2403d9")
+	)
+	(wire
+		(pts
+			(xy 187.96 62.23)
+			(xy 209.55 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4214b05a-ea45-5db5-8c63-5c79408d217f")
+	)
+	(junction
+		(at 187.96 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dd9584c6-9361-5396-ac17-16bbe97ff196")
+	)
+	(wire
+		(pts
+			(xy 187.96 62.23)
+			(xy 187.96 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d6deb2f-8ce0-5523-902f-de9a77f4ecb9")
+	)
+	(wire
+		(pts
+			(xy 187.96 86.36)
+			(xy 187.96 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4cd9d05-8905-52df-aad2-37dad560d225")
+	)
+	(wire
+		(pts
+			(xy 120.65 91.44)
+			(xy 120.65 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49a02995-a4f0-5980-9ff6-d7a9a4041a1d")
+	)
+	(wire
+		(pts
+			(xy 120.65 85.09)
+			(xy 127.0 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "967e11c4-6c77-54d0-97ae-cdbd65ca4d7c")
+	)
+	(wire
+		(pts
+			(xy 137.16 85.09)
+			(xy 143.51 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02c01d2d-416b-5116-b49f-e63ea13cc671")
+	)
+	(wire
+		(pts
+			(xy 143.51 85.09)
+			(xy 143.51 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a3eb4a5-a577-52dc-9261-126148ec47fc")
+	)
+	(junction
+		(at 143.51 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "edd79e54-c812-5620-8b68-5df795f98afa")
+	)
+	(wire
+		(pts
+			(xy 87.63 107.95)
+			(xy 120.65 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbd5f72a-6513-5dad-8565-9c19b55b7e0e")
+	)
+	(wire
+		(pts
+			(xy 120.65 107.95)
+			(xy 143.51 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa9f5520-c607-5a3e-b2c3-fe7af006a772")
+	)
+	(wire
+		(pts
+			(xy 143.51 107.95)
+			(xy 143.51 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20dc21ca-a739-5ddb-8c43-c538caad4f05")
+	)
+	(wire
+		(pts
+			(xy 120.65 101.6)
+			(xy 120.65 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "639467de-d740-56ef-ad92-a288be7b37bd")
+	)
+	(junction
+		(at 120.65 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c62fb998-d435-5053-a19f-c47450a918eb")
+	)
+	(rectangle
+		(start 49 33)
+		(end 248 142)
+		(stroke
+			(width 0.22)
+			(type dash)
+			(color 65 116 153 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "48e8cdfe-8155-568b-9666-bef388944b6e")
+	)
+	(text "CELL CHANNEL    /    Input filter and passive balancing"
+		(exclude_from_sim no)
+		(at 52 38.25 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "48fa588e-adc6-5648-a237-19e184c8244d")
+	)
+	(text "LTC6813    /    Repeated for cells 01 to 14"
+		(exclude_from_sim no)
+		(at 52 46 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+			)
+			(justify left bottom)
+		)
+		(uuid "cd17bae9-4a17-5253-9c5f-3e0ad01fe45f")
+	)
+	(text "C     Cell voltage input through the 100 R / 10 nF filter"
+		(exclude_from_sim no)
+		(at 52 125 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "4c221510-4254-5ee5-85a4-3080e79e2bf0")
+	)
+	(text "S     Low enables the 33 R discharge path. The green LED indicates balancing."
+		(exclude_from_sim no)
+		(at 52 132 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "ec611913-7f45-5eb8-99a1-41977133405f")
+	)
+)

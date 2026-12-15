@@ -1,0 +1,11 @@
+Item,Quantity per panel,Part or drawing,Integration note
+E-paper glass,1,Waveshare 12561,"1.54-inch monochrome V2, 200 x 200, bare display with FPC. Check actual tail before bonding."
+Insulating bond film,1,FP154_D4_Bond.dxf,0.15 mm nominal fit allowance. Confirm adhesive with display supplier.
+Harness A housings,2,JST GHR-10V-S,"J704 and J801, matching pin numbers."
+Harness A crimps,20,JST SSHL-002T-P0.2,Check crimp tooling and wire compatibility.
+Harness A wires,10,Harness_A.csv,Model lengths are between exits. Add termination and service slack.
+Spacers,4,FP154_D4_Mounts.step,"OD 3.40, ID 2.25, height 3.57 mm."
+Fasteners,4,M2 x 8 fit gauges,"Check thread, engagement and head size in the actual cover."
+Lower pads,2,FP154_D4_Mounts.step,"OD 3.80 mm, installed height 2.50 mm."
+Plunger,1,LBMS_button_plunger.step,Retain existing plunger.
+Cover,1,FP154_D4_Cover.step,Four active mounting points.

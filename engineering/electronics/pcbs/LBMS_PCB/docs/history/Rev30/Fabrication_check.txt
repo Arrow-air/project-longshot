@@ -1,0 +1,16 @@
+Through-hole connections on H602, J35, J401, R529 and R530.
+419 placements, 211 top and 208 bottom. 115 groups, 111 LCSC codes.
+Confirmed 8 new T4 holes. Drill edge to F201.1 at least 0.55 mm.
+Checked 1,405 vias. Each hole edge is at least 0.10 mm from exposed nominal SMD pad outlines.
+Q501 Drain 85.00 mm², 12 windows 60.32 mm², 70.96 % coverage
+Q504 Drain 85.00 mm², 12 windows 60.32 mm², 70.96 % coverage
+Q505 Drain 85.00 mm², 12 windows 60.32 mm², 70.96 % coverage
+Q506 Drain 85.00 mm², 12 windows 60.32 mm², 70.96 % coverage
+Q507 Drain 85.00 mm², 12 windows 60.32 mm², 70.96 % coverage
+Q508 Drain 85.00 mm², 12 windows 60.32 mm², 70.96 % coverage
+Q509 Drain 85.00 mm², 12 windows 60.32 mm², 70.96 % coverage
+Q510 Drain 85.00 mm², 12 windows 60.32 mm², 70.96 % coverage
+Q201 Drain 74.10 mm², 12 windows 48.10 mm², 64.91 % coverage
+Q202 Drain 74.10 mm², 12 windows 48.10 mm², 64.91 % coverage
+Confirmed 120 paste windows in Gerbers.
+Gerber regions by layer, B.Paste 285 and F.Paste 218.

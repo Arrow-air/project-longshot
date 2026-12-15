@@ -1,0 +1,24 @@
+PASS normal 4.7 mF              PRE=285 ms  SET=2 ms
+PASS short                      PRE=420 ms  SET=0 ms
+PASS initial zero               PRE=  0 ms  SET=0 ms
+PASS stale ADC                  PRE=  0 ms  SET=0 ms
+PASS lost permission            PRE= 50 ms  SET=0 ms
+PASS reset with latch on        PRE=  0 ms  SET=0 ms
+PASS boot request high          PRE=  0 ms  SET=0 ms
+PASS no latch reply             PRE=307 ms  SET=2 ms
+PASS slow 10 mF                 PRE=420 ms  SET=0 ms
+PASS clock wrap                 PRE=285 ms  SET=2 ms
+PASS stalled task               PRE= 51 ms  SET=0 ms
+PASS gate supply low            PRE=  0 ms  SET=0 ms
+PASS post-start trip            PRE=285 ms  SET=2 ms
+PASS cancel request             PRE= 50 ms  SET=0 ms
+PASS single low sample          PRE=420 ms  SET=0 ms
+PASS missing ADC in ramp        PRE= 90 ms  SET=0 ms
+PASS ADC beyond range           PRE= 50 ms  SET=0 ms
+PASS abrupt zero                PRE=420 ms  SET=0 ms
+PASS voltage sag                PRE= 15 ms  SET=0 ms
+PASS ESP32 mock for ADC scaling, GPIO mapping, reset and GPIO write error
+PASS 501 restart offsets with request high, Q=1 at 360, Q=0 at 141
+PASS 16 restart combinations. RUN reflects Q only, even with full drain voltage or invalid ADC.
+PASS loss of Q blocks retry until reinitialization. LOCKED cannot prove gate state.
+PASS 19 passive gate monitor checks (host)

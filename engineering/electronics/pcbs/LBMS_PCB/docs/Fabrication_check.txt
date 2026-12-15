@@ -1,0 +1,51 @@
+Longshot 14S9P | Rev36 | 15 Dec 2026
+Main PCB SHA-256
+28d83d1f01b453d7e11201fdc67c97e3eca4779c8f8fbe95e514493894bde853
+
+KiCad 10.0.8, ERC and DRC reports including checks with and without a zone refill.
+Two F.Cu fill exclusions remove ground extensions near the main switches
+and Q506. All other zone fills, tracks, vias and components match the D4
+baseline. See release_checks/FCu_review.txt and Rev36_FCu_Review.pdf.
+
+Rev. 36 design and prototype notes
+450 schematic entries. 1,370 pin assignments. U101.42 and U101.43 were spare.
+Rev. 35 introduced six top-side SMDs and 11 vias for the two temperature channels.
+425 positions in BOM and CPL. 217 top, 208 bottom. 117 BOM groups.
+15 files in LBMS_Rev36_Gerber.zip. The front panel is separate.
+1,163 drills of 0.30 mm. Re-extraction confirms identical inputs for
+the four power networks and the charge study. The earlier results apply to
+the same modeled geometry. No new simulation was run for this fill edit.
+Check the new 0402 lands, solder mask, source codes, polarity and rotations.
+The two RT footprints use a generic 0402 STEP envelope for visualization.
+No renewed mechanical fit verification or supplier inventory check.
+Bench prototype only. See README_assembly.md and the Rev. 36 report.
+
+Comparison with the previous package after the two F.Cu trims
+The Rev36 label replaces Rev35 on the back of each PCB. The comparison
+below ignores timestamps and project revision fields. Silkscreen bounds
+use the Gerber file origin, in mm, with X min, X max, Y min and Y max.
+PASS LBMS_PCB-B_Cu.gbl
+PASS LBMS_PCB-B_Mask.gbs
+PASS LBMS_PCB-B_Paste.gbp
+Silkscreen delta LBMS_PCB-B_Silkscreen.gbo [293.268, 293.791, -206.272, -205.272]
+PASS LBMS_PCB-Edge_Cuts.gm1
+PASS LBMS_PCB-F_Cu.gtl
+PASS LBMS_PCB-F_Mask.gts
+PASS LBMS_PCB-F_Paste.gtp
+PASS LBMS_PCB-F_Silkscreen.gto
+PASS LBMS_PCB-In1_Cu.g1
+PASS LBMS_PCB-In2_Cu.g2
+PASS LBMS_PCB-In3_Cu.g3
+PASS LBMS_PCB-In4_Cu.g4
+PASS LBMS_PCB.drl
+PASS LBMS_FP-B_Cu.gbl
+PASS LBMS_FP-B_Mask.gbs
+PASS LBMS_FP-B_Paste.gbp
+Silkscreen delta LBMS_FP-B_Silkscreen.gbo [11.186, 11.71, 49.095, 50.095]
+PASS LBMS_FP-Edge_Cuts.gm1
+PASS LBMS_FP-F_Cu.gtl
+PASS LBMS_FP-F_Mask.gts
+PASS LBMS_FP-F_Paste.gtp
+PASS LBMS_FP-F_Silkscreen.gto
+PASS LBMS_FP-NPTH.drl
+PASS LBMS_FP-PTH.drl

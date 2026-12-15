@@ -1,0 +1,286 @@
+(footprint "IND-SMD_L5.0-W5.0-P3.60_SMNR5040"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 4.05 180)
+		(layer "F.SilkS")
+		(uuid "1148fe13-8ee3-431e-bbc4-7eedb9a86cdd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "IND-SMD_L5.0-W5.0-P3.60_SMNR5040"
+		(at 0 3.530433 180)
+		(layer "F.Fab")
+		(uuid "bc462447-7b20-4bd7-85e0-d4132271fb19")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://item.szlcsc.com/datasheet/SMNR5040-330MT/9919.html"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b0ee0f27-8dac-40f6-8d4f-8165f5d643f1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Inductance:33uH Tolerance:±20% Tolerance:±20% Current Rating:1.1A Current - Saturation(Isat):1.3A DC Resistance(DCR):244mΩ Type:Magnetic Shielded Inductor"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "06b42e68-fe34-479d-9e0a-bfeb97d695ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC_3DModel_Q" "da843339ad814201bf5c5156a30c99e2"
+		(at 0 0 180)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "f89e9b88-e6e6-46a0-a2c7-b18e63ec38db")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "JLC_3D_Size" "5 5.02"
+		(at 0 0 180)
+		(layer "Cmts.User")
+		(hide yes)
+		(uuid "f2de9af0-a3fd-4fec-8741-19d5405e2675")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer Part" "SMNR5040-330MT"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f77032a2-c763-47b8-bdcf-8f4f3027b88b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "SXN(顺翔诺)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1088bbb4-5e32-4a49-86d6-4310f3085818")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier Part" "C9390"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "17dc3d9e-35c2-434d-9f42-c5d9cf983a67")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier" "LCSC"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "34b77568-e4e5-40a4-b8fb-525bd22801eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part Name" "33uH ±20% 1.3A"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8039e4fb-a6a3-430e-9eb4-89071aab7a17")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -2.4 -2.5)
+		(end 2.4 -2.5)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2d4cf852-e0f9-47af-b6e1-0c91f205aaf4")
+	)
+	(fp_line
+		(start -2.4 2.5)
+		(end 2.4 2.5)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d789782d-fc9b-48c2-a1da-8cb84449789f")
+	)
+	(fp_rect
+		(start -3.1 -2.7755)
+		(end 3.1 2.805433)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c2b0ea86-4891-49cc-9d56-6aab06fb780d")
+	)
+	(fp_line
+		(start -2.5 -2.5)
+		(end 2.5 -2.5)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "e56796bb-a666-44ca-99c0-91b44b02d47c")
+	)
+	(fp_line
+		(start -2.5 2.5)
+		(end -2.5 -2.5)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "ac5d9e90-89f9-4428-a48f-3adefb6891bd")
+	)
+	(fp_line
+		(start 2.5 -2.5)
+		(end 2.5 2.5)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3dc9a463-dc83-4858-99b2-9fb537b01ee7")
+	)
+	(fp_line
+		(start 2.5 2.5)
+		(end -2.5 2.5)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "aac6b4af-5fe6-4970-848d-f23f9c7178f7")
+	)
+	(fp_poly
+		(pts
+			(xy -2.449567 2.477039) (xy -2.482039 2.444567) (xy -2.527961 2.444567) (xy -2.560433 2.477039) (xy -2.560433 2.522961)
+			(xy -2.527961 2.555433) (xy -2.482039 2.555433) (xy -2.449567 2.522961)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "f91229c0-f19d-432a-ade4-43bd32d231ab")
+	)
+	(fp_poly
+		(pts
+			(xy -2.505 2) (xy -2.505 -2) (xy -1.255 -2) (xy -1.255 2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "2ec51d44-d584-4668-abcf-d9820e665ddf")
+	)
+	(fp_poly
+		(pts
+			(xy 1.245 2) (xy 1.245 -2) (xy 2.495 -2) (xy 2.495 2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "7df68179-b9a8-45c9-bbbc-33090adcd96e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 180)
+		(layer "F.Fab")
+		(uuid "68804440-6c7d-4aed-98db-3c800d834d7e")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.95 0)
+		(size 1.8 4.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 2)
+		(uuid "7555197d-7ac7-43d3-ad77-987e1b2527a7")
+	)
+	(pad "2" smd rect
+		(at 1.95 0)
+		(size 1.8 4.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(zone_connect 2)
+		(uuid "45098734-9c4f-496b-b228-1a3d7ee87bfa")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/3dmodels/IND-SMD_L5.0-W5.0-H4.0.step"
+		(offset
+			(xyz -0.005 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -90)
+		)
+	)
+)

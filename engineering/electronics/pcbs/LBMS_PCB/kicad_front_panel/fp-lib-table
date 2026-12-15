@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "LCSC")(type "KiCad")(uri "${KIPRJMOD}/libs/LCSC.pretty")(options "")(descr "EasyEDA/LCSC footprints"))
+)

@@ -8,8 +8,8 @@ Each PCB should have its own self-contained folder under `pcbs/`. KiCad projects
 
 Current PCB folders:
 
-- `pcbs/BMSJ/` — Longshot BMSJ battery management system board.
-- `pcbs/BMSZ/` — Longshot BMSZ battery management system board.
+- `pcbs/LBMS_PCB/` — Longshot 14S9P BMS main board and FP154-D4 front panel (Rev36). It replaces SL_PCB in the battery prototype. **Not tested on hardware yet.** See [the LBMS README](pcbs/LBMS_PCB/README.md).
+- `pcbs/SL_PCB/` — simple-layout battery connector PCB used on PT1. It has no BMS functions. Kept in the repo for reference.
 
 ## Bench setups
 

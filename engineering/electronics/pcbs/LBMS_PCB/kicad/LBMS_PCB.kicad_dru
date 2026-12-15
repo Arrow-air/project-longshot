@@ -1,0 +1,23 @@
+(version 1)
+# LBMS_PCB rev 35 custom rules (patterned on CBC_PCB.kicad_dru)
+
+# BATT- is the switched drone minus: up to pack voltage against everything else while the main switch is open.
+# GND_CD (isolated CAN ground) is tied to BATT- by JP402 and is left out. D521 (TO-277, EasyEDA footprint): its own pads are 0.59 mm apart.
+# D522 uses the Bourns pattern with 0.70 mm between its pads. This exception is internal to D522.
+(rule "BATT- to other nets"
+	(constraint clearance (min 1mm))
+	(condition "A.NetName == 'BATT-' && B.NetName != 'BATT-' && B.NetName != 'GND_CD' && B.Type != 'Zone' && !A.memberOfFootprint('J35') && !(A.memberOfFootprint('D521') && B.memberOfFootprint('D521')) && !(A.memberOfFootprint('D522') && B.memberOfFootprint('D522'))"))
+
+# pack voltage against logic ground
+(rule "pack plus to GND"
+	(constraint clearance (min 1mm))
+	(condition "(A.NetName == 'BATT+' || A.NetName == 'BATT+_S' || A.NetName == 'BATT+_Fused' || A.NetName == 'CHG_IN') && B.NetName == 'GND'"))
+
+# isolation barrier of the external CAN (ADM3053)
+(rule "GND_CD to GND"
+	(constraint clearance (min 1mm))
+	(condition "A.NetName == 'GND_CD' && B.NetName == 'GND' && !A.memberOfFootprint('C617')"))
+
+(rule "Rev 35 thermistor signals to pack positive and charge input"
+ (constraint clearance (min 1mm))
+ (condition "(A.NetName == 'BATT+' || A.NetName == 'BATT+_S' || A.NetName == 'BATT+_Fused' || A.NetName == 'CHG_IN') && (B.NetName == '/BMS_AFE/NTC_MAIN' || B.NetName == '/BMS_AFE/NTC_CHG')"))

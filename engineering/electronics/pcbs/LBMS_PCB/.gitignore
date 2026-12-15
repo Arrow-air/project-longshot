@@ -1,0 +1,14 @@
+# Local editor state and regenerated work files
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.lck
+~*
+*-backups/
+_autosave-*
+fp-info-cache
+__pycache__/
+*.pyc
+analysis/cache-*/
+.DS_Store
+Thumbs.db
