@@ -10,6 +10,12 @@ The main PCB now has two local GND fill exclusions on F.Cu. They clear the gap b
 
 FP154-D4 integrates the bare 1.54-inch V2 panel, SW701 and four yellow-green LEDs. D4 replaces the flex socket with a Hirose FH12A-24S-0.5SH(55) and adds an ESP-IDF component for the peripheral power sequence. The cover uses the four display mounts. The archive includes the KiCad projects, CAD, wiring, manufacturing files and host tests.
 
+![LBMS_PCB Rev36, whole main board, component side](docs/figures/LBMS_PCB_Rev36_bottom.png)
+
+![LBMS_PCB Rev36, whole main board, pack side with J35 and the busbar pads](docs/figures/LBMS_PCB_Rev36_top.png)
+
+Whole-board renders of the Rev36 main PCB from KiCad 10 (`kicad-cli pcb render`).
+
 ## Prototype files
 
 | Task | Main PCB | Integrated front panel |

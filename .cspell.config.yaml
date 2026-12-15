@@ -24,4 +24,8 @@ ignorePaths:
   - "out"
   - "coverage"
   - "src/*.plan"
+  # Binary data files cspell does not detect as binary
+  - "*.npz"
+  - "*.stl"
+  - "*.elibz"
 noConfigSearch: true
