@@ -1,8 +1,8 @@
-# Longshot 14S9P BMS · Rev 36 · FP154-D4
+# Longshot 14S9P BMS · Rev 49 · FP154-D4
 
 **Routed prototype · 15 December 2026**
 
-FP154-D4 combines the display carrier and button board. It uses a bare Waveshare 1.54-inch monochrome V2 display, four status LEDs and one button. A single ten-wire harness connects the panel to the Rev 36 main PCB. The control positions stay aligned with the cover openings.
+FP154-D4 combines the display carrier and button board. It uses a bare Waveshare 1.54-inch monochrome V2 display, four status LEDs and one button. A single ten-wire harness connects the panel to the Rev 49 main PCB. The panel itself is unchanged since Rev 36. The control positions stay aligned with the cover openings.
 
 ![Panel and connections inside the cover](Views/wired.png)
 

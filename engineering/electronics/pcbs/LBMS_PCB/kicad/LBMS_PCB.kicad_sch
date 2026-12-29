@@ -6,11 +6,311 @@
 	(paper "A3")
 	(title_block
 		(title "LBMS_PCB - Longshot battery connector with BMS")
-		(date "2026-12-15")
-		(rev "rev 36")
+		(date "2026-12-27")
+		(rev "rev 49")
 		(company "Arrow Air / Project Longshot")
 	)
 	(lib_symbols
+		(symbol "LBMS_LCSC:0466.500NRHF"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "F"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "LCSC:F1206"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/0466.500NRHF/162473.html"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Type:Surface Mount Fuse Current Rating:500mA Voltage Rating (DC):63V Operating Temperature:-55°C~+90°C Operating Temperature:-55°C~+90°C Melting I2t:0.006 Interrupt Rating:50A Diameter (φD):- Length:3.2mm Width:1.6mm Height:- Pitch:-"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "0466.500NRHF"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "Littelfuse(美国力特)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C151133"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "63V贴片式保险丝"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0466.500NRHF_1_0"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0)
+						(xy 2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Rev40:CMB02070X2208JB200"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "2R2 5%"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "Rev40:R_MELF_CMB-0207"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.vishay.com/docs/28956/cma0204-cmb0207.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "2.2 ohm 5% 1W CMB 0207 high pulse load carbon film MELF"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "CMB02070X2208JB200"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "VISHAY"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C2076062"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "2.2 Ohms 5% 1W MELF 0207"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CMB02070X2208JB200_1_0"
+				(rectangle
+					(start -2.54 -1.016)
+					(end 2.54 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Jumper:Jumper_2_Small_Bridged"
 			(pin_numbers
 				(hide yes)
@@ -3474,7 +3774,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LBMS_Rev28:SM07B-GHS-TB(LF)(SN)"
+		(symbol "Rev39:WAFER-GH1.25-7PWB"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3488,7 +3788,7 @@
 					)
 				)
 			)
-			(property "Value" ""
+			(property "Value" "WAFER-GH1.25-7PWB"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3509,7 +3809,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200407/C495552_6029EB70946590F27D235F661EA3D952.pdf"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C3029382.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3520,7 +3820,7 @@
 					)
 				)
 			)
-			(property "Description" "Pins Structure:1x7P Pitch:1.25mm Mounting Style:Horizontal attachment Reference Series:GH Number of Pins:7P Number of Rows:1 Number of PINs Per Row:7 Row Spacing:- Current Rating (Max):1A Contact Material:Phosphor Bronze Contact Plating:Tin Operating Temp"
+			(property "Description" "GH 1.25 mm 7 pin header, right angle, SMD, same land pattern as JST SM07B-GHS-TB. Alternatives: Bossie BX-GH1.25-7PWT C18077723, JST C495552"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3531,7 +3831,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "SM07B-GHS-TB(LF)(SN)"
+			(property "Manufacturer Part" "WAFER-GH1.25-7PWB"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3542,7 +3842,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "JST"
+			(property "Manufacturer" "XUNPU"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3553,7 +3853,7 @@
 					)
 				)
 			)
-			(property "Supplier Part" "C495552"
+			(property "Supplier Part" "C3029382"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3575,7 +3875,7 @@
 					)
 				)
 			)
-			(property "LCSC Part Name" "1x7P 间距:1.25mm 卧贴 系列:GH"
+			(property "LCSC Part Name" "WAFER-GH1.25-7PWB 1x7P 1.25 mm GH"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3586,7 +3886,7 @@
 					)
 				)
 			)
-			(symbol "SM07B-GHS-TB(LF)(SN)_1_0"
+			(symbol "WAFER-GH1.25-7PWB_1_0"
 				(rectangle
 					(start -2.54 -7.62)
 					(end 2.54 12.7)
@@ -4222,6 +4522,442 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 83.82 33.02) (xy 86.36 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f7142a1-3fd7-556e-a943-9eb2fe32081e")
+	)
+	(wire
+		(pts
+			(xy 86.36 33.02) (xy 88.9 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9521eac7-7cb1-5ce1-a44b-b015d39c00db")
+	)
+	(junction
+		(at 86.36 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b014de55-167c-5fd3-b66e-cb9e3de17bc5")
+	)
+	(wire
+		(pts
+			(xy 86.36 33.02) (xy 86.36 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a13fcfde-6226-57f6-bc1d-a94bb1aee389")
+	)
+	(symbol
+		(lib_id "Rev40:CMB02070X2208JB200")
+		(at 93.98 27.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "19a4ff09-c69c-5c10-b295-e35d4b8eefb6")
+		(property "Reference" "R15"
+			(at 89.38 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2R2 5%"
+			(at 96.58 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Rev40:R_MELF_CMB-0207"
+			(at 93.98 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28956/cma0204-cmb0207.pdf"
+			(at 93.98 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CMB02070X2208JB200"
+			(at 93.98 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "VISHAY"
+			(at 93.98 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2076062"
+			(at 93.98 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "251259e2-8985-5d9c-b440-90a90d82b7af")
+		)
+		(pin "2"
+			(uuid "b0561d47-ec0e-5504-84d6-f4b5fcd7ed1e")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:0466.500NRHF")
+		(at 107.95 27.94 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "14b27b52-f9c7-5435-a210-13ae24656e57")
+		(property "Reference" "F15"
+			(at 104.75 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.5A"
+			(at 110.55 30.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:F1206"
+			(at 107.95 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 107.95 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0466.500NRHF"
+			(at 107.95 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 107.95 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C151133"
+			(at 107.95 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9485f1c6-7a9e-5e59-a4bb-9575bfd900e8")
+		)
+		(pin "2"
+			(uuid "26e3aa23-b3e2-5b1e-9061-c66b35eb6d25")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59"
+					(reference "F15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 86.36 27.94) (xy 88.9 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7a69d3c-2fdc-583a-ae76-f33f48e7c0ff")
+	)
+	(wire
+		(pts
+			(xy 99.06 27.94) (xy 102.87 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21b553dd-5bbd-54b4-b2a4-867c2d7a6f2f")
+	)
+	(wire
+		(pts
+			(xy 113.03 27.94) (xy 114.3 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7d10649-de40-5911-b4c8-21a6e5bd8ec1")
+	)
+	(symbol
+		(lib_id "Rev40:CMB02070X2208JB200")
+		(at 96.52 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3dc4271d-5dfd-5b88-9fc9-15dbda8eca67")
+		(property "Reference" "R16"
+			(at 91.92 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2R2 5%"
+			(at 99.12 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Rev40:R_MELF_CMB-0207"
+			(at 96.52 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.vishay.com/docs/28956/cma0204-cmb0207.pdf"
+			(at 96.52 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CMB02070X2208JB200"
+			(at 96.52 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "VISHAY"
+			(at 96.52 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2076062"
+			(at 96.52 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f9dc7243-b899-5cdf-8ed7-4e497e82e1e5")
+		)
+		(pin "2"
+			(uuid "1486fd55-f2c6-5006-8c71-bae90803e3f0")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:0466.500NRHF")
+		(at 109.22 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2bbee1b5-9d3d-5b2c-bcda-ff9fe833e51d")
+		(property "Reference" "F16"
+			(at 106.02 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "0.5A"
+			(at 111.82 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:F1206"
+			(at 109.22 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 109.22 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0466.500NRHF"
+			(at 109.22 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 109.22 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C151133"
+			(at 109.22 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "216677db-b5a8-589c-a937-c7ad65faedea")
+		)
+		(pin "2"
+			(uuid "7c7b88c0-46d7-53c3-8867-e3f450c79b47")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59"
+					(reference "F16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 88.9 152.4) (xy 91.44 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db56bcba-d93a-5dbe-8d9b-324ac6405af5")
+	)
+	(wire
+		(pts
+			(xy 101.6 152.4) (xy 104.14 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2898afe3-99b6-517f-a5bb-5f0a4b59da93")
+	)
+	(wire
+		(pts
+			(xy 114.3 152.4) (xy 115.57 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b2366db-e21b-592e-b76f-84e95a1dca78")
+	)
 	(symbol
 		(lib_id "LBMS_Rev28:0154005.DR")
 		(at 78.74 99.06 0)
@@ -4449,7 +5185,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LBMS_Rev28:SM07B-GHS-TB(LF)(SN)")
+		(lib_id "Rev39:WAFER-GH1.25-7PWB")
 		(at 40.64 109.22 0)
 		(mirror y)
 		(unit 1)
@@ -4468,7 +5204,7 @@
 				)
 			)
 		)
-		(property "Value" "SM07B-GHS-TB(LF)(SN)"
+		(property "Value" "WAFER-GH1.25-7PWB"
 			(at 40.64 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4490,7 +5226,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200407/C495552_6029EB70946590F27D235F661EA3D952.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C3029382.pdf"
 			(at 40.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4501,7 +5237,7 @@
 				)
 			)
 		)
-		(property "Description" "Pins Structure:1x7P Pitch:1.25mm Mounting Style:Horizontal attachment Reference Series:GH Number of Pins:7P Number of Rows:1 Number of PINs Per Row:7 Row Spacing:- Current Rating (Max):1A Contact Material:Phosphor Bronze Contact Plating:Tin Operating Temp"
+		(property "Description" "GH 1.25 mm 7 pin header, right angle, SMD, same land pattern as JST SM07B-GHS-TB. Alternatives: Bossie BX-GH1.25-7PWT C18077723, JST C495552"
 			(at 40.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4512,7 +5248,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SM07B-GHS-TB(LF)(SN)"
+		(property "Manufacturer Part" "WAFER-GH1.25-7PWB"
 			(at 40.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4523,7 +5259,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JST"
+		(property "Manufacturer" "XUNPU"
 			(at 40.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4534,7 +5270,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C495552"
+		(property "Supplier Part" "C3029382"
 			(at 40.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4556,7 +5292,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "1x7P 间距:1.25mm 卧贴 系列:GH"
+		(property "LCSC Part Name" "WAFER-GH1.25-7PWB 1x7P 1.25 mm GH"
 			(at 40.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -4567,7 +5303,7 @@
 				)
 			)
 		)
-		(property "MPN" "SM07B-GHS-TB(LF)(SN)"
+		(property "MPN" "WAFER-GH1.25-7PWB"
 			(at 40.64 109.22 0)
 			(effects
 				(font
@@ -4576,7 +5312,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C495552"
+		(property "LCSC" "C3029382"
 			(at 40.64 109.22 0)
 			(effects
 				(font
@@ -5698,7 +6434,7 @@
 				)
 			)
 		)
-		(property "Value" "ET60S-D06-0-00-D06-X-V1-S"
+		(property "Value" "ET60S-D06-0-00-D06-L-V1-S"
 			(at 167.64 33.935 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5708,7 +6444,7 @@
 				)
 			)
 		)
-		(property "MPN" "ET60S-D06-0-00-D06-X-V1-S"
+		(property "MPN" "ET60S-D06-0-00-D06-L-V1-S"
 			(at 167.64 33.935 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6477,7 +7213,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LBMS_Rev28:SM07B-GHS-TB(LF)(SN)")
+		(lib_id "Rev39:WAFER-GH1.25-7PWB")
 		(at 40.64 76.2 0)
 		(mirror y)
 		(unit 1)
@@ -6496,7 +7232,7 @@
 				)
 			)
 		)
-		(property "Value" "SM07B-GHS-TB(LF)(SN)"
+		(property "Value" "WAFER-GH1.25-7PWB"
 			(at 40.64 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6518,7 +7254,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200407/C495552_6029EB70946590F27D235F661EA3D952.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C3029382.pdf"
 			(at 40.64 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6529,7 +7265,7 @@
 				)
 			)
 		)
-		(property "Description" "Pins Structure:1x7P Pitch:1.25mm Mounting Style:Horizontal attachment Reference Series:GH Number of Pins:7P Number of Rows:1 Number of PINs Per Row:7 Row Spacing:- Current Rating (Max):1A Contact Material:Phosphor Bronze Contact Plating:Tin Operating Temp"
+		(property "Description" "GH 1.25 mm 7 pin header, right angle, SMD, same land pattern as JST SM07B-GHS-TB. Alternatives: Bossie BX-GH1.25-7PWT C18077723, JST C495552"
 			(at 40.64 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6540,7 +7276,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SM07B-GHS-TB(LF)(SN)"
+		(property "Manufacturer Part" "WAFER-GH1.25-7PWB"
 			(at 40.64 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6551,7 +7287,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JST"
+		(property "Manufacturer" "XUNPU"
 			(at 40.64 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6562,7 +7298,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C495552"
+		(property "Supplier Part" "C3029382"
 			(at 40.64 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6584,7 +7320,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "1x7P 间距:1.25mm 卧贴 系列:GH"
+		(property "LCSC Part Name" "WAFER-GH1.25-7PWB 1x7P 1.25 mm GH"
 			(at 40.64 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -6595,7 +7331,7 @@
 				)
 			)
 		)
-		(property "MPN" "SM07B-GHS-TB(LF)(SN)"
+		(property "MPN" "WAFER-GH1.25-7PWB"
 			(at 40.64 76.2 0)
 			(effects
 				(font
@@ -6604,7 +7340,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C495552"
+		(property "LCSC" "C3029382"
 			(at 40.64 76.2 0)
 			(effects
 				(font
@@ -6801,7 +7537,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LBMS_Rev28:SM07B-GHS-TB(LF)(SN)")
+		(lib_id "Rev39:WAFER-GH1.25-7PWB")
 		(at 40.64 43.18 0)
 		(mirror y)
 		(unit 1)
@@ -6820,7 +7556,7 @@
 				)
 			)
 		)
-		(property "Value" "SM07B-GHS-TB(LF)(SN)"
+		(property "Value" "WAFER-GH1.25-7PWB"
 			(at 40.64 43.18 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6842,7 +7578,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200407/C495552_6029EB70946590F27D235F661EA3D952.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C3029382.pdf"
 			(at 40.64 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6853,7 +7589,7 @@
 				)
 			)
 		)
-		(property "Description" "Pins Structure:1x7P Pitch:1.25mm Mounting Style:Horizontal attachment Reference Series:GH Number of Pins:7P Number of Rows:1 Number of PINs Per Row:7 Row Spacing:- Current Rating (Max):1A Contact Material:Phosphor Bronze Contact Plating:Tin Operating Temp"
+		(property "Description" "GH 1.25 mm 7 pin header, right angle, SMD, same land pattern as JST SM07B-GHS-TB. Alternatives: Bossie BX-GH1.25-7PWT C18077723, JST C495552"
 			(at 40.64 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6864,7 +7600,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SM07B-GHS-TB(LF)(SN)"
+		(property "Manufacturer Part" "WAFER-GH1.25-7PWB"
 			(at 40.64 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6875,7 +7611,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JST"
+		(property "Manufacturer" "XUNPU"
 			(at 40.64 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6886,7 +7622,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C495552"
+		(property "Supplier Part" "C3029382"
 			(at 40.64 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6908,7 +7644,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "1x7P 间距:1.25mm 卧贴 系列:GH"
+		(property "LCSC Part Name" "WAFER-GH1.25-7PWB 1x7P 1.25 mm GH"
 			(at 40.64 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -6919,7 +7655,7 @@
 				)
 			)
 		)
-		(property "MPN" "SM07B-GHS-TB(LF)(SN)"
+		(property "MPN" "WAFER-GH1.25-7PWB"
 			(at 40.64 43.18 0)
 			(effects
 				(font
@@ -6928,7 +7664,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C495552"
+		(property "LCSC" "C3029382"
 			(at 40.64 43.18 0)
 			(effects
 				(font
@@ -7125,7 +7861,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LBMS_Rev28:SM07B-GHS-TB(LF)(SN)")
+		(lib_id "Rev39:WAFER-GH1.25-7PWB")
 		(at 40.64 142.24 0)
 		(mirror y)
 		(unit 1)
@@ -7144,7 +7880,7 @@
 				)
 			)
 		)
-		(property "Value" "SM07B-GHS-TB(LF)(SN)"
+		(property "Value" "WAFER-GH1.25-7PWB"
 			(at 40.64 142.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7166,7 +7902,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20200407/C495552_6029EB70946590F27D235F661EA3D952.pdf"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C3029382.pdf"
 			(at 40.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7177,7 +7913,7 @@
 				)
 			)
 		)
-		(property "Description" "Pins Structure:1x7P Pitch:1.25mm Mounting Style:Horizontal attachment Reference Series:GH Number of Pins:7P Number of Rows:1 Number of PINs Per Row:7 Row Spacing:- Current Rating (Max):1A Contact Material:Phosphor Bronze Contact Plating:Tin Operating Temp"
+		(property "Description" "GH 1.25 mm 7 pin header, right angle, SMD, same land pattern as JST SM07B-GHS-TB. Alternatives: Bossie BX-GH1.25-7PWT C18077723, JST C495552"
 			(at 40.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7188,7 +7924,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SM07B-GHS-TB(LF)(SN)"
+		(property "Manufacturer Part" "WAFER-GH1.25-7PWB"
 			(at 40.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7199,7 +7935,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JST"
+		(property "Manufacturer" "XUNPU"
 			(at 40.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7210,7 +7946,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C495552"
+		(property "Supplier Part" "C3029382"
 			(at 40.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7232,7 +7968,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "1x7P 间距:1.25mm 卧贴 系列:GH"
+		(property "LCSC Part Name" "WAFER-GH1.25-7PWB 1x7P 1.25 mm GH"
 			(at 40.64 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7243,7 +7979,7 @@
 				)
 			)
 		)
-		(property "MPN" "SM07B-GHS-TB(LF)(SN)"
+		(property "MPN" "WAFER-GH1.25-7PWB"
 			(at 40.64 142.24 0)
 			(effects
 				(font
@@ -7252,7 +7988,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C495552"
+		(property "LCSC" "C3029382"
 			(at 40.64 142.24 0)
 			(effects
 				(font
@@ -7903,162 +8639,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:Jumper_2_Small_Bridged")
-		(at 102.87 152.4 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "f295affd-0a93-4f1e-a21a-779347a9d802")
-		(property "Reference" "JP2"
-			(at 104.7 149.0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Jumper_2_Small_Bridged"
-			(at 102.87 156.121 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "LBMS_PCB:SL_SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 102.87 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 102.87 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Jumper, 2-pole, small symbol, bridged"
-			(at 102.87 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "15568015-56a9-4369-a795-30e2ca03a36f")
-		)
-		(pin "2"
-			(uuid "00c2cf26-9b00-4dc4-a98a-3606ab553147")
-		)
-		(instances
-			(project "LBMS_PCB"
-				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59"
-					(reference "JP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Jumper:Jumper_2_Small_Bridged")
-		(at 58.42 29.21 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "f41e2712-d5bd-4bde-9f95-d38c214d54d8")
-		(property "Reference" "JP1"
-			(at 58.42 27.15 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Jumper_2_Small_Bridged"
-			(at 68.69 26.163 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.8 0.8)
-				)
-				(hide yes)
-			)
-		)
-		(property "Footprint" "LBMS_PCB:SL_SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
-			(at 58.42 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 58.42 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Jumper, 2-pole, small symbol, bridged"
-			(at 58.42 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "493c7245-57da-4f21-96fb-5290297cb15f")
-		)
-		(pin "2"
-			(uuid "88480a2c-8cfc-47ef-b166-0d3a061e1fa3")
-		)
-		(instances
-			(project "LBMS_PCB"
-				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59"
-					(reference "JP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "LBMS_Rev28:0154005.DR")
 		(at 78.74 48.26 0)
 		(unit 1)
@@ -8600,7 +9180,7 @@
 		)
 		(uuid "c26e3451-79a2-5631-bd17-40a5f454c183")
 	)
-	(text "- JP1 ties the C0 tap to PACK-"
+	(text "- R15 and F15 (2.2 ohm, 0.5 A) tie the C0 tap to PACK-, R16 and F16 tie C14 to BATT+"
 		(exclude_from_sim no)
 		(at 20 240 0)
 		(effects
@@ -10323,17 +10903,6 @@
 		)
 		(uuid "bfe58986-19e9-5dba-aa48-f08e7f6fb8c0")
 	)
-	(wire
-		(pts
-			(xy 83.82 33.02)
-			(xy 88.9 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4f01edaf-e601-5f65-a7f9-2f84462df906")
-	)
 	(global_label "VS_C0"
 		(shape bidirectional)
 		(at 88.9 33.02 0)
@@ -11282,31 +11851,9 @@
 		)
 		(uuid "a3baa3a8-79aa-5614-9ff7-4c4719dad0c5")
 	)
-	(wire
-		(pts
-			(xy 88.9 152.4)
-			(xy 100.33 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "952e9a02-fa3b-5756-85fa-62781924d3e6")
-	)
-	(wire
-		(pts
-			(xy 105.41 152.4)
-			(xy 110.49 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f40469b-0230-5238-934f-1cb73a90da92")
-	)
 	(global_label "BATT+"
 		(shape bidirectional)
-		(at 110.49 152.4 0)
+		(at 115.57 152.4 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11372,48 +11919,9 @@
 		)
 		(uuid "f869d8a0-88b6-5368-9ac4-7b55703b99b3")
 	)
-	(wire
-		(pts
-			(xy 45.72 33.02)
-			(xy 45.72 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e336a005-5ddf-5df3-9d45-92665962b648")
-	)
-	(wire
-		(pts
-			(xy 45.72 29.21)
-			(xy 55.88 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b3ce71c0-0e1e-56c3-90c3-3ace4889b0af")
-	)
-	(junction
-		(at 45.72 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eed2da54-3e85-5825-bd9c-8973bb2700b0")
-	)
-	(wire
-		(pts
-			(xy 60.96 29.21)
-			(xy 67.31 29.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4dc710e-5650-5f0c-a7ac-739147046e79")
-	)
 	(global_label "PACK-"
 		(shape bidirectional)
-		(at 67.31 29.21 0)
+		(at 114.3 27.94 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -11553,7 +12061,7 @@
 		)
 		(uuid "bfae4c94-3c4b-5824-a022-9b5e1527ee58")
 	)
-	(text "JP1 and JP2 are solder bridges."
+	(text "R15 + F15 and R16 + F16 tie C0 and C14 to the pack copper."
 		(exclude_from_sim no)
 		(at 211 154 0)
 		(effects

@@ -15,7 +15,7 @@ int main(void){
         struct pc s={0};
         memset(pin,0,sizeof pin);
         for(int t=0;t<t0;t++){
-            step(&s,t,t<50?1700:t<130?600:50,true,true,t>=5);
+            step(&s,t,t<175?1700:t<255?600:50,true,true,t>=5);
             if(pin[6])pin[3]=1;
         }
         int q=pin[3]; if(q) kept++; else open++;

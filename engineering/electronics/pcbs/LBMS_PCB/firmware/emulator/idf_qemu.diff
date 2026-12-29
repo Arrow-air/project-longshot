@@ -1,0 +1,28 @@
+diff --git a/components/driver/deprecated/adc_legacy.c b/components/driver/deprecated/adc_legacy.c
+index e331e0c3..a62453ee 100644
+--- a/components/driver/deprecated/adc_legacy.c
++++ b/components/driver/deprecated/adc_legacy.c
+@@ -929,6 +929,9 @@ static void check_adc_oneshot_driver_conflict(void)
+ ---------------------------------------------------------------*/
+ static __attribute__((constructor)) void adc_hw_calibration(void)
+ {
++#ifdef LS_QEMU
++    return;
++#endif
+     ANALOG_CLOCK_ENABLE();
+     //Calculate all ICode
+     for (int i = 0; i < SOC_ADC_PERIPH_NUM; i++) {
+diff --git a/components/esp_adc/adc_common.c b/components/esp_adc/adc_common.c
+index 93720e40..df79127a 100644
+--- a/components/esp_adc/adc_common.c
++++ b/components/esp_adc/adc_common.c
+@@ -58,6 +58,9 @@ esp_err_t adc_channel_to_io(adc_unit_t unit_id, adc_channel_t channel, int * con
+ ---------------------------------------------------------------*/
+ static __attribute__((constructor)) void adc_hw_calibration(void)
+ {
++#ifdef LS_QEMU
++    return;
++#endif
+     ANALOG_CLOCK_ENABLE();
+     //Calculate all ICode
+     for (int i = 0; i < SOC_ADC_PERIPH_NUM; i++) {

@@ -15,8 +15,8 @@ shunts=['RS20'+str(i) for i in range(1,7)]
 nets=list(geom['nets'])
 rho=.01724 # mOhm mm at 20 C
 # Copper center spacing in mm, nominal JLC061622-1080
-dz=np.array([.203,.411,.292,.411,.203]) if version in ('rev28','rev29','rev30','rev31','rev32','rev33','rev34','rev35','rev36') else np.array([.17,.50,.17,.50,.17])
-inner=.061/.070 if version in ('rev28','rev29','rev30','rev31','rev32','rev33','rev34','rev35','rev36') else 1.0
+dz=np.array([.203,.411,.292,.411,.203]) if version in ('rev28','rev29','rev30','rev31','rev32','rev33','rev34','rev35','rev36','rev37','rev38','rev39','rev40','rev41','rev42','rev47','rev48','rev49') else np.array([.17,.50,.17,.50,.17])
+inner=.061/.070 if version in ('rev28','rev29','rev30','rev31','rev32','rev33','rev34','rev35','rev36','rev37','rev38','rev39','rev40','rev41','rev42','rev47','rev48','rev49') else 1.0
 def mesh(n,h,plating=.020,contact='both',thickness=.070):
  d=geom['nets'][n]; i=nets.index(n)
  x0,x1,y0,y1=[(189,251,107,223),(194,301,134,224),(99,195,142,207),(149,205,107,145)][i]

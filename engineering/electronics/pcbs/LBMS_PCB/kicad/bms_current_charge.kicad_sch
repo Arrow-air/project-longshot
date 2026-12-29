@@ -6,11 +6,218 @@
 	(paper "A3")
 	(title_block
 		(title "LBMS_PCB - pack current and charge switch")
-		(date "2026-12-15")
-		(rev "rev 36")
+		(date "2026-12-27")
+		(rev "rev 49")
 		(company "Arrow Air / Project Longshot")
 	)
 	(lib_symbols
+		(symbol "CBC_copy:SMBJ78CA_C2903953"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "EasyEDA_Lib:SMB_L4.3-W3.6-LS5.4-BI"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ78CA/3161008.html"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):78V Clamping Voltage:126V Peak Pulse Current (Ipp):4.7A Peak Pulse Power Dissipation (Ppp):600W Voltage - Breakdown:86.7V Reverse Leakage Current (Ir):5uA Operating Temperature:-55°C~+150°C@(Tj) Operat"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer Part" "SMBJ78CA"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "GOODWORK(固得沃克)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier Part" "C2903953"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part Name" "双向TVS 78V截止 4.7A峰值脉冲"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SMBJ78CA_C2903953_1_0"
+				(polyline
+					(pts
+						(xy -2.54 1.27)
+						(xy 0 0)
+						(xy 0 0)
+						(xy -2.54 -1.27)
+						(xy -2.54 -1.27)
+						(xy -2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 2.032)
+						(xy -0.508 2.032)
+						(xy -0.508 2.032)
+						(xy 0 1.524)
+						(xy 0 1.524)
+						(xy 0 -1.524)
+						(xy 0 -1.524)
+						(xy 0.254 -1.778)
+						(xy 0.254 -1.778)
+						(xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 1.27)
+						(xy 0 0)
+						(xy 0 0)
+						(xy 2.54 -1.27)
+						(xy 2.54 -1.27)
+						(xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -3041,7 +3248,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LBMS_LCSC:IPT015N10N5"
+		(symbol "Rev41:IPT020N13NM6ATMA1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3070,7 +3277,7 @@
 					(hide yes)
 				)
 			)
-			(property "Datasheet" "https://item.szlcsc.com/datasheet/IPT015N10N5/110184.html"
+			(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ipt020n13nm6-datasheet-en.pdf"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3079,7 +3286,7 @@
 					(hide yes)
 				)
 			)
-			(property "Description" "Number:1 N-channel Drain to Source Voltage:100V Current - Continuous Drain(Id):300A RDS(on):2mΩ@6V Pd - Power Dissipation:375W Gate Threshold Voltage (Vgs(th)):3.8V Gate Charge(Qg):211nC@10V Input Capacitance(Ciss):16nF Reverse Transfer Capacitance (Crss@"
+			(property "Description" "N-channel MOSFET 135 V, 297 A, 2.0 mOhm max at 10 V (1.8 mOhm typ at 8 V), Vgs(th) 2.5 to 3.5 V, Qg 159 nC, PG-HSOF-8 (TOLL)"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3088,7 +3295,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer Part" "IPT015N10N5"
+			(property "Manufacturer Part" "IPT020N13NM6ATMA1"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3097,7 +3304,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer" "Infineon(英飞凌)"
+			(property "Manufacturer" "Infineon"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3106,7 +3313,7 @@
 					(hide yes)
 				)
 			)
-			(property "Supplier Part" "C108964"
+			(property "Supplier Part" "C22443521"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3124,7 +3331,7 @@
 					(hide yes)
 				)
 			)
-			(property "LCSC Part Name" "1个N沟道 耐压:100V 电流:300A"
+			(property "LCSC Part Name" "N-MOSFET 135V 297A"
 				(at 0 0 0)
 				(effects
 					(font
@@ -3133,7 +3340,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "IPT015N10N5_1_0"
+			(symbol "IPT020N13NM6ATMA1_1_0"
 				(rectangle
 					(start -5.08 -11.43)
 					(end 5.08 11.43)
@@ -5310,7 +5517,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Rev23:INA241A3IDGKR"
+		(symbol "Rev38:INA241A3IDDFR"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -5330,7 +5537,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Rev23:VSSOP8_DGK"
+			(property "Footprint" "Rev38:SOT-23-8_DDF"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5357,7 +5564,7 @@
 					(hide yes)
 				)
 			)
-			(property "Manufacturer Part" "INA241A3IDGKR"
+			(property "Manufacturer Part" "INA241A3IDDFR"
 				(at 0 0 0)
 				(effects
 					(font
@@ -5384,7 +5591,7 @@
 					(hide yes)
 				)
 			)
-			(symbol "INA241A3IDGKR_1_0"
+			(symbol "INA241A3IDDFR_1_0"
 				(rectangle
 					(start -10.16 -6.858)
 					(end 10.16 6.858)
@@ -5565,6 +5772,224 @@
 			)
 			(embedded_fonts no)
 		)
+	)
+	(symbol
+		(lib_id "CBC_copy:SMBJ78CA_C2903953")
+		(at 241.3 229.87 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d5b251f5-b279-5a3a-86c2-0e631fafa8f8")
+		(property "Reference" "D523"
+			(at 233.68 228.6 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SMBJ64CA"
+			(at 233.68 231.14 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "CBC_copy:SMB_L4.3-W3.6-LS5.4-BI"
+			(at 241.3 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 241.3 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):64V Clamping Voltage:103V Peak Pulse Current (Ipp):5.9A Peak Pulse Power Dissipation (Ppp):600W Voltage - Breakdown:78.6V Reverse Leakage Current (Ir):5uA Operating Temperature:-55°C~+150°C@(Tj) Operat"
+			(at 241.3 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part" "SMBJ64CA"
+			(at 241.3 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Brightking"
+			(at 241.3 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part" "C123975"
+			(at 241.3 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 241.3 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part Name" "双向TVS 64V截止 5.9A峰值脉冲"
+			(at 241.3 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMBJ64CA"
+			(at 241.3 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C123975"
+			(at 241.3 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "bc7f125b-d852-52ca-b71b-572faef5be60")
+		)
+		(pin "1"
+			(uuid "9cc21907-8e80-5466-acf9-606d86f5396a")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b7682e86-73f6-5883-8e8e-f89ba1f03234"
+					(reference "D523")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "BATT-"
+		(shape bidirectional)
+		(at 241.3 241.3 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "c0060b16-636e-500c-89ac-46ac577582ac")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 241.3 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 238.76 218.44) (xy 241.3 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "762271f4-3ccf-50ce-a3dc-fade811dd919")
+	)
+	(wire
+		(pts
+			(xy 241.3 218.44) (xy 242.57 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "21a85fae-de7f-5973-b3d6-1e2263f20b11")
+	)
+	(junction
+		(at 241.3 218.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4216b4f9-d8df-59b4-9729-54bb2873c59b")
+	)
+	(wire
+		(pts
+			(xy 241.3 218.44) (xy 241.3 224.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42d400d2-7873-57ed-9329-d5384a5f654f")
+	)
+	(wire
+		(pts
+			(xy 241.3 234.95) (xy 241.3 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d19f6232-c7f2-5731-970b-aa0d262fc6ca")
 	)
 	(symbol
 		(lib_id "Device:R_Shunt")
@@ -8053,7 +8478,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Rev23:INA241A3IDGKR")
+		(lib_id "Rev38:INA241A3IDDFR")
 		(at 173.99 66.04 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8077,7 +8502,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rev23:VSSOP8_DGK"
+		(property "Footprint" "Rev38:SOT-23-8_DDF"
 			(at 173.99 66.04 0)
 			(effects
 				(font
@@ -8095,7 +8520,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "INA241A3IDGKR"
+		(property "MPN" "INA241A3IDDFR"
 			(at 173.99 66.04 0)
 			(effects
 				(font
@@ -8113,7 +8538,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C22433314"
+		(property "LCSC" "C6051860"
 			(at 173.99 66.04 0)
 			(effects
 				(font
@@ -10009,7 +10434,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LBMS_LCSC:IPT015N10N5")
+		(lib_id "Rev41:IPT020N13NM6ATMA1")
 		(at 63.5 199.39 0)
 		(mirror y)
 		(unit 1)
@@ -10026,7 +10451,7 @@
 				)
 			)
 		)
-		(property "Value" "IPT015N10N5"
+		(property "Value" "IPT020N13NM6ATMA1"
 			(at 63.5 212.446 0)
 			(effects
 				(font
@@ -10043,7 +10468,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ipt020n13nm6-datasheet-en.pdf"
 			(at 63.5 199.39 0)
 			(effects
 				(font
@@ -10052,7 +10477,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "IPT015N10N5"
+		(property "MPN" "IPT020N13NM6ATMA1"
 			(at 63.5 199.39 0)
 			(effects
 				(font
@@ -10070,7 +10495,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C108964"
+		(property "LCSC" "C22443521"
 			(at 63.5 199.39 0)
 			(effects
 				(font
@@ -10116,7 +10541,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LBMS_LCSC:IPT015N10N5")
+		(lib_id "Rev41:IPT020N13NM6ATMA1")
 		(at 109.22 199.39 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10132,7 +10557,7 @@
 				)
 			)
 		)
-		(property "Value" "IPT015N10N5"
+		(property "Value" "IPT020N13NM6ATMA1"
 			(at 109.22 186.334 0)
 			(effects
 				(font
@@ -10149,7 +10574,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-ipt020n13nm6-datasheet-en.pdf"
 			(at 109.22 199.39 0)
 			(effects
 				(font
@@ -10158,7 +10583,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "IPT015N10N5"
+		(property "MPN" "IPT020N13NM6ATMA1"
 			(at 109.22 199.39 0)
 			(effects
 				(font
@@ -10176,7 +10601,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C108964"
+		(property "LCSC" "C22443521"
 			(at 109.22 199.39 0)
 			(effects
 				(font
@@ -10865,7 +11290,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0603WAF2003T5E"
+		(property "MPN" "HV03WAF2003T5E"
 			(at 247.65 218.44 0)
 			(effects
 				(font
@@ -10883,7 +11308,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C25811"
+		(property "LCSC" "C2778845"
 			(at 247.65 218.44 0)
 			(effects
 				(font
@@ -10924,7 +11349,7 @@
 				)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "11k"
 			(at 254.751 230.791 90)
 			(effects
 				(font
@@ -10950,7 +11375,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0603WAF1102T5E"
 			(at 259.08 229.87 0)
 			(effects
 				(font
@@ -10968,7 +11393,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25950"
 			(at 259.08 229.87 0)
 			(effects
 				(font
@@ -12000,7 +12425,7 @@
 		)
 		(uuid "52715187-881b-53dd-9336-0b245fed10d4")
 	)
-	(text "Charge switch: back-to-back N-FETs, high side, photovoltaic gate driver (off without ESP32)"
+	(text "Charge switch: back-to-back N-FETs 135 V, high side, photovoltaic gate driver about 8 V (off without ESP32)"
 		(exclude_from_sim no)
 		(at 16.27 163.81 0)
 		(effects
@@ -13820,17 +14245,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f24027d4-9b93-5260-a1b3-4f2c049cf2a5")
-	)
-	(wire
-		(pts
-			(xy 238.76 218.44)
-			(xy 242.57 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e0f0517-72f9-5d80-bee4-0021bf6ff103")
 	)
 	(wire
 		(pts

@@ -1,12 +1,13 @@
 #pragma once
 #include "button_app.h"
+#include <math.h>
 #include <stddef.h>
 /* Bridge from one atomic copy of the Longshot LTC6813 data and a calibrated
  * ADC pair. Capture the LTC copy in the acquisition task, never block the
  * timer task waiting for SPI or an acquisition mutex. Ages include conversion
  * duration. Use the same monotonic clock as esp_timer_get_time(). */
 struct ls_adc_frame {
-    int drop_mv,gate_mv;
+    int drop_mv,gate_mv,port_mv;
     int64_t first_us;
     bool calibrated,permit;
 };
@@ -22,6 +23,8 @@ static inline struct ls_sample ls_board_inputs(
        now-completed_us>max_age_us-acquisition_bound_us) return r;
     for(unsigned i=0;i<9;i++) r.gpio[i]=gpio[i];
     r.vref2=ref;
+    r.amps=NAN;                         /* filled in by the caller */
+    r.scan=(uint32_t)completed_us;
     r.aux_valid=true;
     if(!adc.calibrated || adc.first_us<=0 || adc.first_us>now ||
        now-adc.first_us>5000) return r;
@@ -35,6 +38,7 @@ static inline struct ls_sample ls_board_inputs(
     r.sum_mv=(uint32_t)lroundf(1000*sum);
     r.drop_pin_mv=adc.drop_mv;
     r.gate_pin_mv=adc.gate_mv;
+    r.port_pin_mv=adc.port_mv;
     r.valid=true;
     r.permit=adc.permit;
     return r;

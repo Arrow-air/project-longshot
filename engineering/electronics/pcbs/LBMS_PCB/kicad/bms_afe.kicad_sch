@@ -6,11 +6,340 @@
 	(paper "A3")
 	(title_block
 		(title "LBMS_PCB - LTC6813-1 and cell balancing")
-		(date "2026-12-15")
-		(rev "rev 36")
+		(date "2026-12-27")
+		(rev "rev 49")
 		(company "Arrow Air / Project Longshot")
 	)
 	(lib_symbols
+		(symbol "LBMS_LCSC:0402WGF1000TCE"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "100Ω"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "LCSC:R0402"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://item.szlcsc.com/datasheet/0402WGF1000TCE/25819.html"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Type:Thick Film Resistor Resistance:100Ω Tolerance:±1% Tolerance:±1% Power(Watts):62.5mW Voltage-Supply(Max):50V Temperature Coefficient:±100ppm/°C Temperature Coefficient:±100ppm/°C Operating Temperature:-55°C~+155°C Operating Temperature:-55°C~+155°C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "0402WGF1000TCE"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL(厚声)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C25076"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "厚膜电阻 100Ω ±1%"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0402WGF1000TCE_1_0"
+				(rectangle
+					(start -2.54 1.016)
+					(end 2.54 -1.016)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Rev40:CL10A225KO8NNNC"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "2.2uF"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "LCSC:C0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A225KO8NNN.do"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "2.2uF 16V X5R 10% 0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "CL10A225KO8NNNC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "SAMSUNG"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C23630"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "2.2uF 16V X5R 10%"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "CL10A225KO8NNNC_1_0"
+				(polyline
+					(pts
+						(xy -0.508 0)
+						(xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.508 -2.032)
+						(xy -0.508 2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 2.032)
+						(xy 0.508 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0)
+						(xy 0.508 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Rev35:R_33k"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3863,6 +4192,694 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:0402WGF1000TCE")
+		(at 243.84 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "15ab0a60-7bd8-56d0-9d06-97aefcd324cc")
+		(property "Reference" "R193"
+			(at 243.84 52.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100"
+			(at 249.76 52.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Rev39:R0402_NoSilk"
+			(at 243.84 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 243.84 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF1000TCE"
+			(at 243.84 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 243.84 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25076"
+			(at 243.84 55.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "92e925eb-91d3-599f-a972-1af5a9bc910a")
+		)
+		(pin "2"
+			(uuid "f07a6ab5-c32f-5eff-b7bb-550dddcb50a9")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448"
+					(reference "R193")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:0603WAF1002T5E")
+		(at 210.82 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4a88959a-05c2-561c-9b74-9fdbd98745b8")
+		(property "Reference" "R194"
+			(at 210.82 141.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 210.82 147.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:R0603"
+			(at 210.82 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 210.82 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 210.82 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 210.82 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 210.82 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d84ec0fa-c0d7-58ce-8f68-2db0ebb1d8c8")
+		)
+		(pin "2"
+			(uuid "bb7d70af-e710-5f26-b1da-18d4b0ca33bf")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448"
+					(reference "R194")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:ERA-3AEB103V")
+		(at 269.24 269.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "be46c935-3d77-52ec-bafb-ee17656eeb5c")
+		(property "Reference" "R195"
+			(at 269.24 266.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k 0.1%"
+			(at 269.24 272.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:R0603"
+			(at 269.24 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 269.24 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ERA3AEB103V"
+			(at 269.24 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "PANASONIC"
+			(at 269.24 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C190610"
+			(at 269.24 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "23fb8237-e5a3-5353-ba44-dda0820d79af")
+		)
+		(pin "2"
+			(uuid "f56d26de-0b1c-5b15-b55b-150378dd8913")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448"
+					(reference "R195")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:ERA-3AEB103V")
+		(at 283.21 269.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4fef16b6-22a8-5363-9bf3-1976fa236c9c")
+		(property "Reference" "R196"
+			(at 283.21 266.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k 0.1%"
+			(at 283.21 272.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:R0603"
+			(at 283.21 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 283.21 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "ERA3AEB103V"
+			(at 283.21 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "PANASONIC"
+			(at 283.21 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C190610"
+			(at 283.21 269.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5d0d039d-10d5-52e1-8e18-e21681aa1014")
+		)
+		(pin "2"
+			(uuid "7b6071c8-a949-5399-bd43-71b22dc61212")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448"
+					(reference "R196")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Rev40:CL10A225KO8NNNC")
+		(at 283.21 278.13 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "285e9072-b9dd-5ee6-9878-5bf9543b2969")
+		(property "Reference" "C176"
+			(at 283.21 274.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				
+			)
+		)
+		(property "Value" "2.2uF"
+			(at 283.21 281.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				
+			)
+		)
+		(property "Footprint" "LCSC:C0603"
+			(at 283.21 278.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10A225KO8NNN.do"
+			(at 283.21 278.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CL10A225KO8NNNC"
+			(at 283.21 278.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "SAMSUNG"
+			(at 283.21 278.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23630"
+			(at 283.21 278.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4f9132d0-d4da-5fb9-92bf-4d77a2cb7f3f")
+		)
+		(pin "2"
+			(uuid "594b17b3-e007-5d11-91a9-f17c0b334207")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448"
+					(reference "C176")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "ISNS_REF"  (at 238.76 99.06 0)(effects(font(size 1.1 1.1))(justify left bottom)) (uuid "bcb9126d-72e3-5db0-a9b1-e2b4150fb479"))
+	(label "ISNS_REF"  (at 275.59 261.62 0)(effects(font(size 1.1 1.1))(justify left bottom)) (uuid "57f98bc7-3cd7-5e10-80b1-1a90a49c098c"))
+	(global_label "LTC_CSB" (shape bidirectional) (at 201.93 144.78 180)(effects(font(size 1.1 1.1))(justify right)) (uuid "b46db79d-93af-55f2-9530-9d7f3a884d5f"))
+	(global_label "3V3_SAFE" (shape bidirectional) (at 260.35 261.62 0)(effects(font(size 1.1 1.1))(justify left)) (uuid "3a8ea1a0-1f43-50dd-bde4-35dec5095d56"))
+	(global_label "GND" (shape bidirectional) (at 292.1 261.62 180)(effects(font(size 1.1 1.1))(justify right)) (uuid "c5b192d5-9818-53fa-bb83-9dfb7ca4bb93"))
+	(text "13   Current reference"(exclude_from_sim no)(at 258.7 257 0)(effects(font(size 1.45 1.45)(bold yes)(color 25 66 160 1))(justify left bottom)) (uuid "6ee95683-3957-5d8d-9d0e-ae3a83715b7b"))
+	(rectangle(start 256 253)(end 296 283.1)(stroke(width 0.22)(type dash)(color 109 141 167 1))(fill(type none)) (uuid "84dca7f5-3178-5bbc-862b-6f60d6cce17f"))
+	(symbol
+		(lib_id "power:+3V3")
+		(at 219.71 144.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "552f8219-e1af-59b1-9612-c98f8cbd6104")
+		(property "Reference" "#PWR2194"
+			(at 219.71 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 219.71 141.48 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 219.71 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 219.71 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "df870c54-9293-526f-adfe-572a4d32b691")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b2dee4bc-08a8-5f08-abcd-d2b47ba8b448"
+					(reference "#PWR2194")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 220.98 55.88) (xy 238.76 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85c59430-7ff5-5a9c-abe3-804d41f0c944")
+	)
+	(wire
+		(pts
+			(xy 248.92 55.88) (xy 248.92 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8aa8228-8157-5e31-b1d4-7ea27bbcb6f7")
+	)
+	(wire
+		(pts
+			(xy 248.92 58.42) (xy 220.98 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c3659c7-7cca-58f3-ae8c-e4616d57c0f8")
+	)
+	(wire
+		(pts
+			(xy 220.98 99.06) (xy 238.76 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a8e52fa-a6b3-5877-95bf-33b401f8f5ca")
+	)
+	(wire
+		(pts
+			(xy 205.74 144.78) (xy 201.93 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f71541a2-8fb5-57d7-b7dd-6faa93e7a274")
+	)
+	(wire
+		(pts
+			(xy 215.9 144.78) (xy 219.71 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6eba2467-58ef-5b79-ae94-258a0297859e")
+	)
+	(wire
+		(pts
+			(xy 264.16 269.24) (xy 260.35 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35c1c6ab-163b-54b7-9b6d-b5a5986158d0")
+	)
+	(wire
+		(pts
+			(xy 260.35 269.24) (xy 260.35 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d76fd9c-07bd-5220-8b65-f926f912f5c6")
+	)
+	(wire
+		(pts
+			(xy 274.32 269.24) (xy 275.59 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c048cdc1-508b-539e-bbe3-615e92e4baba")
+	)
+	(wire
+		(pts
+			(xy 276.86 269.24) (xy 278.13 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e314cac-9dd8-5f55-a2dc-6466221a6cf8")
+	)
+	(wire
+		(pts
+			(xy 275.59 269.24) (xy 275.59 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87b33b80-1af3-588c-949e-843d616ffdbe")
+	)
+	(wire
+		(pts
+			(xy 275.59 269.24) (xy 276.86 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59c4a0aa-4eff-536e-9f83-6195c136c5d2")
+	)
+	(wire
+		(pts
+			(xy 288.29 269.24) (xy 292.1 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66727384-70bb-5a2a-b972-3fb793fe2fb2")
+	)
+	(wire
+		(pts
+			(xy 292.1 269.24) (xy 292.1 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5843815-8833-55c6-aae0-2be8449f7eb3")
+	)
+	(wire
+		(pts
+			(xy 276.86 269.24) (xy 276.86 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bfdcdea-0ffc-51c1-a86e-e5563dc5b312")
+	)
+	(wire
+		(pts
+			(xy 276.86 278.13) (xy 278.13 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f0f7a7b-a610-546b-bfa9-e691fc7a59d9")
+	)
+	(wire
+		(pts
+			(xy 288.29 278.13) (xy 292.1 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5df1d854-849e-5b8f-9a0a-1cc12510c0c5")
+	)
+	(wire
+		(pts
+			(xy 292.1 278.13) (xy 292.1 269.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "911f4cc6-587b-5255-a8ac-c91a1553362a")
+	)
+	(junction
+		(at 275.59 269.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dac8b228-9740-5366-94a6-05fe764f9ac6")
+	)
+	(junction
+		(at 276.86 269.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84a61acf-517d-5e71-8cf5-425093ed55d9")
+	)
+	(junction
+		(at 292.1 269.24)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a4f5727c-78af-506e-9da7-1fd492e1892c")
 	)
 	(symbol
 		(lib_id "LBMS_LCSC:0603WAF1000T5E")
@@ -11171,20 +12188,8 @@
 		(uuid "4d250996-cc7d-541d-831f-df958ed86602")
 	)
 	(no_connect
-		(at 220.98 55.88)
-		(uuid "242b665b-440a-592c-a0ab-8626d3a1c4cd")
-	)
-	(no_connect
-		(at 220.98 58.42)
-		(uuid "df1eb14b-9345-5660-a233-4d6980f7821a")
-	)
-	(no_connect
 		(at 220.98 76.2)
 		(uuid "19994f85-2465-5d4f-99eb-0e5bf8827a47")
-	)
-	(no_connect
-		(at 220.98 99.06)
-		(uuid "48ed7909-1312-50d7-abee-0ac3cbf1d02b")
 	)
 	(wire
 		(pts
@@ -14454,6 +15459,6 @@
 	(text "LTC_GPIO8"(exclude_from_sim no)(at 351 239.4 0)(effects(font(size 1.28 1.28)(bold no))(justify left bottom)) (uuid "e5765ee5-865f-5d36-96e0-639ec4820330"))
 	(text "Pack current"(exclude_from_sim no)(at 373 239.4 0)(effects(font(size 1.28 1.28)(bold no))(justify left bottom)) (uuid "87cc6637-7641-53b4-a4e1-7f16e63204a5"))
 	(text "GPIO9"(exclude_from_sim no)(at 333 243.8 0)(effects(font(size 1.3 1.3)(bold yes))(justify left bottom)) (uuid "e464cff5-03b7-5ff6-a8a7-f58a3511b2a4"))
-	(text "NC"(exclude_from_sim no)(at 351 243.8 0)(effects(font(size 1.28 1.28)(bold no))(justify left bottom)) (uuid "5296314f-8fd3-523e-be2a-17e974754557"))
-	(text "Spare"(exclude_from_sim no)(at 373 243.8 0)(effects(font(size 1.28 1.28)(bold no))(justify left bottom)) (uuid "50b2ba9f-a085-55b8-b904-9a66b013464b"))
+	(text "ISNS_REF"(exclude_from_sim no)(at 351 243.8 0)(effects(font(size 1.28 1.28)(bold no))(justify left bottom)) (uuid "5296314f-8fd3-523e-be2a-17e974754557"))
+	(text "3V3_SAFE / 2"(exclude_from_sim no)(at 373 243.8 0)(effects(font(size 1.28 1.28)(bold no))(justify left bottom)) (uuid "50b2ba9f-a085-55b8-b904-9a66b013464b"))
 )

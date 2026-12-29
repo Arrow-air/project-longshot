@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "LBMS_PCB - one cell: passive balancing + input filter")
-		(date "2026-12-15")
-		(rev "rev 36")
+		(date "2026-12-27")
+		(rev "rev 49")
 		(company "Arrow Air / Project Longshot")
 	)
 	(lib_symbols
@@ -1590,7 +1590,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C148271"
+		(property "LCSC" "C2939946"
 			(at 143.51 72.39 0)
 			(effects
 				(font
@@ -1987,7 +1987,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "19-217/GHC-YR1S2/3T"
+		(property "MPN" "19-217/GHC-YR1S2/6T"
 			(at 120.65 96.52 0)
 			(effects
 				(font
@@ -2005,7 +2005,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C72043"
+		(property "LCSC" "C2986059"
 			(at 120.65 96.52 0)
 			(effects
 				(font

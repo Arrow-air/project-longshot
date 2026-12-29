@@ -38,5 +38,5 @@ for t in b.GetTracks():
  if n=='G501' or 'Q50' in n or 'Q510' in n or 'GATE' in n or 'R510' in n:
   gates.append([n,'via' if via else b.GetLayerName(t.GetLayer()),*xy(t.GetStart()),*xy(t.GetEnd()),0 if via else t.GetLength()/1e6])
 out=dict(sha256=hashlib.sha256(pcb.read_bytes()).hexdigest(),layers=layers,nets=nets,gates=gates)
-(here/'rev36'/'geometry.json').write_text(json.dumps(out,separators=(',',':')))
+(here/'rev49'/'geometry.json').write_text(json.dumps(out,separators=(',',':')))
 for n,m in nets.items():print(n,len(m['pads']),len(m['vias']),[len(x) for x in m['fill']])

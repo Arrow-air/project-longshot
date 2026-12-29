@@ -6,8 +6,8 @@
 	(paper "A4" portrait)
 	(title_block
 		(title "LBMS_PCB - front panel connector, SD card log")
-		(date "2026-12-15")
-		(rev "rev 36")
+		(date "2026-12-27")
+		(rev "rev 49")
 		(company "Arrow Air / Project Longshot")
 	)
 	(lib_symbols
@@ -1753,6 +1753,447 @@
 		)
 	)
 	(symbol
+		(lib_id "LBMS_LCSC:0603WAF1002T5E")
+		(at 90.17 160.02 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a1d64685-6297-5576-b6f4-f5c34f59f914")
+		(property "Reference" "R721"
+			(at 92.47 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 94.27 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:R0603"
+			(at 90.17 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 90.17 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 90.17 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 90.17 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 90.17 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c5ee9d2d-7190-5dd3-8e43-7a4a38cf7839")
+		)
+		(pin "2"
+			(uuid "e9074e25-a9cf-506a-8886-acfdeb16e678")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b72a2437-21cf-51b8-b6f9-16334c10788a"
+					(reference "R721")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 90.17 151.13) (xy 90.17 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65c40668-64a7-5040-a634-fe16264bf67b")
+	)
+	(wire
+		(pts
+			(xy 90.17 165.1) (xy 90.17 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab906c00-eb03-5a25-9209-a9d34eb1d0a9")
+	)
+	(junction
+		(at 90.17 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2bac025-c697-5db4-ae70-42e277ac6213")
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:0603WAF1002T5E")
+		(at 96.52 160.02 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d3dd03c1-3458-5f5c-974b-6e819df0580d")
+		(property "Reference" "R722"
+			(at 98.82 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 100.62 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:R0603"
+			(at 96.52 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 96.52 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 96.52 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 96.52 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 96.52 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1377b334-ca0b-5de3-8e3c-0a4cb7158012")
+		)
+		(pin "2"
+			(uuid "8c967ab7-afa1-5f75-b493-44c375bc76ff")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b72a2437-21cf-51b8-b6f9-16334c10788a"
+					(reference "R722")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 96.52 151.13) (xy 96.52 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b449dd0a-9913-5b21-9ee3-489c8213fee7")
+	)
+	(wire
+		(pts
+			(xy 96.52 165.1) (xy 96.52 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5787befb-b2d9-5306-839b-4e4ff358fc81")
+	)
+	(junction
+		(at 96.52 176.53)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5563f690-37aa-5830-9cfc-af9061394251")
+	)
+	(symbol
+		(lib_id "LBMS_LCSC:0603WAF1002T5E")
+		(at 102.87 160.02 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f73011a0-d863-58fa-8494-deffca21b528")
+		(property "Reference" "R723"
+			(at 105.17 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 106.97 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LCSC:R0603"
+			(at 102.87 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 102.87 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF1002T5E"
+			(at 102.87 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 102.87 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25804"
+			(at 102.87 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "762ec466-e3c0-55e2-a93f-2336a1f4e803")
+		)
+		(pin "2"
+			(uuid "cb58bb28-79fa-56e5-8abf-f99d20e74c78")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/b72a2437-21cf-51b8-b6f9-16334c10788a"
+					(reference "R723")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 102.87 151.13) (xy 102.87 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "461ea631-096b-5c92-bd5c-3fa33213927a")
+	)
+	(wire
+		(pts
+			(xy 102.87 165.1) (xy 102.87 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cfe27be-962f-55cc-b968-61c43249cade")
+	)
+	(junction
+		(at 102.87 186.69)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "41a7eda0-5250-5926-be29-9ce70a9a0f0e")
+	)
+	(wire
+		(pts
+			(xy 83.82 173.99) (xy 90.17 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "475b827f-533e-55dc-be74-b09491a7a191")
+	)
+	(wire
+		(pts
+			(xy 90.17 173.99) (xy 106.68 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc1493bd-d199-5412-a582-53567a1bf708")
+	)
+	(wire
+		(pts
+			(xy 83.82 176.53) (xy 96.52 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "197f84f9-eeb4-564f-a22a-190a766e2d75")
+	)
+	(wire
+		(pts
+			(xy 96.52 176.53) (xy 106.68 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f007f11a-c32d-5885-accf-dfcb21602cef")
+	)
+	(wire
+		(pts
+			(xy 83.82 186.69) (xy 102.87 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29eb3dcb-1b9c-5dd6-9668-0d415de01c31")
+	)
+	(wire
+		(pts
+			(xy 102.87 186.69) (xy 106.68 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afc27009-f6f8-5b1e-834d-7797c92c8241")
+	)
+	(wire
+		(pts
+			(xy 87.63 151.13) (xy 90.17 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc9b8950-fa6d-5e15-aab7-aab75310611c")
+	)
+	(wire
+		(pts
+			(xy 90.17 151.13) (xy 96.52 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dd7651e-0438-52ec-9e47-4c80cc7c793b")
+	)
+	(wire
+		(pts
+			(xy 96.52 151.13) (xy 102.87 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eed108a6-7e9d-59f2-a866-6e4e795591b5")
+	)
+	(junction
+		(at 87.63 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "67ba5d1f-4acf-5dc4-ae93-3fc49383548b")
+	)
+	(junction
+		(at 90.17 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c6ca2fb5-1a0a-584f-ac5d-6320e02988c7")
+	)
+	(junction
+		(at 96.52 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2d8ce6e-a639-564e-a561-fdd18a1c2b9e")
+	)
+	(symbol
 		(lib_id "LBMS_LCSC:SM10B-GHS-TB")
 		(at 149.86 59.69 0)
 		(unit 1)
@@ -3382,7 +3823,7 @@
 		)
 		(uuid "a04fd874-88ad-57d4-a0cc-db61d66a31e0")
 	)
-	(text "The firmware keeps a ring log (at least the last operating hour of pack voltage, cell voltages, current, state)."
+	(text "The firmware writes one CSV file per power cycle: cells, current, temperatures, alarm, state. 5 rows per second under load."
 		(exclude_from_sim no)
 		(at 20 240 0)
 		(effects
@@ -3522,7 +3963,7 @@
 		(at 134.62 181.61)
 		(uuid "6a42344d-e038-53a6-bcda-9d0d9c59dbeb")
 	)
-	(text "CS has its pull-up in the card (DAT3). DAT1/DAT2 pulled up: unused in SPI mode."
+	(text "R721 to R723 hold CS, MOSI and MISO while the bus is not driven. DAT1/DAT2 pulled up: unused in SPI mode."
 		(exclude_from_sim no)
 		(at 20 236 0)
 		(effects
@@ -3653,28 +4094,6 @@
 			(type default)
 		)
 		(uuid "8c7ce011-0a7c-5e60-a053-285856fae5d9")
-	)
-	(wire
-		(pts
-			(xy 83.82 173.99)
-			(xy 106.68 173.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "884cace7-06bd-5d85-8118-eae7e590ec6e")
-	)
-	(wire
-		(pts
-			(xy 83.82 176.53)
-			(xy 106.68 176.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "730777dc-ae8a-5211-842f-5d9be8f3e380")
 	)
 	(wire
 		(pts
@@ -4033,17 +4452,6 @@
 			(type default)
 		)
 		(uuid "82df5832-05cb-5b7a-b368-a0ff8ca2db69")
-	)
-	(wire
-		(pts
-			(xy 83.82 186.69)
-			(xy 106.68 186.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fe98ba8-e587-5dde-a050-080665b1e917")
 	)
 	(wire
 		(pts

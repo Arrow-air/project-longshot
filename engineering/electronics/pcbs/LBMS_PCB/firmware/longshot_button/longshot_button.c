@@ -17,6 +17,7 @@ static void clear_requests(void)
 }
 static bool apply(struct ls_output o)
 {
+    if(!LS_POWER) o=(struct ls_output){0};      /* monitor build */
     struct pc_output d=o.drive;
     if(o.reset45 && (d.set6 || d.pre7 || d.gate18)) return false;
     if(!o.reset45 && gpio_set_level(GPIO_NUM_45,0)!=ESP_OK) return false;
@@ -44,12 +45,13 @@ static void tick(void *unused)
     }
     if(report) report(&o,app.seq.stage,app.key.state,app.stopping);
 }
-esp_err_t longshot_button_start(ls_snapshot read_inputs,ls_publish publish)
+esp_err_t longshot_button_start(ls_snapshot read_inputs,ls_publish publish,bool locked)
 {
     if(!read_inputs || timer) return ESP_FAIL;
     if(!apply((struct ls_output){0})){ clear_requests();return ESP_FAIL; }
     sample_now=read_inputs;
     report=publish;
+    if(locked && gpio_get_level(GPIO_NUM_3)==0) app.seq.stage=LOCKED;
     const esp_timer_create_args_t args={.callback=tick,.name="ls_button",
                                          .skip_unhandled_events=true};
     esp_err_t err=esp_timer_create(&args,&timer);

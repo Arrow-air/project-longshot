@@ -36,4 +36,7 @@
 		(descr "Rev 23 surge protection")
 	)
 	(lib (name "Rev35")(type "KiCad")(uri "${KIPRJMOD}/libs/Rev35.pretty")(options "")(descr "MOSFET temperature sensing"))
+	(lib (name "Rev38")(type "KiCad")(uri "${KIPRJMOD}/libs/Rev38.pretty")(options "")(descr "Rev 38 precharge resistors and current sense amplifier"))
+	(lib (name "Rev39")(type "KiCad")(uri "${KIPRJMOD}/libs/Rev39.pretty")(options "")(descr "Rev 39 gate clamps and cell connectors"))
+	(lib (name "Rev40")(type "KiCad")(uri "${KIPRJMOD}/libs/Rev40.pretty")(options "")(descr "Rev 40 sense link resistor and small parts"))
 )

@@ -1,0 +1,292 @@
+Rev 46 image in QEMU, 29 December 2026. Display, LED and card lines are left out, and two start-up messages (mmap, load_partitions): the emulated 32 MB PSRAM fills the address window, the board has 8 MB. The time line is in ls_sim/ls_sim.c. The emulator build has the log console on, the delivered images do not. A task_wdt line at 0.12 s comes from the idle hook of ESP-IDF while the application takes the idle tasks out of the watchdog.
+
+The emulator loses ticks now and then. A start with a gap of more than 10 ms between two samples is dropped before SET and tried again, which is what short GATE_PWR pulses without SET are.
+
+Run 1, 72 s: start by key with a 15 W load, key OFF refused at 40 A, generator on the auxiliary port, key OFF
+refused again with 1 A pack current because the port opens for the check, landing alarm, OFF by key at 0.3 A.
+At 40 s a charger is plugged into the switched-off aircraft: precharge, main switch, then the port (CHG_EN). Key
+OFF stops charging. At 62 s a 48 V source at the 53 V pack: precharge, the source does not fit, no SET, port open.
+
+I (152) longshot: firmware Rev 46 starts, reset reason 1, wake-up cause 0
+E (153) task_wdt: esp_task_wdt_reset(707): task not found
+I (156) longshot: watchdog watches ls_button, 5000 ms
+[  0.322] PERIPH_EN 1
+[  0.358] CAN_PWR 1
+I (206) longshot: button service running
+I (256) longshot: watchdog watches ls_fast
+I (256) longshot: watchdog watches ls_super
+[  0.614] CAN 0x0B5: level 0 bits 0x0000 vmin 3800 mV temp 25 main 0 aux 0
+[ 10.702] GATE_PWR 1
+[ 10.863] PRECHARGE 1
+[ 11.037] SET at 2.86 V across the switch
+[ 11.038] SET 1
+[ 11.039] SET 0
+[ 11.041] PRECHARGE 0
+[ 11.041] GATE_PWR 0
+[ 11.056] CAN 0x0B5: level 0 bits 0x0000 vmin 3800 mV temp 25 main 1 aux 0
+W (16751) longshot: OFF refused, pack current 40.0 A
+[ 18.004] charger plugged, 58 V, output at 53.4 V
+[ 18.349] CHG_EN 1
+[ 18.499] CAN 0x0B5: level 0 bits 0x0000 vmin 3800 mV temp 25 main 1 aux 1
+[ 21.295] CAN 0x0B5: level 2 bits 0x0002 vmin 3020 mV temp 25 main 1 aux 1
+[ 23.193] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 1
+[ 26.740] CHG_EN 0
+[ 26.889] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 0
+W (26896) longshot: OFF refused, pack current 40.0 A
+[ 27.139] CHG_EN 1
+[ 27.139] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 1
+[ 29.003] charger unplugged
+[ 34.731] CHG_EN 0
+[ 34.881] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 0
+[ 34.981] LATCH_OFF 1
+[ 35.001] LATCH_OFF 0
+[ 35.130] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 0 aux 0
+[ 40.002] charger plugged, 58 V, output at 6.7 V
+[ 40.378] GATE_PWR 1
+[ 40.466] GATE_PWR 0
+[ 41.376] GATE_PWR 1
+[ 41.536] PRECHARGE 1
+[ 41.708] SET at 2.90 V across the switch
+[ 41.709] SET 1
+[ 41.712] SET 0
+[ 41.714] PRECHARGE 0
+[ 41.714] GATE_PWR 0
+[ 41.775] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 0
+[ 42.126] CHG_EN 1
+[ 42.175] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 1
+[ 50.716] CHG_EN 0
+[ 50.716] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 0
+[ 51.016] LATCH_OFF 1
+[ 51.038] LATCH_OFF 0
+[ 51.116] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 0 aux 0
+[ 60.000] charger unplugged
+[ 62.001] charger plugged, 48 V, output at 1.9 V
+[ 62.307] GATE_PWR 1
+[ 62.347] GATE_PWR 0
+[ 62.349] GATE_PWR 1
+[ 62.509] PRECHARGE 1
+[ 62.839] PRECHARGE 0
+[ 62.840] GATE_PWR 0
+[ 72.002] charger unplugged
+
+Run 2, built with LS_SIM_HANG, from the first refusal on: the supervisor stands still at 19 s with the generator
+running. The watchdog restarts the chip 4.9 s later. The main switch stays on and the generator is taken back.
+Reset reason 6 is the task watchdog. This QEMU does not raise the interrupt of the hardware timer watchdog, so the
+run uses the software timer of ESP-IDF for it (ESP_TASK_WDT_USE_ESP_TIMER). With the hardware timer, as delivered,
+the emulated chip does not restart. The hardware timer is a bench test.
+
+W (16872) longshot: OFF refused, pack current 40.0 A
+[ 18.002] charger plugged, 58 V, output at 53.4 V
+[ 18.394] CHG_EN 1
+[ 18.494] CAN 0x0B5: level 0 bits 0x0000 vmin 3800 mV temp 25 main 1 aux 1
+[ 19.043] supervisor stands still
+E (23928) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:
+E (23928) task_wdt:  - ls_super (CPU 0)
+E (23928) task_wdt: Tasks currently running:
+E (23928) task_wdt: CPU 0: IDLE0
+E (23928) task_wdt: CPU 1: IDLE1
+E (23928) task_wdt: Aborting.
+E (23928) task_wdt: Print CPU 0 (current core) backtrace
+Rebooting...
+I (12630) longshot: firmware Rev 46 starts, reset reason 6, wake-up cause 0
+I (12631) longshot: watchdog watches ls_button, 5000 ms
+[ 24.847] PERIPH_EN 1
+[ 24.879] CAN_PWR 1
+[ 24.885] charger plugged, 58 V, output at 52.6 V
+I (12674) longshot: button service running
+I (12724) longshot: watchdog watches ls_fast
+I (12724) longshot: watchdog watches ls_super
+[ 25.081] CAN 0x0B5: level 0 bits 0x0000 vmin 3020 mV temp 25 main 1 aux 0
+[ 25.233] CHG_EN 1
+[ 25.281] CAN 0x0B5: level 0 bits 0x0000 vmin 3020 mV temp 25 main 1 aux 1
+[ 25.979] CAN 0x0B5: level 2 bits 0x0002 vmin 3020 mV temp 25 main 1 aux 1
+[ 28.078] CAN 0x0B5: level 2 bits 0x0003 vmin 3020 mV temp 25 main 1 aux 1
+[ 28.477] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 1
+[ 29.004] charger unplugged
+[ 34.720] CHG_EN 0
+[ 34.770] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 0
+[ 34.922] LATCH_OFF 1
+[ 34.942] LATCH_OFF 0
+[ 35.021] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 0 aux 0
+
+Run 3, built with LS_SIM_SHORT: starts by key and by a source into a shorted output. Precharge ends after 20 ms, the
+latch is never set, the port never closes.
+
+I (117) longshot: firmware Rev 46 starts, reset reason 1, wake-up cause 0
+I (118) longshot: watchdog watches ls_button, 5000 ms
+[  0.244] PERIPH_EN 1
+[  0.278] CAN_PWR 1
+I (167) longshot: button service running
+I (217) longshot: watchdog watches ls_fast
+I (217) longshot: watchdog watches ls_super
+[  0.533] CAN 0x0B5: level 0 bits 0x0000 vmin 3800 mV temp 25 main 0 aux 0
+[ 10.701] GATE_PWR 1
+[ 10.861] PRECHARGE 1
+[ 10.881] PRECHARGE 0
+[ 10.881] GATE_PWR 0
+[ 18.001] charger plugged, 58 V, output at 0.0 V
+[ 18.325] GATE_PWR 1
+[ 18.485] PRECHARGE 1
+[ 18.505] PRECHARGE 0
+[ 18.506] GATE_PWR 0
+[ 21.119] CAN 0x0B5: level 2 bits 0x0002 vmin 3020 mV temp 25 main 0 aux 0
+[ 23.067] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 0 aux 0
+[ 29.003] charger unplugged
+[ 34.701] GATE_PWR 1
+[ 34.733] GATE_PWR 0
+[ 40.001] charger plugged, 58 V, output at 0.0 V
+[ 40.305] GATE_PWR 1
+[ 40.465] PRECHARGE 1
+[ 40.476] PRECHARGE 0
+[ 40.477] GATE_PWR 0
+[ 41.353] GATE_PWR 1
+[ 41.467] GATE_PWR 0
+[ 42.353] GATE_PWR 1
+[ 42.490] GATE_PWR 0
+[ 43.352] GATE_PWR 1
+[ 43.512] PRECHARGE 1
+[ 43.532] PRECHARGE 0
+[ 43.533] GATE_PWR 0
+[ 60.001] charger unplugged
+[ 62.001] charger plugged, 48 V, output at 0.0 V
+[ 62.386] GATE_PWR 1
+[ 62.466] GATE_PWR 0
+[ 63.384] GATE_PWR 1
+[ 63.489] GATE_PWR 0
+[ 64.383] GATE_PWR 1
+[ 64.545] PRECHARGE 1
+[ 64.552] PRECHARGE 0
+[ 64.553] GATE_PWR 0
+[ 65.383] GATE_PWR 1
+[ 65.403] GATE_PWR 0
+[ 65.407] GATE_PWR 1
+[ 65.567] PRECHARGE 1
+[ 65.587] PRECHARGE 0
+[ 65.587] GATE_PWR 0
+
+Run 4, built with LS_SIM_RESTART, from the charger at 40 s on: key OFF while charging, then the controller restarts
+with the charger still attached. The aircraft stays off. It starts after the charger was unplugged for 4 s and
+plugged in again.
+
+[ 40.001] charger plugged, 58 V, output at 6.6 V
+[ 40.302] GATE_PWR 1
+[ 40.462] PRECHARGE 1
+[ 40.626] PRECHARGE 0
+[ 40.626] GATE_PWR 0
+[ 44.301] GATE_PWR 1
+[ 44.335] GATE_PWR 0
+[ 44.339] GATE_PWR 1
+[ 44.499] PRECHARGE 1
+[ 44.667] SET at 2.93 V across the switch
+[ 44.667] SET 1
+[ 44.669] SET 0
+[ 44.671] PRECHARGE 0
+[ 44.671] GATE_PWR 0
+[ 44.697] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 0
+[ 45.046] CHG_EN 1
+[ 45.096] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 1
+[ 50.740] CHG_EN 0
+[ 50.890] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 0
+[ 50.941] LATCH_OFF 1
+[ 50.963] LATCH_OFF 0
+[ 51.140] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 0 aux 0
+[ 56.035] controller restarts, main 0
+I (10759) longshot: firmware Rev 46 starts, reset reason 3, wake-up cause 0
+I (10760) longshot: watchdog watches ls_button, 5000 ms
+[ 56.918] PERIPH_EN 1
+[ 56.951] CAN_PWR 1
+[ 56.956] charger plugged, 58 V, output at 0.0 V
+I (10804) longshot: button service running
+I (10854) longshot: watchdog watches ls_fast
+I (10855) longshot: watchdog watches ls_super
+[ 57.153] CAN 0x0B5: level 0 bits 0x0000 vmin 3020 mV temp 25 main 0 aux 0
+[ 58.202] CAN 0x0B5: level 2 bits 0x0002 vmin 3020 mV temp 25 main 0 aux 0
+[ 60.150] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 0 aux 0
+[ 66.956] charger unplugged
+[ 70.957] charger plugged, 58 V, output at 0.0 V
+[ 72.342] GATE_PWR 1
+[ 72.502] PRECHARGE 1
+[ 72.676] SET at 2.94 V across the switch
+[ 72.676] SET 1
+[ 72.678] SET 0
+[ 72.680] PRECHARGE 0
+[ 72.680] GATE_PWR 0
+[ 72.691] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 0
+[ 73.090] CHG_EN 1
+[ 73.092] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 1
+
+Run 5, built with LS_SIM_GATE: the gate driver is dead. The latch goes on, the main switch stays open and the output
+falls. The warning SWITCH FAULT (bit 14, 0x4000) comes half a second after SET. The port never closes, with a source
+attached at 18 s, 40 s and 62 s.
+
+I (146) longshot: firmware Rev 46 starts, reset reason 1, wake-up cause 0
+I (148) longshot: watchdog watches ls_button, 5000 ms
+[  0.300] PERIPH_EN 1
+[  0.333] CAN_PWR 1
+I (196) longshot: button service running
+I (246) longshot: watchdog watches ls_fast
+I (247) longshot: watchdog watches ls_super
+[  0.587] CAN 0x0B5: level 0 bits 0x0000 vmin 3800 mV temp 25 main 0 aux 0
+[ 10.701] GATE_PWR 1
+[ 10.861] PRECHARGE 1
+[ 11.039] SET at 2.86 V across the switch
+[ 11.040] SET 1
+[ 11.043] SET 0
+[ 11.045] PRECHARGE 0
+[ 11.045] GATE_PWR 0
+[ 11.080] CAN 0x0B5: level 0 bits 0x0000 vmin 3800 mV temp 25 main 1 aux 0
+[ 11.731] CAN 0x0B5: level 1 bits 0x4000 vmin 3800 mV temp 25 main 1 aux 0
+[ 16.877] LATCH_OFF 1
+[ 16.897] LATCH_OFF 0
+[ 17.025] CAN 0x0B5: level 0 bits 0x0000 vmin 3800 mV temp 25 main 0 aux 0
+[ 18.001] charger plugged, 58 V, output at 4.4 V
+[ 18.374] GATE_PWR 1
+[ 18.461] GATE_PWR 0
+[ 19.375] GATE_PWR 1
+[ 19.537] PRECHARGE 1
+[ 19.684] PRECHARGE 0
+[ 19.685] GATE_PWR 0
+[ 21.222] CAN 0x0B5: level 2 bits 0x0002 vmin 3020 mV temp 25 main 0 aux 0
+[ 23.170] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 0 aux 0
+[ 23.421] GATE_PWR 1
+[ 23.484] GATE_PWR 0
+[ 24.420] GATE_PWR 1
+[ 24.495] GATE_PWR 0
+[ 25.420] GATE_PWR 1
+[ 25.554] GATE_PWR 0
+[ 26.418] GATE_PWR 1
+[ 26.578] PRECHARGE 1
+[ 26.632] PRECHARGE 0
+[ 26.632] GATE_PWR 0
+[ 29.001] charger unplugged
+[ 34.701] GATE_PWR 1
+[ 34.861] PRECHARGE 1
+[ 35.006] PRECHARGE 0
+[ 35.006] GATE_PWR 0
+[ 40.003] charger plugged, 58 V, output at 6.6 V
+[ 40.310] GATE_PWR 1
+[ 40.482] GATE_PWR 0
+[ 41.357] GATE_PWR 1
+[ 41.519] PRECHARGE 1
+[ 41.691] SET at 2.90 V across the switch
+[ 41.692] SET 1
+[ 41.694] SET 0
+[ 41.695] PRECHARGE 0
+[ 41.695] GATE_PWR 0
+[ 41.856] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 1 aux 0
+[ 42.255] CAN 0x0B5: level 2 bits 0x4103 vmin 3020 mV temp 25 main 1 aux 0
+[ 50.947] LATCH_OFF 1
+[ 50.968] LATCH_OFF 0
+[ 50.996] CAN 0x0B5: level 2 bits 0x0103 vmin 3020 mV temp 25 main 0 aux 0
+[ 60.001] charger unplugged
+[ 62.001] charger plugged, 48 V, output at 0.3 V
+[ 62.342] GATE_PWR 1
+[ 62.342] GATE_PWR 0
+[ 62.344] GATE_PWR 1
+[ 62.504] PRECHARGE 1
+[ 62.609] PRECHARGE 0
+[ 62.609] GATE_PWR 0
+[ 66.234] GATE_PWR 1
+[ 66.394] PRECHARGE 1
+[ 66.414] PRECHARGE 0
+[ 66.414] GATE_PWR 0
