@@ -6,8 +6,8 @@
 	(paper "A2")
 	(title_block
 		(title "LBMS_PCB - main switch, precharge, latch")
-		(date "2026-12-15")
-		(rev "rev 36")
+		(date "2026-12-27")
+		(rev "rev 49")
 		(company "Arrow Air / Project Longshot")
 	)
 	(lib_symbols
@@ -1390,7 +1390,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CBC_copy:AC05000003309JAC00"
+		(symbol "Rev38:SMW33R9JT"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1404,7 +1404,7 @@
 					)
 				)
 			)
-			(property "Value" "33Ω"
+			(property "Value" "3.9Ω"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1415,7 +1415,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA_Lib:RES-TH_BD7.5-L20.0-P24.00-D1.0"
+			(property "Footprint" "Rev38:SMW3_L10.5-W5.5_TE"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1426,7 +1426,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20231211/6BA8F4BDCED1D6D030CF742C3A1CAA3B.pdf"
+			(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773242&DocType=DS&DocLang=English"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1437,7 +1437,7 @@
 					)
 				)
 			)
-			(property "Description" "Type:Wirewound Resistors Resistance: Tolerance:±5% Tolerance:±5% Power(Watts):5W Temperature Coefficient:-80ppm/°C~-10ppm/°C Temperature Coefficient:-80ppm/°C~-10ppm/°C Operating Temperature Range:-40°C~+275°C Operating Temperature Range:-40°C~+275°C"
+			(property "Description" "TE SMW3 moulded wirewound, 3.9 Ω 5 %, 3 W, 10.5 x 5.5 x 5.0 mm, UL94 V-0. Two in series for the precharge path"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1448,7 +1448,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "AC05000003309JAC00"
+			(property "Manufacturer Part" "SMW33R9JT"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1459,7 +1459,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "VISHAY(威世)"
+			(property "Manufacturer" "TE Connectivity"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1470,7 +1470,7 @@
 					)
 				)
 			)
-			(property "Supplier Part" "C511506"
+			(property "Supplier Part" "C2092914"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1492,7 +1492,7 @@
 					)
 				)
 			)
-			(property "LCSC Part Name" "绕线电阻 33Ω ±5% 5W"
+			(property "LCSC Part Name" "Wirewound 3.9 Ω ±5% 3W SMD"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1503,7 +1503,7 @@
 					)
 				)
 			)
-			(symbol "AC05000003309JAC00_1_0"
+			(symbol "SMW33R9JT_1_0"
 				(polyline
 					(pts
 						(xy -5.08 0)
@@ -3240,7 +3240,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "CBC_copy:SMBJ13CA_C19077568"
+		(symbol "Rev39:SMF13CA"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -3254,7 +3254,7 @@
 					)
 				)
 			)
-			(property "Value" ""
+			(property "Value" "SMF13CA"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3264,18 +3264,7 @@
 					)
 				)
 			)
-			(property "Footprint" "EasyEDA_Lib:SMB_L4.6-W3.6-LS5.4-BI"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ13CA/20275653.html"
+			(property "Footprint" "Rev39:SOD-123FL_L2.7-W1.8-LS3.75_BI"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3286,7 +3275,7 @@
 					)
 				)
 			)
-			(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):13V Clamping Voltage:21.5V Peak Pulse Current (Ipp):27.91A@10/1000us Peak Pulse Power Dissipation (Ppp):600W@10/1000us Voltage - Breakdown:15.9V Reverse Leakage Current (Ir):5uA Operating Temperature"
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C19077508.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3297,7 +3286,7 @@
 					)
 				)
 			)
-			(property "Manufacturer Part" "SMBJ13CA"
+			(property "Description" "Bidirectional TVS, 13 V stand-off, breakdown 14.4 to 15.9 V, 21.5 V at 9.3 A, 200 W at 10/1000 us, SOD-123FL. Gate clamp"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3308,7 +3297,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "R+O(宏嘉诚)"
+			(property "Manufacturer Part" "SMF13CA"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3319,7 +3308,18 @@
 					)
 				)
 			)
-			(property "Supplier Part" "C19077568"
+			(property "Manufacturer" "hongjiacheng (R+O)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier Part" "C19077508"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3341,7 +3341,7 @@
 					)
 				)
 			)
-			(property "LCSC Part Name" "双向TVS 13V截止 峰值浪涌电流：27.91A@10/1000us"
+			(property "LCSC Part Name" "SMF13CA bidirectional TVS SOD-123FL"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3352,7 +3352,7 @@
 					)
 				)
 			)
-			(symbol "SMBJ13CA_C19077568_1_0"
+			(symbol "SMF13CA_1_0"
 				(polyline
 					(pts
 						(xy -2.54 1.27)
@@ -7221,7 +7221,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "PRECHARGE_SENSE measures V(BATT-) relative to PACK-. HV_BUS_SENSE measures VBAT_GATE. Both dividers use 320k + 10k (1/33).\nRequire plausible initial voltage and decay. Provisional target is at most 3% of pack voltage, stable for 10 ms.\nFirmware aborts at 420 ms. Independent hardware window is 524 ms nominal. Verify residual inrush before use."
+	(text "PRECHARGE_SENSE measures V(BATT-) relative to PACK-. HV_BUS_SENSE measures VBAT_GATE. Both dividers use 320k + 10k (1/33).\nRequire plausible initial voltage and decay. The switch closes at 4 V or less, once the drop has settled (15 W load: 2.9 V at 42 V).\nFirmware aborts at 250 ms without progress and at 420 ms in any case. Independent hardware window is 524 ms nominal. Verify residual inrush before use."
 		(exclude_from_sim no)
 		(at 32.0 325.0 0)
 		(effects
@@ -7640,7 +7640,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CBC_copy:SMBJ13CA_C19077568")
+		(lib_id "Rev39:SMF13CA")
 		(at 57.15 281.94 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -7659,7 +7659,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ13CA"
+		(property "Value" "SMF13CA"
 			(at 57.15 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7670,7 +7670,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "CBC_copy:SMB_L4.6-W3.6-LS5.4-BI"
+		(property "Footprint" "Rev39:SOD-123FL_L2.7-W1.8-LS3.75_BI"
 			(at 57.15 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -7681,7 +7681,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ13CA/20275653.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19077508.pdf"
 			(at 57.15 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -7692,7 +7692,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):13V Clamping Voltage:21.5V Peak Pulse Current (Ipp):27.91A@10/1000us Peak Pulse Power Dissipation (Ppp):600W@10/1000us Voltage - Breakdown:15.9V Reverse Leakage Current (Ir):5uA Operating Temperature"
+		(property "Description" "Bidirectional TVS, 13 V stand-off, breakdown 14.4 to 15.9 V, 21.5 V at 9.3 A, 200 W at 10/1000 us, SOD-123FL. Gate clamp"
 			(at 57.15 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -7703,7 +7703,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SMBJ13CA"
+		(property "Manufacturer Part" "SMF13CA"
 			(at 57.15 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -7714,7 +7714,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O(宏嘉诚)"
+		(property "Manufacturer" "hongjiacheng (R+O)"
 			(at 57.15 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -7725,7 +7725,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C19077568"
+		(property "Supplier Part" "C19077508"
 			(at 57.15 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -7747,7 +7747,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "双向TVS 13V截止 峰值浪涌电流：27.91A@10/1000us"
+		(property "LCSC Part Name" "SMF13CA bidirectional TVS SOD-123FL"
 			(at 57.15 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -7758,7 +7758,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMBJ13CA"
+		(property "MPN" "SMF13CA"
 			(at 57.15 281.94 0)
 			(effects
 				(font
@@ -7767,7 +7767,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C19077568"
+		(property "LCSC" "C19077508"
 			(at 57.15 281.94 0)
 			(effects
 				(font
@@ -8019,7 +8019,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CBC_copy:SMBJ13CA_C19077568")
+		(lib_id "Rev39:SMF13CA")
 		(at 372.11 281.94 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -8038,7 +8038,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ13CA"
+		(property "Value" "SMF13CA"
 			(at 372.11 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8049,7 +8049,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "CBC_copy:SMB_L4.6-W3.6-LS5.4-BI"
+		(property "Footprint" "Rev39:SOD-123FL_L2.7-W1.8-LS3.75_BI"
 			(at 372.11 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -8060,7 +8060,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ13CA/20275653.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19077508.pdf"
 			(at 372.11 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -8071,7 +8071,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):13V Clamping Voltage:21.5V Peak Pulse Current (Ipp):27.91A@10/1000us Peak Pulse Power Dissipation (Ppp):600W@10/1000us Voltage - Breakdown:15.9V Reverse Leakage Current (Ir):5uA Operating Temperature"
+		(property "Description" "Bidirectional TVS, 13 V stand-off, breakdown 14.4 to 15.9 V, 21.5 V at 9.3 A, 200 W at 10/1000 us, SOD-123FL. Gate clamp"
 			(at 372.11 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -8082,7 +8082,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SMBJ13CA"
+		(property "Manufacturer Part" "SMF13CA"
 			(at 372.11 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -8093,7 +8093,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O(宏嘉诚)"
+		(property "Manufacturer" "hongjiacheng (R+O)"
 			(at 372.11 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -8104,7 +8104,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C19077568"
+		(property "Supplier Part" "C19077508"
 			(at 372.11 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -8126,7 +8126,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "双向TVS 13V截止 峰值浪涌电流：27.91A@10/1000us"
+		(property "LCSC Part Name" "SMF13CA bidirectional TVS SOD-123FL"
 			(at 372.11 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -8137,7 +8137,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMBJ13CA"
+		(property "MPN" "SMF13CA"
 			(at 372.11 281.94 0)
 			(effects
 				(font
@@ -8146,7 +8146,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C19077568"
+		(property "LCSC" "C19077508"
 			(at 372.11 281.94 0)
 			(effects
 				(font
@@ -9254,7 +9254,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rev23:R0402_Gate"
+		(property "Footprint" "Rev39:R0402_Gate_NoSilk"
 			(at 287.02 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -9346,7 +9346,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 207.01 198.12 0)
+		(at 214.63 198.12 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -9355,7 +9355,7 @@
 		(fields_autoplaced yes)
 		(uuid "164cd492-cde7-46ed-a654-2c3d259b1043")
 		(property "Reference" "#PWR0340"
-			(at 207.01 204.47 0)
+			(at 214.63 204.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9366,7 +9366,7 @@
 			)
 		)
 		(property "Value" "BATT-"
-			(at 207.01 203.2 0)
+			(at 214.63 203.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9376,7 +9376,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 207.01 198.12 0)
+			(at 214.63 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9387,7 +9387,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 207.01 198.12 0)
+			(at 214.63 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9398,7 +9398,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 207.01 198.12 0)
+			(at 214.63 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9419,6 +9419,26 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 210.82 198.12) (xy 214.63 198.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff5a9de8-6639-406a-83e8-445f2432251b")
+	)
+	(label "PRECHARGE_MID"
+		(at 196.85 198.12 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ee16ff14-de4b-4e3a-9ad9-d79729b81f53")
 	)
 	(symbol
 		(lib_id "CBC_copy:RT0402BRD0710KL")
@@ -9449,7 +9469,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CBC_copy:R0402"
+		(property "Footprint" "Rev39:R0402_NoSilk"
 			(at 71.12 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -10406,7 +10426,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CBC_copy:R0402"
+		(property "Footprint" "Rev39:R0402_NoSilk"
 			(at 149.86 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -11092,7 +11112,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rev23:R0402_Gate"
+		(property "Footprint" "Rev39:R0402_Gate_NoSilk"
 			(at 365.76 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -15108,7 +15128,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rev23:R0402_Gate"
+		(property "Footprint" "Rev39:R0402_Gate_NoSilk"
 			(at 50.8 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -15199,7 +15219,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CBC_copy:SMBJ13CA_C19077568")
+		(lib_id "Rev39:SMF13CA")
 		(at 135.89 281.94 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -15218,7 +15238,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ13CA"
+		(property "Value" "SMF13CA"
 			(at 135.89 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15229,7 +15249,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "CBC_copy:SMB_L4.6-W3.6-LS5.4-BI"
+		(property "Footprint" "Rev39:SOD-123FL_L2.7-W1.8-LS3.75_BI"
 			(at 135.89 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -15240,7 +15260,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ13CA/20275653.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19077508.pdf"
 			(at 135.89 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -15251,7 +15271,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):13V Clamping Voltage:21.5V Peak Pulse Current (Ipp):27.91A@10/1000us Peak Pulse Power Dissipation (Ppp):600W@10/1000us Voltage - Breakdown:15.9V Reverse Leakage Current (Ir):5uA Operating Temperature"
+		(property "Description" "Bidirectional TVS, 13 V stand-off, breakdown 14.4 to 15.9 V, 21.5 V at 9.3 A, 200 W at 10/1000 us, SOD-123FL. Gate clamp"
 			(at 135.89 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -15262,7 +15282,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SMBJ13CA"
+		(property "Manufacturer Part" "SMF13CA"
 			(at 135.89 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -15273,7 +15293,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O(宏嘉诚)"
+		(property "Manufacturer" "hongjiacheng (R+O)"
 			(at 135.89 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -15284,7 +15304,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C19077568"
+		(property "Supplier Part" "C19077508"
 			(at 135.89 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -15306,7 +15326,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "双向TVS 13V截止 峰值浪涌电流：27.91A@10/1000us"
+		(property "LCSC Part Name" "SMF13CA bidirectional TVS SOD-123FL"
 			(at 135.89 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -15317,7 +15337,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMBJ13CA"
+		(property "MPN" "SMF13CA"
 			(at 135.89 281.94 0)
 			(effects
 				(font
@@ -15326,7 +15346,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C19077568"
+		(property "LCSC" "C19077508"
 			(at 135.89 281.94 0)
 			(effects
 				(font
@@ -16043,7 +16063,7 @@
 		(uuid "f0103337-599a-57e5-a1cb-36af082f4a01")
 	)
 	(symbol
-		(lib_id "CBC_copy:SMBJ13CA_C19077568")
+		(lib_id "Rev39:SMF13CA")
 		(at 214.63 281.94 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -16062,7 +16082,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ13CA"
+		(property "Value" "SMF13CA"
 			(at 214.63 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16073,7 +16093,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "CBC_copy:SMB_L4.6-W3.6-LS5.4-BI"
+		(property "Footprint" "Rev39:SOD-123FL_L2.7-W1.8-LS3.75_BI"
 			(at 214.63 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -16084,7 +16104,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ13CA/20275653.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19077508.pdf"
 			(at 214.63 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -16095,7 +16115,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):13V Clamping Voltage:21.5V Peak Pulse Current (Ipp):27.91A@10/1000us Peak Pulse Power Dissipation (Ppp):600W@10/1000us Voltage - Breakdown:15.9V Reverse Leakage Current (Ir):5uA Operating Temperature"
+		(property "Description" "Bidirectional TVS, 13 V stand-off, breakdown 14.4 to 15.9 V, 21.5 V at 9.3 A, 200 W at 10/1000 us, SOD-123FL. Gate clamp"
 			(at 214.63 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -16106,7 +16126,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SMBJ13CA"
+		(property "Manufacturer Part" "SMF13CA"
 			(at 214.63 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -16117,7 +16137,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O(宏嘉诚)"
+		(property "Manufacturer" "hongjiacheng (R+O)"
 			(at 214.63 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -16128,7 +16148,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C19077568"
+		(property "Supplier Part" "C19077508"
 			(at 214.63 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -16150,7 +16170,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "双向TVS 13V截止 峰值浪涌电流：27.91A@10/1000us"
+		(property "LCSC Part Name" "SMF13CA bidirectional TVS SOD-123FL"
 			(at 214.63 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -16161,7 +16181,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMBJ13CA"
+		(property "MPN" "SMF13CA"
 			(at 214.63 281.94 0)
 			(effects
 				(font
@@ -16170,7 +16190,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C19077568"
+		(property "LCSC" "C19077508"
 			(at 214.63 281.94 0)
 			(effects
 				(font
@@ -16599,7 +16619,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rev23:R0402_Gate"
+		(property "Footprint" "Rev39:R0402_Gate_NoSilk"
 			(at 444.5 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -16718,7 +16738,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rev23:R0402_Gate"
+		(property "Footprint" "Rev39:R0402_Gate_NoSilk"
 			(at 523.24 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -16837,7 +16857,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rev23:R0402_Gate"
+		(property "Footprint" "Rev39:R0402_Gate_NoSilk"
 			(at 208.28 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -17558,7 +17578,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CBC_copy:R0402"
+		(property "Footprint" "Rev39:R0402_NoSilk"
 			(at 228.6 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -19285,7 +19305,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rev23:R0402_Gate"
+		(property "Footprint" "Rev39:R0402_Gate_NoSilk"
 			(at 129.54 287.02 0)
 			(hide yes)
 			(show_name no)
@@ -20151,7 +20171,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CBC_copy:R0402"
+		(property "Footprint" "Rev39:R0402_NoSilk"
 			(at 464.82 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -20426,7 +20446,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CBC_copy:SMBJ13CA_C19077568")
+		(lib_id "Rev39:SMF13CA")
 		(at 293.37 281.94 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -20445,7 +20465,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ13CA"
+		(property "Value" "SMF13CA"
 			(at 293.37 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20456,7 +20476,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "CBC_copy:SMB_L4.6-W3.6-LS5.4-BI"
+		(property "Footprint" "Rev39:SOD-123FL_L2.7-W1.8-LS3.75_BI"
 			(at 293.37 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -20467,7 +20487,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ13CA/20275653.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19077508.pdf"
 			(at 293.37 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -20478,7 +20498,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):13V Clamping Voltage:21.5V Peak Pulse Current (Ipp):27.91A@10/1000us Peak Pulse Power Dissipation (Ppp):600W@10/1000us Voltage - Breakdown:15.9V Reverse Leakage Current (Ir):5uA Operating Temperature"
+		(property "Description" "Bidirectional TVS, 13 V stand-off, breakdown 14.4 to 15.9 V, 21.5 V at 9.3 A, 200 W at 10/1000 us, SOD-123FL. Gate clamp"
 			(at 293.37 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -20489,7 +20509,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SMBJ13CA"
+		(property "Manufacturer Part" "SMF13CA"
 			(at 293.37 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -20500,7 +20520,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O(宏嘉诚)"
+		(property "Manufacturer" "hongjiacheng (R+O)"
 			(at 293.37 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -20511,7 +20531,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C19077568"
+		(property "Supplier Part" "C19077508"
 			(at 293.37 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -20533,7 +20553,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "双向TVS 13V截止 峰值浪涌电流：27.91A@10/1000us"
+		(property "LCSC Part Name" "SMF13CA bidirectional TVS SOD-123FL"
 			(at 293.37 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -20544,7 +20564,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMBJ13CA"
+		(property "MPN" "SMF13CA"
 			(at 293.37 281.94 0)
 			(effects
 				(font
@@ -20553,7 +20573,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C19077568"
+		(property "LCSC" "C19077508"
 			(at 293.37 281.94 0)
 			(effects
 				(font
@@ -21515,7 +21535,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CBC_copy:AC05000003309JAC00")
+		(lib_id "Rev38:SMW33R9JT")
 		(at 190.5 198.12 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -21524,7 +21544,7 @@
 		(dnp no)
 		(uuid "9853a11f-40e8-496d-a96c-4e915f08c54d")
 		(property "Reference" "R530"
-			(at 189.23 201.015 0)
+			(at 189.23 192.786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21533,7 +21553,17 @@
 				)
 			)
 		)
-		(property "Value" "33Ω"
+		(property "Value" "3.9Ω"
+			(at 189.23 195.072 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Rev38:SMW3_L10.5-W5.5_TE"
 			(at 190.5 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -21544,7 +21574,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CBC_copy:RES-TH_BD7.5-L20.0-P24.00-D1.0"
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773242&DocType=DS&DocLang=English"
 			(at 190.5 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -21555,7 +21585,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20231211/6BA8F4BDCED1D6D030CF742C3A1CAA3B.pdf"
+		(property "Description" "TE SMW3 moulded wirewound, 3.9 Ω 5 %, 3 W, 10.5 x 5.5 x 5.0 mm, UL94 V-0. Two in series for the precharge path"
 			(at 190.5 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -21566,7 +21596,7 @@
 				)
 			)
 		)
-		(property "Description" "Type:Wirewound Resistors Resistance: Tolerance:±5% Tolerance:±5% Power(Watts):5W Temperature Coefficient:-80ppm/°C~-10ppm/°C Temperature Coefficient:-80ppm/°C~-10ppm/°C Operating Temperature Range:-40°C~+275°C Operating Temperature Range:-40°C~+275°C"
+		(property "Manufacturer Part" "SMW33R9JT"
 			(at 190.5 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -21577,7 +21607,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "AC05000003309JAC00"
+		(property "Manufacturer" "TE Connectivity"
 			(at 190.5 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -21588,18 +21618,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY(威世)"
-			(at 190.5 198.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supplier Part" "C511506"
+		(property "Supplier Part" "C2092914"
 			(at 190.5 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -21621,7 +21640,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "绕线电阻 33Ω ±5% 5W"
+		(property "LCSC Part Name" "Wirewound 3.9 Ω ±5% 3W SMD"
 			(at 190.5 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -21632,7 +21651,7 @@
 				)
 			)
 		)
-		(property "MPN" "AC05000003309JAC00"
+		(property "MPN" "SMW33R9JT"
 			(at 190.5 198.12 0)
 			(effects
 				(font
@@ -21641,7 +21660,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C511506"
+		(property "LCSC" "C2092914"
 			(at 190.5 198.12 0)
 			(effects
 				(font
@@ -22317,7 +22336,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CBC_copy:R0402"
+		(property "Footprint" "Rev39:R0402_NoSilk"
 			(at 386.08 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -22673,7 +22692,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CBC_copy:R0402"
+		(property "Footprint" "Rev39:R0402_NoSilk"
 			(at 543.56 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -24010,7 +24029,7 @@
 				)
 			)
 		)
-		(property "Footprint" "CBC_copy:R0402"
+		(property "Footprint" "Rev39:R0402_NoSilk"
 			(at 307.34 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -25805,7 +25824,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CBC_copy:SMBJ13CA_C19077568")
+		(lib_id "Rev39:SMF13CA")
 		(at 149.86 213.36 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -25823,7 +25842,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ13CA"
+		(property "Value" "SMF13CA"
 			(at 149.86 213.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25834,7 +25853,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "CBC_copy:SMB_L4.6-W3.6-LS5.4-BI"
+		(property "Footprint" "Rev39:SOD-123FL_L2.7-W1.8-LS3.75_BI"
 			(at 149.86 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -25845,7 +25864,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ13CA/20275653.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19077508.pdf"
 			(at 149.86 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -25856,7 +25875,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):13V Clamping Voltage:21.5V Peak Pulse Current (Ipp):27.91A@10/1000us Peak Pulse Power Dissipation (Ppp):600W@10/1000us Voltage - Breakdown:15.9V Reverse Leakage Current (Ir):5uA Operating Temperature"
+		(property "Description" "Bidirectional TVS, 13 V stand-off, breakdown 14.4 to 15.9 V, 21.5 V at 9.3 A, 200 W at 10/1000 us, SOD-123FL. Gate clamp"
 			(at 149.86 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -25867,7 +25886,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SMBJ13CA"
+		(property "Manufacturer Part" "SMF13CA"
 			(at 149.86 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -25878,7 +25897,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O(宏嘉诚)"
+		(property "Manufacturer" "hongjiacheng (R+O)"
 			(at 149.86 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -25889,7 +25908,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C19077568"
+		(property "Supplier Part" "C19077508"
 			(at 149.86 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -25911,7 +25930,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "双向TVS 13V截止 峰值浪涌电流：27.91A@10/1000us"
+		(property "LCSC Part Name" "SMF13CA bidirectional TVS SOD-123FL"
 			(at 149.86 213.36 0)
 			(hide yes)
 			(show_name no)
@@ -25922,7 +25941,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMBJ13CA"
+		(property "MPN" "SMF13CA"
 			(at 149.86 213.36 0)
 			(effects
 				(font
@@ -25931,7 +25950,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C19077568"
+		(property "LCSC" "C19077508"
 			(at 149.86 213.36 0)
 			(effects
 				(font
@@ -26429,7 +26448,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CBC_copy:SMBJ13CA_C19077568")
+		(lib_id "Rev39:SMF13CA")
 		(at 529.59 281.94 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -26448,7 +26467,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ13CA"
+		(property "Value" "SMF13CA"
 			(at 529.59 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26459,7 +26478,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "CBC_copy:SMB_L4.6-W3.6-LS5.4-BI"
+		(property "Footprint" "Rev39:SOD-123FL_L2.7-W1.8-LS3.75_BI"
 			(at 529.59 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -26470,7 +26489,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ13CA/20275653.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19077508.pdf"
 			(at 529.59 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -26481,7 +26500,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):13V Clamping Voltage:21.5V Peak Pulse Current (Ipp):27.91A@10/1000us Peak Pulse Power Dissipation (Ppp):600W@10/1000us Voltage - Breakdown:15.9V Reverse Leakage Current (Ir):5uA Operating Temperature"
+		(property "Description" "Bidirectional TVS, 13 V stand-off, breakdown 14.4 to 15.9 V, 21.5 V at 9.3 A, 200 W at 10/1000 us, SOD-123FL. Gate clamp"
 			(at 529.59 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -26492,7 +26511,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SMBJ13CA"
+		(property "Manufacturer Part" "SMF13CA"
 			(at 529.59 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -26503,7 +26522,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O(宏嘉诚)"
+		(property "Manufacturer" "hongjiacheng (R+O)"
 			(at 529.59 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -26514,7 +26533,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C19077568"
+		(property "Supplier Part" "C19077508"
 			(at 529.59 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -26536,7 +26555,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "双向TVS 13V截止 峰值浪涌电流：27.91A@10/1000us"
+		(property "LCSC Part Name" "SMF13CA bidirectional TVS SOD-123FL"
 			(at 529.59 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -26547,7 +26566,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMBJ13CA"
+		(property "MPN" "SMF13CA"
 			(at 529.59 281.94 0)
 			(effects
 				(font
@@ -26556,7 +26575,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C19077568"
+		(property "LCSC" "C19077508"
 			(at 529.59 281.94 0)
 			(effects
 				(font
@@ -29111,7 +29130,7 @@
 		)
 	)
 	(symbol
-		(lib_id "CBC_copy:SMBJ13CA_C19077568")
+		(lib_id "Rev39:SMF13CA")
 		(at 450.85 281.94 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -29130,7 +29149,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ13CA"
+		(property "Value" "SMF13CA"
 			(at 450.85 281.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29141,7 +29160,7 @@
 				(hide yes)
 			)
 		)
-		(property "Footprint" "CBC_copy:SMB_L4.6-W3.6-LS5.4-BI"
+		(property "Footprint" "Rev39:SOD-123FL_L2.7-W1.8-LS3.75_BI"
 			(at 450.85 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -29152,7 +29171,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://item.szlcsc.com/datasheet/SMBJ13CA/20275653.html"
+		(property "Datasheet" "https://www.lcsc.com/datasheet/C19077508.pdf"
 			(at 450.85 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -29163,7 +29182,7 @@
 				)
 			)
 		)
-		(property "Description" "Polarity:Bidirectional Reverse Stand-Off Voltage (Vrwm):13V Clamping Voltage:21.5V Peak Pulse Current (Ipp):27.91A@10/1000us Peak Pulse Power Dissipation (Ppp):600W@10/1000us Voltage - Breakdown:15.9V Reverse Leakage Current (Ir):5uA Operating Temperature"
+		(property "Description" "Bidirectional TVS, 13 V stand-off, breakdown 14.4 to 15.9 V, 21.5 V at 9.3 A, 200 W at 10/1000 us, SOD-123FL. Gate clamp"
 			(at 450.85 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -29174,7 +29193,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "SMBJ13CA"
+		(property "Manufacturer Part" "SMF13CA"
 			(at 450.85 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -29185,7 +29204,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O(宏嘉诚)"
+		(property "Manufacturer" "hongjiacheng (R+O)"
 			(at 450.85 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -29196,7 +29215,7 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C19077568"
+		(property "Supplier Part" "C19077508"
 			(at 450.85 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -29218,7 +29237,7 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "双向TVS 13V截止 峰值浪涌电流：27.91A@10/1000us"
+		(property "LCSC Part Name" "SMF13CA bidirectional TVS SOD-123FL"
 			(at 450.85 281.94 0)
 			(hide yes)
 			(show_name no)
@@ -29229,7 +29248,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMBJ13CA"
+		(property "MPN" "SMF13CA"
 			(at 450.85 281.94 0)
 			(effects
 				(font
@@ -29238,7 +29257,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C19077568"
+		(property "LCSC" "C19077508"
 			(at 450.85 281.94 0)
 			(effects
 				(font
@@ -29416,8 +29435,8 @@
 		)
 	)
 	(symbol
-		(lib_id "CBC_copy:AC05000003309JAC00")
-		(at 190.5 194.31 0)
+		(lib_id "Rev38:SMW33R9JT")
+		(at 205.74 198.12 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -29425,7 +29444,7 @@
 		(dnp no)
 		(uuid "e6fa63b1-d2d5-43ec-a442-1d5377d978cd")
 		(property "Reference" "R529"
-			(at 189.23 189.573 0)
+			(at 204.47 192.786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29434,8 +29453,8 @@
 				)
 			)
 		)
-		(property "Value" "33Ω"
-			(at 189.23 191.414 0)
+		(property "Value" "3.9Ω"
+			(at 204.47 195.072 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29444,8 +29463,8 @@
 				)
 			)
 		)
-		(property "Footprint" "CBC_copy:RES-TH_BD7.5-L20.0-P24.00-D1.0"
-			(at 190.5 194.31 0)
+		(property "Footprint" "Rev38:SMW3_L10.5-W5.5_TE"
+			(at 205.74 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29455,8 +29474,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20231211/6BA8F4BDCED1D6D030CF742C3A1CAA3B.pdf"
-			(at 190.5 194.31 0)
+		(property "Datasheet" "https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=1773242&DocType=DS&DocLang=English"
+			(at 205.74 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29466,8 +29485,8 @@
 				)
 			)
 		)
-		(property "Description" "Type:Wirewound Resistors Resistance: Tolerance:±5% Tolerance:±5% Power(Watts):5W Temperature Coefficient:-80ppm/°C~-10ppm/°C Temperature Coefficient:-80ppm/°C~-10ppm/°C Operating Temperature Range:-40°C~+275°C Operating Temperature Range:-40°C~+275°C"
-			(at 190.5 194.31 0)
+		(property "Description" "TE SMW3 moulded wirewound, 3.9 Ω 5 %, 3 W, 10.5 x 5.5 x 5.0 mm, UL94 V-0. Two in series for the precharge path"
+			(at 205.74 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29477,8 +29496,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Part" "AC05000003309JAC00"
-			(at 190.5 194.31 0)
+		(property "Manufacturer Part" "SMW33R9JT"
+			(at 205.74 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29488,8 +29507,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "VISHAY(威世)"
-			(at 190.5 194.31 0)
+		(property "Manufacturer" "TE Connectivity"
+			(at 205.74 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29499,8 +29518,8 @@
 				)
 			)
 		)
-		(property "Supplier Part" "C511506"
-			(at 190.5 194.31 0)
+		(property "Supplier Part" "C2092914"
+			(at 205.74 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29511,7 +29530,7 @@
 			)
 		)
 		(property "Supplier" "LCSC"
-			(at 190.5 194.31 0)
+			(at 205.74 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29521,8 +29540,8 @@
 				)
 			)
 		)
-		(property "LCSC Part Name" "绕线电阻 33Ω ±5% 5W"
-			(at 190.5 194.31 0)
+		(property "LCSC Part Name" "Wirewound 3.9 Ω ±5% 3W SMD"
+			(at 205.74 198.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29532,8 +29551,8 @@
 				)
 			)
 		)
-		(property "MPN" "AC05000003309JAC00"
-			(at 190.5 194.31 0)
+		(property "MPN" "SMW33R9JT"
+			(at 205.74 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -29541,8 +29560,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C511506"
-			(at 190.5 194.31 0)
+		(property "LCSC" "C2092914"
+			(at 205.74 198.12 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31213,23 +31232,6 @@
 	)
 	(wire
 		(pts
-			(xy 182.88 194.31)
-			(xy 182.88 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2717037a-34dc-5ec0-b1af-ca2df968f1fe")
-	)
-	(junction
-		(at 182.88 198.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "eb443f52-fc4e-53fb-9ff8-099bf95d00f6")
-	)
-	(wire
-		(pts
 			(xy 55.88 276.86)
 			(xy 57.15 276.86)
 		)
@@ -32002,31 +32004,14 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 194.31)
 			(xy 195.58 198.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a76b8919-df8f-5029-89fd-618932d2e0d8")
-	)
-	(wire
-		(pts
-			(xy 195.58 198.12)
-			(xy 207.01 198.12)
+			(xy 198.12 198.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "28038744-6739-5074-8cc5-7aeb60b8cd15")
-	)
-	(junction
-		(at 195.58 198.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5c721631-8430-5a4a-aae8-42247fb5bf3d")
 	)
 	(wire
 		(pts

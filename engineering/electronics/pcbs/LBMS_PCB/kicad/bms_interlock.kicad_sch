@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "LBMS_PCB - protection supply and precharge logic")
-		(date "2026-12-15")
-		(rev "rev 36")
+		(date "2026-12-27")
+		(rev "rev 49")
 		(company "Arrow Air / Project Longshot")
 	)
 	(lib_symbols
@@ -1289,6 +1289,151 @@
 				)
 			)
 		)
+	)
+	(symbol
+		(lib_id "Rev27:C_0603_0805")
+		(at 355.6 223.52 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dd91e051-9257-56d7-bbb1-197cd25f2c11")
+		(property "Reference" "C543"
+			(at 358.14 222.123 90)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 358.14 224.917 90)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LCSC:C0603"
+			(at 359.6 220.77 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 359.6 220.77 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 359.6 220.77 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 359.6 220.77 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 359.6 220.77 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "653827ba-2744-5f64-9bef-ec069e6ee1fe")
+		)
+		(pin "2"
+			(uuid "4d71c6c5-abc5-553b-a5ea-6494c2167cdf")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/1a392da4-06f3-5575-8dda-915957b6b56b"
+					(reference "C543")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 358.14 228.6 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3b59322c-b2f9-5b10-8c44-c0dca8ec6241")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 358.14 228.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 350.52 218.44) (xy 355.6 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e6ff7ff-cdd8-595a-8153-ba590890968a")
+	)
+	(wire
+		(pts
+			(xy 355.6 218.44) (xy 367.03 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39a17db9-2b8a-5d6e-9279-ba4270dafc08")
+	)
+	(junction
+		(at 355.6 218.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99c21e5b-101c-5d40-b636-92d29246acba")
+	)
+	(wire
+		(pts
+			(xy 355.6 228.6) (xy 358.14 228.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f424a195-8855-51ad-84e4-0ed1451fdcc6")
 	)
 	(symbol
 		(lib_id "LBMS_Logic:RT9080-33GJ5")
@@ -2799,7 +2944,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C25976"
+		(property "LCSC" "C185315"
 			(at 104.33 167.43 0)
 			(effects
 				(font
@@ -2808,7 +2953,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0603WAF6812T5E"
+		(property "MPN" "RC0603FR-0768K1L"
 			(at 104.33 167.43 0)
 			(effects
 				(font
@@ -2817,7 +2962,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "UNI-ROYAL"
+		(property "Manufacturer" "YAGEO"
 			(at 104.33 167.43 0)
 			(effects
 				(font
@@ -6214,17 +6359,6 @@
 			(justify right)
 		)
 		(uuid "ddc01b2b-7eaf-5bd4-82a5-c62a18e35d1b")
-	)
-	(wire
-		(pts
-			(xy 350.52 218.44)
-			(xy 367.03 218.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bdf7e31a-9c0d-54b0-933f-b6a583922bf9")
 	)
 	(global_label "ISNS_ADC"
 		(shape bidirectional)

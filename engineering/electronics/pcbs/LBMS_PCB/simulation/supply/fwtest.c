@@ -15,7 +15,7 @@ int main(void){
  if(out.set6 && armed<0){armed=k;latch=1;}
  if(s.stage==LOCKED){locked=k;break;}
  if(s.stage==RUN)break;
- if(out.pre7&&k>=ready) drop*=exp(-1./((16.5+.0702)*caps[a]));
+ if(out.pre7&&k>=ready) drop*=exp(-1./((7.8+.0702)*caps[a]));
  }
  printf("%.1f,%d,%d,%d,%d,%.5f,%d\n",caps[a],ready,start,armed,locked,drop,s.stage);
  }

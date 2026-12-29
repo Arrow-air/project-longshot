@@ -7,7 +7,9 @@ Run `sh replay.sh` in a working copy with GCC, libm and Python 3. It replaces th
 - switch.c writes gate.csv (21 startup variants), gate_ramp.csv (three example traces) and buck.csv (36 regulated load steps from 0.10 to 0.85 A and back with 3 µs ramps over 3 ms).
 - sensitivity.c adds 24 startup cases with modeled enable thresholds, 0.1 or 5 ms input ramps and one or two active branches. Paired branches are identical and synchronous. Current is per branch. The model uses fixed thresholds near 200 mV, constant inductance, approximate diodes and equivalent loads. Saturation, adaptive hysteresis and unequal sharing can change the result. t10_ms records the first crossing of a comparison voltage.
 - linear.py writes uvlo.csv for the enable divider at ±1% and assumed thresholds. ldo.csv estimates junction temperature as ambient plus dissipation times an assumed thermal resistance.
-- fwtest.c calls the shipped pc_step at 1 ms with 58.8 V and five purely capacitive loads. Each has 131 independently imposed gate readiness times from 20 to 150 ms. The assumed series path is 16.5 Ω plus 70.2 mΩ. The latch is idealized. In fwtest.csv, −1 means the event never occurred. The delay starts at the gate-power command. No complete ESP32 application or hardware timing model is involved.
+- fwtest.c calls the shipped pc_step at 1 ms with 58.8 V and five purely capacitive loads. Each has 131 independently imposed gate readiness times from 20 to 150 ms. The assumed series path is 7.8 Ω plus 70.2 mΩ (Rev 38: two 3.9 Ω resistors in series). The latch is idealized. In fwtest.csv, −1 means the event never occurred. The delay starts at the gate-power command. No complete ESP32 application or hardware timing model is involved.
+
+- loaded_start.c finds the largest constant-power load that still starts, over pack voltage, load capacitance, gate delay and ±5% resistor tolerance. 15 W starts in every case from 42 V up with 4.7 mF or less. −1 means that even an unloaded output of that capacitance runs into the time limit.
 
 See the final report and operating note under docs for interpretation. Raw values are retained to support reproduction.
 

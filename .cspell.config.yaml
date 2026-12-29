@@ -28,4 +28,6 @@ ignorePaths:
   - "*.npz"
   - "*.stl"
   - "*.elibz"
+  - "*.bin"
+  - "engineering/electronics/pcbs/LBMS_PCB/firmware/emulator/ls_sim"
 noConfigSearch: true

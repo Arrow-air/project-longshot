@@ -3,11 +3,11 @@
 #include <stdio.h>
 int main(void){
     struct pc s={0};
-    for(int t=0;t<500;t++){
+    for(int t=0;t<640;t++){
         tick_us=t*1000;
-        int mv=t<50?1700:t<130?600:50;
+        int mv=t<175?1700:t<255?600:50;
         assert(longshot_precharge_tick(&s,mv,1700,56100,true,true,t>=5)==ESP_OK);
-        if(pin[6]){assert(t>=140 && pin[7] && pin[18]);pin[3]=1;}
+        if(pin[6]){assert(t>=265 && pin[7] && pin[18]);pin[3]=1;}
         assert(!pin[45]);
     }
     assert(s.stage==RUN && pin[3] && !pin[7] && !pin[6] && !pin[18]);

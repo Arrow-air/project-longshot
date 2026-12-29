@@ -1,0 +1,27 @@
+Quantity,Unit,Rev 38,Rev 39,Change_pct
+"PACK- copper, all MOSFET sources joined to the busbar bolts",uOhm,27.517,22.169,-19.4
+"PACK- copper, Q501 alone to the busbar bolts",uOhm,161.442,147.58,-8.6
+"PACK- copper, Q504 alone to the busbar bolts",uOhm,104.061,90.479,-13.1
+"PACK- copper, Q505 alone to the busbar bolts",uOhm,92.46,82.921,-10.3
+"PACK- copper, Q507 alone to the busbar bolts",uOhm,86.834,73.273,-15.6
+"PACK- copper, Q508 alone to the busbar bolts",uOhm,101.522,80.058,-21.1
+"PACK- copper, Q509 alone to the busbar bolts",uOhm,114.711,89.896,-21.6
+"PACK- copper, Q510 alone to the busbar bolts",uOhm,102.981,84.493,-18.0
+PACK- copper loss at 80 A,W,0.191,0.155,-18.6
+Loss of the four power nets at 80 A,W,0.697,0.658,-5.6
+"Total voltage drop at 80 A incl. MOSFETs, shunts, contacts",mV,59.249,58.764,-0.8
+PACK- copper loss at 150 A,W,0.67,0.545,-18.6
+Loss of the four power nets at 150 A,W,2.451,2.314,-5.6
+"Total voltage drop at 150 A incl. MOSFETs, shunts, contacts",mV,111.092,110.182,-0.8
+"F.Cu: current towards the sources at 150 A, x 205 to 244 mm",A,19.726,25.816,30.9
+"In1.Cu: current towards the sources at 150 A, x 205 to 244 mm",A,31.709,22.172,-30.1
+"In2.Cu: current towards the sources at 150 A, x 205 to 244 mm",A,26.966,17.078,-36.7
+"In3.Cu: current towards the sources at 150 A, x 205 to 244 mm",A,2.355,14.874,531.6
+"In4.Cu: current towards the sources at 150 A, x 205 to 244 mm",A,34.651,20.435,-41.0
+"B.Cu: current towards the sources at 150 A, x 205 to 244 mm",A,10.065,26.018,158.5
+F.Cu: highest current density in front of the sources at 150 A (99.5 %),A/mm2,48.42,24.729,-48.9
+In1.Cu: highest current density in front of the sources at 150 A (99.5 %),A/mm2,27.374,20.126,-26.5
+In2.Cu: highest current density in front of the sources at 150 A (99.5 %),A/mm2,23.507,14.003,-40.4
+In3.Cu: highest current density in front of the sources at 150 A (99.5 %),A/mm2,20.364,11.794,-42.1
+In4.Cu: highest current density in front of the sources at 150 A (99.5 %),A/mm2,32.985,15.585,-52.8
+B.Cu: highest current density in front of the sources at 150 A (99.5 %),A/mm2,39.26,21.289,-45.8

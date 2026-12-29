@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "LBMS_PCB - supply: storage switch, 5 V, 3.3 V, switched rails")
-		(date "2026-12-15")
-		(rev "rev 36")
+		(date "2026-12-27")
+		(rev "rev 49")
 		(company "Arrow Air / Project Longshot")
 	)
 	(lib_symbols
@@ -6789,7 +6789,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "WR06X4122FTL"
+		(property "MPN" "0603WAF4122T5E"
 			(at 152.4 95.25 0)
 			(effects
 				(font
@@ -6798,7 +6798,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "Walsin"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 152.4 95.25 0)
 			(effects
 				(font
@@ -6807,7 +6807,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C168320"
+		(property "LCSC" "C23166"
 			(at 152.4 95.25 0)
 			(effects
 				(font
@@ -7355,7 +7355,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "RTT061583FTP"
+		(property "MPN" "1206W4F1583T5E"
 			(at 226.06 87.63 0)
 			(effects
 				(font
@@ -7364,7 +7364,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "RALEC"
+		(property "Manufacturer" "UNI-ROYAL"
 			(at 226.06 87.63 0)
 			(effects
 				(font
@@ -7373,7 +7373,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C159687"
+		(property "LCSC" "C247373"
 			(at 226.06 87.63 0)
 			(effects
 				(font
@@ -10653,7 +10653,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LBMS_LCSC:0603B103K500NT")
+		(lib_id "LBMS_LCSC:CL10A105KB8NNNC")
 		(at 50.8 195.58 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10669,7 +10669,7 @@
 				)
 			)
 		)
-		(property "Value" "10n"
+		(property "Value" "1u"
 			(at 56.145 196.501 90)
 			(effects
 				(font
@@ -10695,7 +10695,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "0603B103K500NT"
+		(property "MPN" "CL10A105KB8NNNC"
 			(at 50.8 195.58 0)
 			(effects
 				(font
@@ -10704,7 +10704,7 @@
 				(hide yes)
 			)
 		)
-		(property "Manufacturer" "FH"
+		(property "Manufacturer" "SAMSUNG"
 			(at 50.8 195.58 0)
 			(effects
 				(font
@@ -10713,7 +10713,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C57112"
+		(property "LCSC" "C15849"
 			(at 50.8 195.58 0)
 			(effects
 				(font

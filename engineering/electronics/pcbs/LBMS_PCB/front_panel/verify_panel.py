@@ -60,7 +60,10 @@ def check():
               for n in u.findall('nets/net') for e in n.findall('node')
               if e.get('ref')=='U401' and e.get('pinfunction','').startswith('IO')}
     driver=(base.parent/'firmware/longshot_button/longshot_panel.c').read_text()
-    mapping=dict(SCK='SPI_SCK', MOSI='SPI_MOSI', EPD_CS='EPD_CS', DC='EPD_DC',
+    require(a['R406.1'].endswith('SPI_SCK_TX') and a['R406.2']=='SPI_SCK' and
+            a['R407.1'].endswith('SPI_MOSI_TX') and a['R407.2']=='SPI_MOSI',
+            'R406 and R407 in series between U401 and J704')
+    mapping=dict(SCK=a['R406.1'], MOSI=a['R407.1'], EPD_CS='EPD_CS', DC='EPD_DC',
                  RESET_N='EPD_RST', BUSY='EPD_BUSY', STROBE='LED_LATCH',
                  ENABLE_P='PERIPH_EN', MISO='SPI_MISO', SD_CS='SD_CS')
     require(all(re.search(r'\b'+k+r'\s*=\s*'+str(pins[n])+r'\b',driver)

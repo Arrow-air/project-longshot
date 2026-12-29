@@ -6,11 +6,155 @@
 	(paper "A3")
 	(title_block
 		(title "LBMS_PCB - ESP32-S3 (VESC Express), USB, CAN ground")
-		(date "2026-12-15")
-		(rev "rev 36")
+		(date "2026-12-27")
+		(rev "rev 49")
 		(company "Arrow Air / Project Longshot")
 	)
 	(lib_symbols
+		(symbol "Rev40:0402WGF330JTCE"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "33Ω"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Footprint" "Rev39:R0402_NoSilk"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "33 ohm 1 % 62.5 mW 50 V 0402 thick film, UNI-ROYAL"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer Part" "0402WGF330JTCE"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Manufacturer" "UNI-ROYAL"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier Part" "C25105"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Supplier" "LCSC"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "LCSC Part Name" "0402WGF330JTCE"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "0402WGF330JTCE_1_0"
+				(rectangle
+					(start -2.54 -1.016)
+					(end 2.54 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.0254 0.0254)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -3386,6 +3530,223 @@
 			(embedded_fonts no)
 		)
 	)
+	(label "SPI_SCK_TX"  (at 113.03 190.5 270)(effects(font(size 1.04 1.04))(justify right bottom)) (uuid "60880f5a-0cf2-594c-8a0d-65ff62d08a27"))
+	(label "SPI_MOSI_TX"  (at 115.57 190.5 270)(effects(font(size 1.04 1.04))(justify right bottom)) (uuid "aa01ebfb-2281-5225-b3c4-9953bb9966ab"))
+	(text "05   SPI source resistors   /   SD and panel"(exclude_from_sim no)(at 279 130 0)(effects(font(size 1.45 1.45)(bold yes)(color 25 66 160 1))(justify left bottom)) (uuid "e48ddfd6-1734-50e7-83c3-bf2e8213a9db"))
+	(symbol
+		(lib_id "Rev40:0402WGF330JTCE")
+		(at 327.66 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "46d0d038-9b6d-5394-8219-63adcaf83768")
+		(property "Reference" "R406"
+			(at 327.66 136.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33"
+			(at 327.66 142.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Rev39:R0402_NoSilk"
+			(at 327.66 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 327.66 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 327.66 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 327.66 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25105"
+			(at 327.66 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a31409cc-6f73-5934-83a9-89fc4cd48e34")
+		)
+		(pin "2"
+			(uuid "f9c40ef7-ef52-5d4e-9c39-da0e915074e7")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/9d998ead-a5d2-546f-b9f0-fca0b455f129"
+					(reference "R406")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Rev40:0402WGF330JTCE")
+		(at 327.66 152.4 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "79381c44-50bc-580b-8571-c4f9aa5e451f")
+		(property "Reference" "R407"
+			(at 327.66 149.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33"
+			(at 327.66 155.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Rev39:R0402_NoSilk"
+			(at 327.66 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 327.66 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0402WGF330JTCE"
+			(at 327.66 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 327.66 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25105"
+			(at 327.66 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8273f38e-faa5-5289-85a8-385050ef6c94")
+		)
+		(pin "2"
+			(uuid "46f445b4-d2ee-5574-a713-f71f444e8946")
+		)
+		(instances
+			(project "LBMS_PCB"
+				(path "/2e7a8612-84b6-48bc-808d-73f9aa4adf59/9d998ead-a5d2-546f-b9f0-fca0b455f129"
+					(reference "R407")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "SPI_SCK_TX"  (at 316.23 139.7 180)(effects(font(size 1.1 1.1))(justify right bottom)) (uuid "3c4782c0-d2d1-58be-9cdb-4f30435b9db7"))
+	(label "SPI_MOSI_TX"  (at 316.23 152.4 180)(effects(font(size 1.1 1.1))(justify right bottom)) (uuid "7337bb94-2ff0-5d48-a4dd-b8b2975e8d36"))
+	(global_label "SPI_SCK" (shape bidirectional) (at 339.09 139.7 0)(effects(font(size 1.1 1.1))(justify left)) (uuid "1c33a864-23b3-5392-9a7a-9b615fbca789"))
+	(global_label "SPI_MOSI" (shape bidirectional) (at 339.09 152.4 0)(effects(font(size 1.1 1.1))(justify left)) (uuid "e18bf917-5c08-5020-8893-6a50feecd5e4"))
+	(wire
+		(pts
+			(xy 322.58 139.7) (xy 316.23 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3240a7a0-a69f-537c-8ec1-24d95ada03e0")
+	)
+	(wire
+		(pts
+			(xy 332.74 139.7) (xy 339.09 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6622e5a1-5dc5-548e-ad1e-eacdf9d57b4e")
+	)
+	(wire
+		(pts
+			(xy 322.58 152.4) (xy 316.23 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b197369-0dda-5ec9-82a3-76569db2a6f0")
+	)
+	(wire
+		(pts
+			(xy 332.74 152.4) (xy 339.09 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c1ae264-3859-58d4-ae4f-b6f88ec4727a")
+	)
 	(symbol
 		(lib_id "LBMS_LCSC:ESP32-S3-WROOM-1U-N16R8")
 		(at 121.92 160.02 0)
@@ -6486,50 +6847,6 @@
 		(uuid "569827ef-6a93-5340-9dee-5f7509d324dc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 151.13 162.56 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "SPI_SCK"
-		(shape bidirectional)
-		(at 113.03 190.5 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right)
-		)
-		(uuid "dd398ba7-55fb-5899-80ca-7e96792e2df4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 113.03 190.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(global_label "SPI_MOSI"
-		(shape bidirectional)
-		(at 115.57 190.5 270)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.04 1.04)
-			)
-			(justify right)
-		)
-		(uuid "1f3e31c3-cd5b-5dbc-bf19-93e3530ea67f")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.57 190.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)

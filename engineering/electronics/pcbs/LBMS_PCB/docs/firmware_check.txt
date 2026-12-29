@@ -1,24 +1,30 @@
-PASS normal 4.7 mF              PRE=285 ms  SET=2 ms
-PASS short                      PRE=420 ms  SET=0 ms
+PASS normal 4.7 mF              PRE=182 ms  SET=2 ms
+PASS short                      PRE= 20 ms  SET=0 ms
 PASS initial zero               PRE=  0 ms  SET=0 ms
 PASS stale ADC                  PRE=  0 ms  SET=0 ms
 PASS lost permission            PRE= 50 ms  SET=0 ms
 PASS reset with latch on        PRE=  0 ms  SET=0 ms
 PASS boot request high          PRE=  0 ms  SET=0 ms
-PASS no latch reply             PRE=307 ms  SET=2 ms
-PASS slow 10 mF                 PRE=420 ms  SET=0 ms
-PASS clock wrap                 PRE=285 ms  SET=2 ms
+PASS no latch reply             PRE=204 ms  SET=2 ms
+PASS slow 20 mF                 PRE= 40 ms  SET=0 ms
+PASS clock wrap                 PRE=182 ms  SET=2 ms
 PASS stalled task               PRE= 51 ms  SET=0 ms
 PASS gate supply low            PRE=  0 ms  SET=0 ms
-PASS post-start trip            PRE=285 ms  SET=2 ms
+PASS post-start trip            PRE=182 ms  SET=2 ms
 PASS cancel request             PRE= 50 ms  SET=0 ms
-PASS single low sample          PRE=420 ms  SET=0 ms
+PASS single low sample          PRE= 21 ms  SET=0 ms
 PASS missing ADC in ramp        PRE= 90 ms  SET=0 ms
 PASS ADC beyond range           PRE= 50 ms  SET=0 ms
-PASS abrupt zero                PRE=420 ms  SET=0 ms
+PASS abrupt zero                PRE=250 ms  SET=0 ms
 PASS voltage sag                PRE= 15 ms  SET=0 ms
+PASS loaded starts: 0..15 W always from 42 V, >=35 W never (2124 started, 3492 refused)
+PASS resistor energy: shorts and 12 mF stop inside the pulse curve, 6.8 mF starts with fresh samples
+PASS shorted output: off after 20 ms, at most 6.31 J per resistor with one gap of up to 10 ms, 0.5 to 6.8 mF with 15 W still start
+PASS 4.7 mF with 15 W starts with samples up to 4 ms old and resistors +-5 %: 120 cases, energy count at most 5.30 J of 6.5 J
+PASS start without an aircraft: accepted for the charge port, locked for the key
+PASS late tick or missing sample: retry before SET, latch feedback after SET
 PASS ESP32 mock for ADC scaling, GPIO mapping, reset and GPIO write error
-PASS 501 restart offsets with request high, Q=1 at 360, Q=0 at 141
+PASS 501 restart offsets with request high, Q=1 at 225, Q=0 at 276
 PASS 16 restart combinations. RUN reflects Q only, even with full drain voltage or invalid ADC.
 PASS loss of Q blocks retry until reinitialization. LOCKED cannot prove gate state.
 PASS 19 passive gate monitor checks (host)
@@ -27,5 +33,57 @@ PASS calibrated ADC and LTC6813 snapshot bridge, 14-cell sum, both NTC readings 
 PASS 72 ON/OFF combinations at tap, window and hold boundaries
 PASS tap and hold launches precharge, confirms RUN, resets locally, verifies low and restarts
 PASS bounce, stuck key at boot, double tap, long alone, early release, time gap, restart, latch changes and wrap
+PASS lock: acknowledged by the first gesture without a start, second gesture starts with all checks
+PASS forgotten pack: off below 2 A, never above, never without a valid current. One bad reading or a withdrawn request ends the check, no second try before the supervisor answered
+PASS key OFF: 4.9 A yes, 5.1 A no, both directions, generator unmasked, fresh scans only, key decides without a reading, a valid 5 A reading refuses even if the port was not seen open
+PASS automatic start with charger proof or for a waiting charger that fits, eight refusals, no automatic OFF
+PASS charged output is refused without lockout, start during auxiliary charging
 PASS denied ON, stale data, ramp timeout, OFF feedback failure, GPIO errors, missed reset deadline and no trip retry
+PASS monitor build: start and OFF gestures move no power output
 PASS FP154-D4 rail order, startup clear, 16 LED masks, both selects inactive, BUSY and four owner interlocks, sleep, wake, two GPIO fault paths
+PASS 26 alarm checks: delays, hysteresis, landing latch, sensor loss, clock wrap
+PASS CAN alarm frame encoding and unknown values
+PASS switch fault: warning 0.5 s after the latch is on with more than 4 V across the main switch or without gate voltage
+PASS start permission limits
+PASS the port connects only while the main switch conducts: 8448 combinations of latch, gate, drop, source, lock, trip and restart, 480 connect
+PASS key OFF blocks charging and the automatic start until the source was gone for 300 ms, ten cases with a bad reading at that moment
+PASS generator in flight: one look, cell limit only below 2 A net load, FET limit always, dead port after it is gone, a broken measurement does not cut it
+PASS generator after a trip: stays until 90 C at the main switch, off at once if the output falls, after 0.3 s without a reading
+PASS charge current above 35 A: off after 1 s, retry after a minute, main terminals untouched
+PASS port open during the load check, look after it
+PASS source more than 3 V below the pack stays off, 3 % reading error and a broken sense wire do not matter
+PASS main switch off: 17 readings of port and drop, no connection, one start request per second on an empty output, a source that does not fit is tried once
+PASS unplugging: 300 ms of valid readings in a row, not one low or missing reading, not after a pause of the supervisor
+PASS auxiliary port: detection, unplugging, six stop reasons, pause before retry, no action on the main switch
+PASS forgotten pack: 30 minutes without a break, eight conditions start the time again, not in flight with a dead current sensor
+PASS deep sleep refused with the main switch on and in seven other cases
+PASS 1728 docks with an empty output, 0 to 4.7 mF, 3.00 to 4.15 V per cell: main switch first, P08 after 1.00 s at most, up to 16.8 V across the port
+PASS 180 docks with a partly charged output: never more than 14.0 V across the port, at most 39 s of waiting with 10 kohm
+PASS 624 dead chargers: main switch off, port open, 4 of them measured once with the output up
+PASS 1017 cases with a 51 V source at a 56 V pack: port open with the main switch off and on
+PASS 4576 sources from 0 to 58.8 V, 3.00 to 4.20 V per cell, output empty or nearly full: 1306 fit, the others and every one at a charged output leave main switch and port open
+PASS shorted output locks before the source is connected, no start without charge permission
+PASS key OFF on the dock holds until the plug was pulled, unplugging leaves the output on
+PASS 7 low sources at 58.1 to 58.8 V pack voltage stay off, 3 good ones at the same voltage charge
+PASS 672 changes of the source up to the last tick before SET (634 ms): main switch stays off
+PASS locked controller: no new connection of the source, five ways into the lock
+PASS latch lost with a generator connected: it carries a sound output, a shorted one is cut off within 0.1 s
+PASS restart: an attached charger waits for the key or a new plug, port back at once in flight, lock kept through deep sleep
+PASS source without a clear result: 3 attempts, then off
+PASS 40 starts with a dead gate driver: the port never closes
+PASS SW_STATE high without a closed main switch, 8 cases: port stays open
+PASS locked with the main switch carrying: the generator comes back after an interruption
+PASS trip in flight with 0.5 to 20 A from the generator: avionics supplied for 10 minutes, RT101 cool
+PASS restart on the dock: 505 interruptions up to 250 ms and one low first reading do not count as unplugged, 360 ms do
+PASS 210 cases with a stuck voltage channel: a charged looking output does not connect the port
+PASS 300 cases with a dead gate driver and 0 to 1.5 W: port stays open
+PASS 54 key OFFs with a bouncing plug: the aircraft stays off
+PASS forgotten pack: notice after 25 min, off after 30 min + 200 ms
+PASS 86 interruptions around the 30 minutes (load, charge current, cell recovery, lost data, lost reference, port): no reset, 36 of them ended a running check
+PASS after each of them the next reset comes 30 minutes later, not before
+PASS 2.0 A and a current without its reference never count
+PASS key OFF right before the 30 minutes works as usual
+PASS display pictures: output on, charging, landing alarm, missing data, monitor header; all alarm texts fit
+PASS SSD1681 command order and BUSY timeout
+PASS LED bar and refresh limits
+PASS log line: 34 columns, missing values stay empty, rate follows activity
